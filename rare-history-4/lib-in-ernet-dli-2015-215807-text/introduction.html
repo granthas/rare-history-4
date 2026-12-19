@@ -1,0 +1,567 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-4/rare-history-4/lib-in-ernet-dli-2015-215807-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="book-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3631ae3495"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Life of Hiuen-Tsiang (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-life-of-hiuen-tsiang.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE LIFE OF HIUEN-TSIANG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BOOK V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>this part of the original; my object has been simply to complete the "Records" already published relating to India. 2. It will be found that Hwui-li's history often explains or elucidates the travels of Hiuen-Tsiang. Yen-thsong evidently consulted other texts or authorities. This is especially the case in reference to the history of the Temple of Nâlanda, in the third chapter of the book, compared with the ninth book of the "Records." 1 3. I may also notice the interesting statement found in the fourth book, referring to King Sadvaha (So-to-po-ho), and the rock temple he excavated for Någårjuna.2 Nâgârjuna is now believed to have flourished as late as 100 years after Kanishka,3 i.e., towards the end of the second century A.D. This would also be the date of Sadvaha. Who this king was is not certain. He is said to have reigned over Shing-tu, which may simply mean India. He was surnamed Shi-yen-to-kia (Sindhuka?). He probably had resided on the Indus, and by conquest had got possession of the Southern Kôsala. Was he a Pallava? and was Alamana, where Nagarjuna knew him, the same as Aramana on the Coromandel Coast, between Chôla and Kalinga ?4 Be that as it may, we know that Nâgârjuna was so closely acquainted with the king that<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">2</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">3</a></sup> he sent him a friendly letter exhorting him to morality of life and religious conduct. The king in return prepared the cave-dwelling for him of which we have the history in the tenth book of the "Records." This cave-dwelling was hewn in a mountain called Po-lo-mo-lo-ki-li, i.e., Bhramarâgiri, the mountain of the Black bee (Durgâ).1 Dr. Burgess has identified this mountain with the celebrated Śri Śailas, bordering on the river Kistna, called by Schiefner Cri-Parvata. Doubtless it is the same as that described by Fa-hian in the 35th chapter of his travels. He calls it the Po-lo-yue Temple, which he explains as "the Pigeon" (Påråvat) monastery. But a more probable restoration of the Chinese symbols would be the Parvati, or the Parvata, monastery. The symbol yue in Chinese Buddhist translations is equivalent to va (or vat).2 We may therefore assume that the Po-lo-yue monastery of Fa-hian was the Durgâ monastery of Hiuen-Tsiang, otherwise called Śri-parvata. This supposition is confirmed by the actual history of the place; for Hiuen- Tsiang tells us that after the Buddhists had established themselves in the monastery, the Brahmans by a stratagem took possession of it. Doubtless, when in possession, they would give it a distinctive name acceptable to themselves; hence the terms Bhramarâ or Bhramarâmba. 4. With respect to Fa-hian's restoration of Po-lo-yue to speaks of the Black-bee Mountain,using the symbol "fung," "a bee,"for "fung," "a peak."2 Thus in Fa-hian's account of the<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">4</a></sup> Pârâvata, "a pigeon," there need be no difficulty. It may have been called the "Pigeon monastery" in pre-Brahman times. The highest storey was probably decorated with pigeon-emblems,1 or, like the top beams of the gateways at Sanchi, adorned with the trisul emblem. This emblem, in all probability, originally denoted the three rays of the rising sun.2 These three rays, by the addition of a simple stroke at the base, were converted into a representation of a descending pigeon or dove. This would be sufficient to account for the name the Pigeon monastery. But there is no need to press this matter; for whether the symbol yue be equal to va or vat, in this particular case, there can be no doubt as to its true restoration. 5. This remark leads me to allude briefly to the people named Yue-chi or Yue-ti in Chinese Buddhist literature. There is frequent mention made of the Yue-chi in Chinese books previous to the Turushka invasion of North-West India by the predecessors of Kanishka. The inhabitants of Vaisâlî are, e.g., in Buddha's lifetime, called Yue-chi.8 These people we know were Vajjis or Vatis; 4 they are represented as a proud and arrogant race, and remarkable for personal display and the equipment of their chariots.5 I should argue then that as the Amardi are called Mardi, and the Aparni are called Parni, so the Vatis were the same as the Avatis. But in the Scythic portion of the Behistun inscription we have distinct mention of the Afartis or Avartis as the people who inhabited the high lands bordering on Media and the south shores of the<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">5</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">6</a></sup> these Medes or Scyths, who at an early date had invaded</p>
+<p>The question at any rate is worth considera- India? tion.1 6. Arising from this is a still more interesting inquiry, although perhaps more speculative, touching the origin of the name "Lićchavis," given to the inhabitants of Vaisâlî. Mr. Hodgson speaks of these people as Scyths;2 and if we remember that the Vajjians, otherwise Lićchavis, were a foreign people, and throughout their history regarded as unbelievers, having chaityas consecrated to Yakshas, &amp;c., it will not be unreasonable to derive their name from the Scythic race known as Kavis or Kabis, by whose aid Feridun was placed on the throne of Persia.3 These Kavis or Kabis were unbelievers,4 and their blacksmith's flag,5 which was adopted by the Persians as their national banner, was finally taken and perhaps destroyed by the Arabs. Is the flag (Plate xxviii. fig. 1, Tree and Serpent Worship) this flag of the Kavis? There is another scene in which a similar flag may be observed (surmounted, as the former, by a trisul), I mean in Plate xxxviii. If this Plate represents the siege of Kusinagara by the Vajjis, to recover a portion of the relics of Buddha, then the procession on the left, in which the relic-casket is carried off in triumph, accompanied by the flag, is probably intended to represent the Vajjians proceeding to Vaisali for the purpose of enshrining the relics, as already noticed and represented in Plate xxviii. 7. But again, the followers of the Turushka invaders under Kanishka and his predecessors were deeply imbued with Zoroastrian conceptions, as is evident from their coins,6 and these too were Yue-chi or Vatis. They must have derived their Zoroastrian proclivities from residence<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">7</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">8</a></sup> among, or connection with, people professing this religion; and so again we argue that these Yue-chi or Kushans1 were a Northern people from the borders of the Caspian. The entire argument appears to be confirmed by the fact that Hiuen-Tsiang2 places a district called Vati in this very neighbourhood, where also dwelt the Mardi, a term equivalent to Afarti or Avati, as already shown by Norris. 8. This leads me to observe, lastly, that the plates in "Tree and Serpent Worship," in which Nâgas and their female attendants are represented as worshipping the various thrones or seats on which was supposed to reside the spiritual presence of Buddha, do in fact denote the effect of the preaching of the Master on these emigrant Medes</p>
+<p>The Medes, as is well known, were called or Afartis. Mars. i.e., Snakes; and in the Vendidad, Ajis Daháka, "the biting snake," is the personification of Media. When, therefore, Buddha converted the people of Vaisali and the Mallas of Kuśinagara (who were Kushans),3 the success of his teaching was denoted in these sculptures by representing the Nâgas (remarkable for their beauty, as were the Medes) in the act of paying worship before him, as he was supposed to be spiritually present on the seats or thrones in places he had occupied during his career in the world. It will be sufficient for my purpose if these remarks lead to a consideration of the point as to the probability of an early migration (or, perhaps, deportation) of a northern people allied to the Medes into India, who made Vaisalî their capital. 9. There is an interesting point to be noticed respecting the council of Patna under Asôka. On page 102 of called in Chinese Lih-sse, i.e., Strong-lords. But does the symbol lih cor-respond with the Accadian lik or lig,<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">9</a></sup> the translation following, it will be observed that Asôka is said to have convened 1000 priests in the Kukkut- ârama, i.e., the "Garden of the cock." By comparing this passage with Dipavamsa, vii. 57, 58, 59, it will be plain that this convent is the same as the Asokarama, and that the allusion in my text is to the third council at Patna. But it appears from the corresponding account in the Si-yu-ki1 that the members of this council were all Sthaviras or Theras, and therefore that it did not include any members of the other schools. We may hence understand why this council takes such a leading place in the records of the Ceylonese Buddhist Church, but is almost entirely ignored in the Northern books. II. I come now to notice very briefly the records left us by I-tsing respecting other pilgrims after Hiuen-Tsiang, who, leaving China or neighbouring places, visited sacred spots in India consecrated by association with Buddha's presence or connected with his history.</p>
+<p>I. It will be remembered that Hiuen-Tsiang returned to China after his sojourn in India in the year 645 A.D., and that he died in the year 664 A.D. It was just after this event, viz., in the year 671 or 672, that I-tsing, then a mere stripling, resolved, with thirty-seven other disciples of Buddha, to visit the Western world to pay reverence to the sacred vestiges of their religion. Taking ship at Canton, he found himself deserted by his companions, and so proceeded alone by what is known as the southern sea-route to India. This route, as we shall notice hereafter, was by way of Condore2 to Śribhoja (Palembang, in<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">10</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">11</a></sup> Sumatra), and thence to Quedāh; then to Nagapatam and Ceylon, or by way of Arakan and the coast of Burmah to Tamralipti (Tatta), where stood a famous temple called Varâha (the wild boar), in which most of the pilgrims stopped awhile to study Sanskrit. It was in this temple that I-tsing translated the "friendly letter" which Nagarjuna had composed and sent to his patron King Sadvaha. He dwelt here for three years. After visiting more than thirty countries, I-tsing returned to Śribhoja, from which place, having accidentally missed his passage in a homeward-bound ship, he sent one of his treatises, viz., his "History of the Southern Sea Religious (Law) Practices," in four chapters, to China (the inner land), and himself remained for some time longer at Śribhoja. Finally, he returned to Honan towards the close of the seventh century A.D. (viz., 693-694 A.D.), bringing with him nearly 400 distinct volumes of original copies of the Sûtras and the Vinaya and Abhidharma Scriptures. He translated during the years 700-703 A.D. twenty volumes, and afterwards in 705 A.D. four other works. Altogether, between the years 700-712 A.D. he translated (with others) fifty-six distinct works in 250 chapters. Of these, the Kau-fă-kao-sang-chuen (in two parts) is an account of fifty-six priests or Buddhist converts who visited India and the neighbourhood from China and bordering districts during the latter half of the seventh century A.D. A part of these pilgrims proceeded by the southern sea-route, and a part across the deserts and mountains by the northern route to India. With respect to the former, I will call attention to the incident recorded on p. 188 of the present work, from which we gather that this route was known and used at any rate as early as Hiuen-Tsiang's time. And it would appear that Bhâskaravarman, the king of Kâmarûpa, and probably former kings of that kingdom, had this sea-route to China under their special protection. In fact, so early as the time of Fa-hian it appears to have been well established, as he returned from Ceylon to China by sea. We learn from I-tsing's account that in his time there was a flourishing mercantile and religious establishment on the coast of Sumatra, probably on the site of the present Palembang (as before suggested), where the merchants were accustomed to find shelter and ship their spices for</p>
+<p>I have alluded to this point in the Journal Canton. of the Royal Asiatic Society, October 1881, and also in Trübner's Record : there is no need therefore to repeat the arguments in this place. But I will place down here a brief resume of I-tsing's notices concerning some of these pilgrims, in the order of his book, referred to above.</p>
+<p>KAU-FA-KAO-SANG-CHUEN.</p>
+<p>(Nanj. Cat. 1491.) III. The author in the preface having alluded to the journeys of Fa-hian and Hiuen-Tsiang, who proceeded to the western countries to procure books and pay reverence to the sacred relics, passes on to notice the hardships and dangers of the route, and the difficulty of finding shelter or entertainment in the different countries visited by their successors, pilgrims to the same spots, and that in consequence of there being no temples (monasteries) set apart for Chinese priests. He then goes on to enumerate the names of the pilgrims referred to in his memoirs.</p>
+<p>1. The Shaman Hiuen-Chiu, master of the law, a native of Sin-chang, in Ta-chau. His Indian name was Prakasamati. At a very early age he became a disciple of Buddha, and when arrived at manhood, he purposed in his mind to set out to worship the sacred traces of his religion. Accordingly, in the course of the Chêng-Kwan period (627-650 A.D.), taking up his residence in the capital, he first applied himself to the acquisition of the Sanskrit (Fan) language. Then, staff in hand, travelling westward, he got beyond Kin-fu, and passing across the desert of drifting sands, he arrived by way of the Iron Gates,1 over the Snowy Peak, through Tukhâra and Tibet into North India, and finally reached the Jâlandhar country, having narrowly escaped death at the hands of robbers. He remained in Jâlandhar four years. The king of the Mung2 country caused him to be detained, and gave him all necessary entertainment. Having gained proficiency in Sanskrit literature, after a little delay, he gradually went southward and reached the Mahabôdhi (convent). There he remained four years. After this he went on to Nâlanda, where he remained three years. After this he followed the Ganges' northern course, and received the religious offerings of the king of the country. He remained here in the Sin-che and other temples, then, after three years, he returned to Loyang by way of Nepal and Tibet, after a journey of some 10,000 li. Hiuen-Chiu after this, in the year 664 A.D., returned to Kaśmir, where he found an aged Brahman called Lokayata, with whom he returned to Loyang. And now being pressed to set out again, he passed by way of the piled-up rocks (asmakuta) along the steep and craggy road that leads across rope-bridges into Tibet. Having escaped with his life from a band of robbers, he arrived at the borders of North India. Here he met with the Chinese envoy,8 who accompanied him and Lokayata to the Marâthâ country in Western India. Here he met the Mung king, and, in obedience to his instruction, remained there for four years. Proceeding to South India, he purposed to return to Tangut, taking with him various</p>
+<p>He reached the Vajrasâna, and sorts of medicines. passed on to Nâlanda, where I-tsing met him. And now, having fulfilled the purpose of his life, he found the way through Nepal blocked by Tibetan hordes, and the road<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">12</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">13</a></sup> through Kapiśa in the hands of the Arabs. Then he returned to the Grihdrakuta peak and the Bamboo garden, but could find no solution of his doubts; so retiring to the Amrâvat country in Mid-India, he died there, aged sixty odd years.1 2. Taou-hi, a doctor of the law, of the district of Lih- Shing, the department Tsa'i-chau. He was called by the Sanskrit name Śrideva. He went by the northern route through Tibet towards India, visited the Mahabôdhi, and paid respect to the sacred traces, and during some years dwelt in the Nalanda monastery and in the Kuśi country. The Mung king of Amravat paid him great respect. Whilst in the Nâlanda monastery he studied books of the Great Vehicle; whilst in the Chu-popun-na (Dåvavåna) temple (the temple of the cremation) he studied the Vinaya pitaka, and practised himself in the Sabdavidya, a synopsis of which he drew up in the square and grass characters. Whilst in the Mahâbodhi temple he engraved one tablet in Chinese, giving an account of things new and old in China. He also wrote (copied ?) some four hundred chapters of sûtras and sâstras whilst at Nâlanda. I-tsing, although in the west, did not see him, but whilst dwelling in the Amrâvat country, he sickened and died, aged fifty years. 3. Sse-pin, a doctor of the law, a man of Ts'ai-chau, well versed in the Sanskrit forms of magic incantation. He accompanied Hiuen-chin from North India to Western India. Arrived at Amarakova (?), he dwelt in the Royal Temple, where he met with Taou-Hi; they remained here for one year together, when Sse-pin sickened and died, aged thirty-five years. 4. Aryavarman, a man of Sin-lo (Corea), left Chang'an A.D. 638. He set out with a view to recover the true teaching and to adore the sacred relics. He dwelt in the<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">14</a></sup> Nâlanda Temple, copying out many Sûtras. He had left the eastern borders of Corea, and now bathed in the Dragon pool of Nâlanda. Here he died, aged seventy odd years. 5. Hwui-nich, a Corean, set out for India 638 A.D., arrived at the Nâlanda Temple, and there studied the sacred books and reverenced the holy traces.</p>
+<p>I-tsing found some writing he had left in the temple, where also he had left his Sanskrit MSS. The priests said he died the same year, about sixty years of age. 6. Hiuen-Ta'i, a doctor of the law, a Corean, called by the Sanskrit name of Sarvajñanadeva. In the year Yung-hwei (650 A.D.) he went by the Tibetan road through Nepal to Mid-India; he there worshipped the relics at the Bôdhi Tree. Afterwards going to the Tukhâra country, he met Taou-hi, with whom he returned to the Ta-hsio Temple (Mahabôdhi). Afterwards he returned to China, and was not heard of again. 7. Hiuen-hau, a doctor of the law, a Corean, went with Hiuen-chin, in the middle of the Cheng-kwan period, to India, and reaching the Ta-hsio Temple, he died there. 8. Two priests of Corea, names unknown, started from Chang'an by the southern sea-route and came to Śribhoja. They died in the country of Po-lu-sse, to the westward (the western portion of Sumatra).</p>
+<p>9. Buddhadharma, a man of To-ho-shi-li (Tushara or Turkhâra), of great size and strength. He became a priest, and being of a gentle disposition, he wandered through the nine provinces of China, and was everywhere received. Afterwards he went to the west to worship the sacred traces. I-tsing saw him at Nâlanda; afterwards he went to the north when about fifty years old.</p>
+<p>10. Taou-fang, a doctor of the law, of Ping-chau, went by way of the Sandy Desert and the Tsih rock to Nepal, and afterwards came to the Ta-hsio Temple, where he remained several years; he then returned to Nepal, where he still is.</p>
+<p>11. Taou-sing, a doctor of the law, of Ping-chau, called in Sanskrit Chandradeva, in the last year of the Chéngkwan period (649 A.D.) went by the Tu-fan (Tibetan) road to Mid-India; he arrived at the Bôdhi Temple, where he worshipped the chaityas; afterwards he went to Nalanda. After that, going twelve stages to the eastward, he came to the King's Temple, where they study only the Little Vehicle. He remained here many years, learning the books of the Tripitaka according to the Hinayana. Returning to China through Nepal, he died. 12. Shang-tih, a contemplative priest, of Ping-chau. He longed for the joys of the Western Paradise, and, with the view of being born there, he devoted himself to a life of purity and religion (reciting the name of Buddha). He vowed to write out the whole of the Prajña-Sútra, occupying 10,000 chapters. Desiring to worship the sacred vestiges, and so by this to secure for himself the greater merit, with a view to a birth in that heaven, he travelled through the nine provinces (of China), desiring wherever he went to labour in the conversion of men and to write the sacred books. Coming to the coast, he embarked in a ship for Kalinga.1 Thence he proceeded by sea to the Malaya country, and thence wishing to go to Mid-India, he embarked in a merchant-ship for that purpose.</p>
+<p>Being taken in a storm, the ship began to founder, and the sailors and merchants were all struggling with one another to get aboard a little boat that was near. The captain of the ship being a believer, and anxious to save the priest, called out to him with a loud voice to come aboard the boat, but Shang-tih replied, "I will not come; save the other people." And so he remained silently absorbed, as if a brief term of life were agreeable to one possessed of the heart of Bôdhi. Having refused all help, he clasped his hands in adoration, and looking towards the west, he repeated the sacred name of Amita, and when the ship went down these were his last words. He was about fifty<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">15</a></sup> years of age. He had a follower unknown to me, who also perished with his master, also calling on the name of Amita Buddha. 13. Matisimha, a man of the capital, his common name being Wong-po. This man accompanied the priest Sse-pin, and arriving at the Middle Land, dwelt in the Sin-ché</p>
+<p>Finding his progress little in the Sanskrit Temple. language, he returned homewards by way of Nepal, and died on the way there, æt. 40. 14. Yuan-hwui, a doctor of the law, according to report offspring of the commander-in-chief Ngan. Leaving North India, he dwelt in Kasmir, and took charge of the royal elephants. The king of this country delighted day by day in going to the different temples, the Dragon-Lake Mountain Temple, the Kung Yang Temple. This is where the 500 Rahats received charity. Here also the venerable Madyantika, the disciple of Ananda, converted the Dragon King. Having remained here some years, he went southwards and came to the great Bôdhi Temple, where he worshipped the Bôdhi Tree, beheld the Lake of "Mu-chin" (Muchhalinda), ascended the Vulture Peak, &amp;c. After this he went back to Nepal and died there. 15. Again, there was a man who accompanied the envoy by the northern route to the Baktra country, and lodged in the Nâva-vihâra in Balkh. In this establishment the principles of the Little Vehicle were taught. Having become a priest, he took the name of Chittavarma. Having received the precepts, he declined to eat the three pure things, on which the master of the convent said, "Tathâgata, our Great Master, permitted five things (as food); why do you object to them?" He answered, "All the books of the Great Vehicle forbid them; this is what I formerly practised; I cannot now bring myself to change."</p>
+<p>The superior answered, "I have established a practice here in agreement with the three sacred collections, and you follow your own interpretation, which is contrary to mine. I cannot permit this difference of opinion; I cease to be your</p>
+<p>Chittavarma was thus reluctantly obliged to master." yield. Then having learned a little Sanskrit, he returned by the northern route. I know no more about him.</p>
+<p>16. Again, there were two men who lived in Nepal; they were the children of the wet-nurse of the Duke-Prince of Tibet (Tufan). They both were ordained, but one went back to lay life. They lived in the Temple of the Heavenly Kings. They spoke Sanskrit well and understood Sanskrit books.</p>
+<p>17. Lung, a doctor of the law; I know not whence he came. In the Ching Kwan period (627-650 A.D.) he went by the northern route to North India, wishing to visit the sacred spots. In Mid-India he got a Sanskrit copy of the Fä-hwa (Lotus of the Good Law), and having gone to Gandhâra, he died there.</p>
+<p>18. Ming-Yuen, a man of Yih-chau, a doctor of the law, whose Sanskrit name was Chinta-deva. He embarked in a ship of Cochin-China, and came to the Kalinga country, and thence to Ceylon. 19. I-long, a priest of Yih-chau, well versed in the Vinaya Pitaka, and in the interpretation of the Yoya, set forth from Chang'an with a priest, Chi-ngan, of his own province, and an eminent man called I-hiuen, and after travelling through the southern provinces came to Niau- Lui, and there embarked on board a merchant-ship. Having arrived at Langkia (Kamalanka?), Chi-ngan died. I-long, with his other companion, went on to Ceylon, where they worshipped the Tooth, and having obtained various books, returned through Western India. It is not known where he is now residing. He has not been heard of in Mid-India. 20. I-tsing next refers to a priest of Yih-chau named<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">16</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">17</a></sup> 21. The next notice is of the life of a priest called Wan-ki of Kiau-chau, who spent ten years in the Southern Sea, and was very learned in the language of Kun-lun (Condore), and partly acquainted with Sanskrit. afterwards retired to a lay life and resided at Shi-lo-fo-shi (Sribhôja). 22. Another priest called Mocha-Deva, a Cochin-Chinese, went to India by the southern sea-route, and having visited all the countries of that part, arrived at the Mahâbodhi Temple, where he adored the sacred relics, and died æt. 24. 23. Kwei-chung (the disciple of Ming-yuen, No. 18), another priest of Cochin-China, went by the Southern Sea with his master, Ming-yuen, to Ceylon; afterwards in company with him proceeded to the Bôdhi Tree, and afterwards to Rajagriha, and being taken sick in the Bamboo garden (Veluvana), he died there, aged thirty years. 24. Huui Yen, a doctor of the law, of Kwai-chau, was a pupil of Hing-Kung; he went to Simhala, and remained there. Whether he is dead or alive 1 know not. 25. Sin-chin, a doctor of the law, his country not known. His Sanskrit name Charita-varma. Taking the northern route, he arrived in the Western country, and after the customary reverence, he lived in the Sin-ché Temple. In an upper room of this temple he constructed a sick chamber, and left it for ever for the use of sick brothers. He himself died here. Some days before his death, in the middle of the night, he suddenly exclaimed, "There is Bôdhisattva, with outstretched hand, beckoning me to his lovely abode;" and then, closing his hands, with a long sigh he expired, æt. thirty-five. 26. Chi Hing, a doctor of the law, of Ngai-Chau, his Sanskrit name Prajña-Deva, went to the Western region, and afterwards dwelt in the Sin-che Temple, north of the river Ganges, and died there, aged about fifty years. 27. We next read of a priest of the Mahâyana school called Tang, or "the lamp" (dipa), who went with his parents when young to the land of Dvdrapati (Sandoway in Burmah), and there became a priest. He returned with the Chinese envoy to the capital. Afterwards he went by the southern sea-route to Ceylon, where he worshippedthe Tooth; and then proceeding through South India and crossing into Eastern India, arriving at Tamralipti: being attacked by robbers at the mouth of the river, he barelyescaped with his life; he resided at Tamralipti for twelve years, having perfected himself in Sanskrit; he then pro-ceeded to Nâlanda and Buddha Gayâ, then to Vaiśâli and the Kuśi country, and finally died at Kuśinagara, in the Pari-Nirvâna Temple. 28. Sanghavarma, a man of Samarkand, when young crossed the Sandy Desert and came to China. Afterwards, in company with the envoy, he came to the Great BôdhiTemple and the Vajrâsana, where he burnt lamps in worship for seven days and seven nights continuously. Moreover, in the Bôdhi Hall, under the Tree of Asoka, he carved a figure of Buddha and of Kwan-tseu-tsai Bodhisattva. He then returned to China. Afterwards, being sent to Kwai-chau (Cochin-China), there was great scarcity of food there. He daily distributed food, and was so affected by the sorrows of the fatherless and bereaved orphans, that he was moved to tears as he visited them. He was on this account named the weeping Bodhisattva. He died shortly afterwards from infection caught there, which soon terminated fatally, æt. about sixty. 29. Two priests of Kao-chang went to Mid-India, and died on the voyage. Their Chinese books are at Śribhoja. 30. Wan-yun, a doctor of the law, of Loyang, travelling through the southern parts of China, came to Cochin-China, thence went by ship to Kalinga, where he died. 31. I-hwui, a man of Loyang, of eminent ability, set out for India to recover some copies of Sanskrit (Fan) books. He died æt. 30. 32. Three priests set out by the northern route for Udyâna, and also for the place of Buddha's skull-bone. They are said to have died there. 33. Hwui Lun, a Corean, otherwise called Prajñavarma, came by sea from his own country to Fuchau, and proceeded thence to Chang'an. Following after the priest Hiven-chin (No. I, p. xiii.), he reached the West, and during ten years dwelt in the Amrâvat country and in the Sin-ché Temple (north of the Ganges). Passing through the eastern frontiers, and thence proceeding northward, he came to the Tu-ho-lo (Tukhara) Temple. This temple was originally built by the Tukhâra people for their own priests. The establishment is called Gandharasanda. the west is the Kapiśa Temple. The priests of this establishment study the Little Vehicle. Priests from the north also dwell here. The temple is called Gunacharita. Two stages to the east of the Mahdbhôdi1 is a temple called Kiu-lu-kia.2 It was built long ago by a king of the Kiu-lu-ka country, a southern kingdom (Kurukshetra?). Although poor, this establishment is strict in its teaching. Recently, a king called Sun-Army (Adityasena), built by the side of the old temple another, which is now newly finished. Priests from the south occupy this temple. About forty stages east of this, following the course of the Ganges, is the Deer Temple, and not far from this is a ruined establishment, with only its foundations remaining, called the Tchina (or China) Temple. Tradition says that formerly a Mahârâja called Śrigupta built this temple for the use of Chinese priests. He was prompted to do so by the arrival of about twenty priests of that country who had travelled from Sz'chuen to the Mahâbhôdi Temple to pay their worship. Being impressed by their pious de-<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">18</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">19</a></sup> meanour, he gave them the land and the revenues of about twenty villages as an endowment. This occurred some 500 years ago. The land has now reverted to the king of Eastern India, whose name is Devavarma, but he is said to be willing to give back the temple-land and the endowment in case any priests come from China. The Mahâbhôdi Temple, near the Diamond Throne (i.e., at Gaya), was built by a king of Ceylon for the use of priests of that</p>
+<p>The Nâlanda Temple, which is seven stages country. north-east of the Mahâbhôdi, was built by an old king, Śri-Śakrâditya, for a Bhikshu of North India called Raja- Bhaja. After beginning it he was much obstructed, but his descendants finished it, and made it the most magnificent establishment in Jambudvîpa. This building of Nâlanda stands four-square, like a city precinct. The gates (porches) have overlapping eaves covered by tiles. The buildings (gates ?) are of three storeys, each storey about twelve feet in height. Outside the western gate of the great hall of the temple is a large stupa and various châityas, each erected over different sacred vestiges, and adorned with every kind of precious substance. The superior is a very old man; the Karmadana or Viharaswami or Viharapala is the chief officer after the superior, and to him the utmost deference is paid. This is the only temple in which, by imperial order, a water-clock is kept to determine the right time.</p>
+<p>The night is divided into three watches, during the first and last of which there are religious services; in the middle watch, as the priests may desire, they can watch or repose. The method in which this clock determines the time is fully described in the "Ki-kwci-ch'uen." The temple is called Sri Nalanda Vihara, after the name of the Nâga called Nanda. The great temple opens to the west. Going about twenty paces from the gate, there is a stupa about 100 feet high. This is where the Lord of the World (Lokanátha) kept Wass (the season of the rains) for three months; the Sanskrit name is Malagandhakoti. Northwards fifty paces is a great stûpa, even higher than the other; this was built by Baldditya-very much reverenced-in it is a figure of Buddha turning the wheel of the law. South-west is a little chditya about ten feet high. This commemorates the place where the Brahman, with the bird in his hand, asked questions: the Chinese expression Su-li fau-to means just the same as this. To the west of the Malagandha Hall is the tooth-brush tree of Buddha. On a raised space is the ground where Buddha walked. It is about two cubits wide, fourteen or fifteen long, and two high. There are lotus flowers carved out of the stone, a foot high, fourteen or fifteen in number, to denote his steps. Going from the temple south to Rajagriha is thirty li. The Vulture Peak and the Bambu Garden are close to this city. Going S.W. to the Mahâbôdhi is seven stages (yojanas). To Vaisali is twenty-five stages north. To the Deer Park twenty or so stages west. East to Tamralipti is sixty or seventy stages. This is the place for embarking for China from Eastern India and close to the sea.</p>
+<p>There are about 3500 priests in the temple at Nalanda, which is supported by revenues derived from land (villages) given by a succession of kings to the monastery.</p>
+<p>34. Taou-lin, a priest of King-chau (in Hupeh), whose Sanskrit name was Silaprabha, embarked in a foreign ship, and passing the copper-pillars, stretched away to Lanka (Kamalanká); after passing along the Kalinga coast he came to the country of the naked men. He then proceeded to Tamralipti, where he passed three years learning the Sanskrit language. After visiting the Vajrasana and worshipping the Bôdhi Tree, he passed to Nalanda. where he studied the Kosha, and after a year or two went to the Vulture Peak, near Râjagriha, and finally proceeded to South India.</p>
+<p>35. Tan-Kwong, a priest of the same district in China. went to India by the southern sea-route, and having arrived at A-li-ki-lo (Arakan ?), he was reported to have found much favour with the king of that country, and to have got a temple built and books and images; in the end, as was supposed, he died there.</p>
+<p>36. Huui-ming, another priest from the same district, set out to go to India by the southern sea-route, but the ship being baffled by contrary winds, put in at Tung-chu (copper pillars), erected by Ma-yuen, and after stopping at Shang-king, returned to China. 37. Hiuen-ta, a priest of Kung-chow and the district of Kiang Ning, was a man of high family. He appears to have accompanied an envoy in a Persian ship to the southern seas. Having arrived at Fo-shai (Sribhôja), he remained there six months studying the Sabdavidya; the king was highly courteous, and on the occasion of his sending a present to the country of Mo-lo-yu (Malaya), Hiven-ta proceeded there, and remained two months. He then went on to Quedah, and then at the end of winter went in the royal ship towards Eastern India. Going north from Quedah, after ten days or so they came to the country of the naked men. For two or three lis along the eastern shore there were nothing but cocoa-nut trees and forests of betel-vines. The people, when they saw the ship, came alongside in little boats with the greatest clamour; there were upwards of one hundred such boats filled with cocoa-nuts and plantains; they had also baskets, &amp;c., made of rattan; they desired to exchange these things for whatever we had that they fancied, but they liked nothing so much as bits of iron. A piece of this metal two fingers' length in size would buy as many as five or ten cocoa-nuts. The men here are all naked, the women wear a girdle of leaves; the sailors in joke offered them clothes, but they made signs that they did not want any such articles. This country, according to report, is south-west of Sz'-ch'uan. The country produces no iron and very little gold and silver; the people live on cocoa-nuts and some esculent roots, but have very little rice or cereals. Iron is very valuable; they call it Lu-a. The men are not quite black, of middling height, they use poisoned arrows, one of which is fatal. Going for half a month in a north-west direction, we come to Tamralipti, which is the southern district of East India. This place is some sixty stages or more from Nålanda and the Bôdhi Tree. Meeting the priest called "Lamp of the Great Vehicle" (Mahayana dipa) in this place, they remained together there one year, learning Sanskrit and practising themselves in the Sabda-sâstra. They then went on with some hundred or so merchantmen towards Central India. When about ten days' journey from the Mahâbôdhi, in a narrow pass, the road being bad and slippery, Hiuen-ta was left behind and attacked by robbers, who stripped him and left him half dead. At sundown some villagers rescued him and gave him a garment. Going on north, he came to Nâlanda, and after visiting all the sacred spots in the neighbourhood, he remained at Nâlanda ten years, and then going back to Tamralipti, he returned to Quedah, and with all his books and translations, amounting in all to 500,000 ślokas, enough to fill a thousand volumes, he remained at Śribhôja.</p>
+<p>38. Shen-hing, a priest of Sin-Chow, also went to Śribhoja, where he died.</p>
+<p>39. The priest Ling-wan, having gone through Annam, came to India, and erected under the Bôdhi Tree a figure of Maitreya Bodhisattva one cubit in height, and of exquisite character.</p>
+<p>40. Seng-chi, a priest and companion of the former, went to India by the southern sea-route, and arrived at Samotata. The king of that country, named Râjabhata (or patu), a Upâsaka, greatly reverenced the three objects of worship, and devoted himself to his religious duties. 41. A priest, Chi-sz, is mentioned, who went to the south and resided at Shang-king, near Cochin-China. He then went south to Śribhôja, and afterwards proceeded to India. 42. A priest, Wou Hing (Prajñadeva), in company with the last, left Hainan with an easterly wind; after a month he arrived at Śribhôja. He then went in the royal ship for fifteen days to Malaya, in another fifteen days to Quedah, then waiting till the end of winter, going west for thirty days he arrived at Naga-vadana (Nagapatam?), whence after two days' sca-voyage he came to Simhapura (Ceylon). He there worshipped the sacred tooth, and then going N.E. for a month, arrived at the country of O-li-ki-lo. This is the eastern limit of East India. It is a part of Jambudvîpa. After this he proceeded to the Mahâbôdhi Temple. Having rested here, he returned to Nalanda and studied the Yoga, Kosha, and other works. Moved with a desire to find copies of the Vinaya, he repaired to the Tiladaka Temple. In the end he died at Nâlanda. 43. Fa-shin also started by the southern route, and after passing Shang-king (Saigon), Ku-long, Kaling, and Quedah, he died. Putting together these notices, we may conclude that the sea-route between China and India in the early years of the Tang dynasty was by way of Java, Sumatra, the Straits of Malacca, the coast of Burma and Arakan, to Tamralipti, or else by the more adventurous way of Ceylon from Quedah. It seems that the Condore Islands were a centre of trade, and that the language of the natives of these islands was used generally through the Southern Seas; at least I-tsing speaks of himself as interpreting the language at Śribhôja (vide p. xv. n.). We have one or two points of some certainty in the itinerary of these pilgrims. For instance, in the Si-yu-ki, Hiuen-Tsiang (Records, ii. 200) says that to the N.E. of Samotata is the country called Śrikshetra, to the S.E. of this is Kamalangka, to the east of this is Darapati (read Dvårapati). This country has been identified by Captain St. John (Phanix, May 1872) with old Tung-oo and Sandoway in Burma, lat. 18° 20' N. long. 94° 20' E.; it is, in fact the "door land" between Burma and Siam; this latter being called Champa or Lin-I. Hiuen-Tsiang remarks that to the S.W. of Lin-I, or Siam, is the country of the Yavanas, or, as they are called in his text, the Yen-mo-na. We do not read of this country in I-tsing; it may perhaps represent Cambodia. IV. Another work of some importance written by I-tsing is the following :--</p>
+<p>NAN-HAE-KI-KWEI-NIU-FA-CH'UEN.</p>
+<p>(Nanj. Cut. 1492.) This work, in four chapters, was compiled by I-tsing, and forwarded to China "by one returning to the inner land." to be arranged and published. It relates to matters connected with the religious customs of India and some other districts (Southern Sea islands) visited by I-tsing, or gathered from others who had visited these places, during the time of his absence on foreign travel. Passing by the introduction, which refers to the origin of the world and its orderly arrangement, I-tsing (or his editor) next alludes to the number of the Buddhist schools (Nikdyas), and the various countries in which they flourished. The chief schools of independent origin-but depending on distinct tradition-he names, are these :---</p>
+<p>I. The Âryamahâsanghiti, divided into seven branches. 2. The Âryasthaviras, divided into three branches, the Tripitaka more or less like the former. 3. Åryamûlasarvâstavâdins, divided into four branches, the Tripitaka more or less like the former. 4. The Aryasammatiyes, divided into four branches. The Tripitaka differs in its number of stanzas from the former, and the school has other divergences. These schools, with their sub-branches, compose the eighteen sects into which Buddhism was divided at an early date (the century following the Nirvâna). In the country of Magadha, he observes, each of the four schools is in a flourishing condition. In the Marâtha country and in Sindh the Sammativa school is chiefly followed. In the north the Sarvâstavâdins and Mahâsanghikas are met with; in the southern borders the Mahâsthaviras are principally found. The others are little known. On the eastern outskirting countries the four schools are intermingled. [From Nålanda, five hundred stages east, is the frontier land referred to. For these countries vide Records, ii. 200.] In Ceylon the Sthavira school alone flourishes; the Mahâsañghikas are expelled. With respect to the ten countries known as the Southern Sea islands,1 the Mûlasarvâstavâdins and the Sammatîyas are principally found; the other two schools at the present time are seldom met with. The teaching of the Little Vehicle is principally affected; in Mo-lo-yau, however, the Great Vehicle is studied also. Some of these islands may be perhaps 100 li in circuit, others several hundred li, and some 100 stages round. It is difficult to calculate distances on the great ocean, but the best skilled merchantmen know that they first arrive at Kiu-lun (called by the Cochin-China ambassadors Kwan-lun).2<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">20</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">21</a></sup> In Champa (otherwise called Lin-I), the Sammatiya school is chiefly found, with a few Sarvâstavâdins. month's voyage south west is Annam. Formerly the people sacrificed to Heaven, but afterwards the law of Buddha flourished; now a wicked king has destroyed the priests, and all the heretics live mixed together. This is the southern point of Jambudvipa. Speaking generally, the Great Vehicle prevails in the north, the teaching of the Little Vehicle in the south. In some parts of China the Great Vehicle is in favour, but with these exceptions the Great and Little Vehicle are intermingled without distinction. In both cases the rules of moral conduct and the four truths are taught, but in the Great Vehicle they worship the Bodhisattvas, but not in the teaching of the Little Vehicle. With respect to the Great Vehicle, there are only two branches, viz., (I) the Chung-kwan (Mâdyamikas?); (2) the Yôga system. The Mâdyamîkas regard all outward phenomena as empty and substantially unreal. The Yôgas regard outward things as nothing, inward things as everything. Things are just what they appear to cognition. And so with respect to the sacred doctrine, it is true to one and false to another; there is no positive certainty for all. The great aim is to reach that shore,1 and to stem the tide of life. After some further remarks, I-tsing proceeds to say that his records are framed on the teaching of the Mulasarvastavâdin school, divided into three branches :-- I. The Dharmaguptas; 2. the Mahisâsakas; 3. the Kâsyapiyas. In Udyâna, Karashar, and Khotan there is a mixture of doctrine We will now pass on to give the headings of the chapters in the work under notice :----<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">22</a></sup></p>
+<p>THE NAMES OF THE FORTY CHAPTERS OF THE</p>
+<p>NAN-HAE-KI-KWEI-NIII.</p>
+<p>I. The evil of disregarding the observation of the season of rest (Vass).</p>
+<p>2. Right decorum in the presence of the honoured one (images or paintings of the honoured one or ones).</p>
+<p>3. The diminutive seats to be used whilst eating or reposing.</p>
+<p>4. On the necessary cleansing of food vessels and personal preparation.</p>
+<p>5. On cleansing after meals.</p>
+<p>6. On the two sorts of water-pitchers.</p>
+<p>7. On the early inspection with regard to insects.</p>
+<p>8. On the early tooth-cleansing wood (brush).</p>
+<p>o. Rules on undertaking religious fasts. 10. On special requirements as to raiment and food. 11. As to the different kinds of vestments. 12. On special rules as to female clothing. 13. Rules as to sacred (pure) enclosures. 14. The resting-time of the community (the five grades). 15. The period called Pravarana (relaxation after Vass). 16. On the mode of eating food (with chop-sticks). 17. On proper rules as to the seasons or hours of religious worship. 18. On articles of private property. 19. Rules and regulations for ordination. 20. The proper occasions for ablutions. 21. On seats used, and personal accommodation whilst seated. 22. On rules concerning apartments for sleeping and resting. 23. On the advantage of proper exercise to health. 24. Worship not mutually dependent. 25. On the way of personal behaviour to a teacher. 26. On the way of conduct towards strangers (priests). 27. On symptoms of bodily illness. 28. On medical rules. 29. On exceptional medical treatment (for offensive ailments). 30. On turning to the right in worship. 31. On rules of decorum in cleansing the sacred objects of worship. 32. On chanting in worship. 33. On reverence to sacred objects. 34. On rules for learning in the West. 35. On the propriety of long hair. 36. On disposing of the property of a deceased monk. 37. On property allowed to the fraternity. 38. On cremation. 39. On charges brought by low or depraved men. 40. The unselfish character of the old worthies. So far the headings of the chapters of this most important but obscure work. It is to be hoped that the promised translation by a Japanese scholar may soon appear; the contents of the various chapters, as I have summarised them for my own reference, show me that the book, when clearly translated, will shed an unexpected light on many dark passages of Indian history. The entire number of books translated by I-Tsing, as we have before remarked, amounted to fifty-six. I need allude to none of these on the present occasion, except to say that their names may be found in Mr. Nanjio's Catalogue of the Buddhist Tripitaka (Appendix II., p. 441). With respect, however, to the small tract numbered 1441 in the Catalogue, I may add that I am now printing the original text, which I hope to publish shortly with an English translation and notes. In commending the present rather laborious work to the notice of the public, I must regret its many defects, and at the same time apologise both to the Publishers and my Readers for the long delay in completing the task I under-</p>
+<p>Responsibilities which have increased with increastook. ing years, and flagging energies, the result of long sickness, must be my excuse. But I may not conclude without sincerely thanking those who have supported me in my labours, and especially his Lordship the Secretary of State for India and his Grace the Duke of Northumberland, from both of whom I have received material assistance. GREENS NORTON RECTORY.</p>
+<p>HISTORY</p>
+<p>OF THE EARLY LIFE OF HIUEN-TSIANG</p>
+<p>AND OF</p>
+<p>HIS TRAVELS IN THE WESTERN WORLD. Begins with the birth (of Hiven-Tsiang) in Kow-shi, and ends with the account of his arrival at Kau-Chang. THE infant name of the Master of the Law1 was Hiuen- Tsiang; his ordinary family name was Chin: he was a native of Chin-Liu. He descended from Chang-Kong, who during the Han dynasty was lord of Tai-K'iu.</p>
+<p>His great-grandfather, whose name was Kin, was prefect of Shang-Tang, under the after-Wei dynasty.</p>
+<p>His grandfather Kong, by his distinguished scholarship, obtained employment in the public service. During the Ts'i dynasty he was appointed president of the Imperial College,2 having, as endowment, the revenues of the town of Chow-nan: he thus founded the fortunes of his descendants: he also was born in the district of Kow-</p>
+<p>His father Hwui was distinguished for his superior shi.<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">23</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">24</a></sup> abilities, the elegance of his manners and his moderation. At an early age he (i.e., the father of Hiuen-Tsiang) began</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0053.jpg" alt="Page 53 of the scan: a picture, a plate or a page with little text." loading="lazy" width="497" height="821">
+<figcaption><strong>Scan page 53.</strong> Page 53 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 25–54 of the <a href="https://archive.org/details/in.ernet.dli.2015.215807">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>With respect to Tathågata-Råja,e.g., the phrase used in the originaldoes not mean “his son,” but “hisdirect descendant,” and this goes far&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>I think it is abundantly clearfrom the evidence of Chinese tradi-</p>
+<p>tions that the Patriarch Nagarjuna</p>
+<p>and the Bhikshu Nagasena (who disto reconcile this account with that</p>
+<p>puted with Menander) are distinctpersons. The first (as I have shown found in the Si-yu-ki. Again, with reference to the remark</p>
+<p>in some papers written for the In-dian Antiquary) was an innovator,and more or less given to magical Again, with reference to the remarkof Hwui-li found on page 112 infra,that the Nålanda monastery wasfounded 700 years before the timeof Hiuen-Tsiang, this, as I have ob-served (in the note), clears up the dateof Sakr</p>
+<p>practices; the latter was a learned</p>
+<p>Bhikshu engrossed in metaphysical</p>
+<p>studies.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>So says Taou-Sün in his history</p>
+<p>of the Såkya family.4 For some remarks on this point,</p>
+<p>vide Indian Antiquary, May 1888,p. 126, c. 1. Cf. also Schiefner'sTaranatha, p. 303. the Si-yu-ki, must be accepted loosely.The foundation of the convent would be about 80 B.C.&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>M. Julien restores these symbols to Baranoulagiri, and accepts the in-terpretation given by Huen-Tsiang,viz., "the black peak." Before Ihad been able to consult any parallelrecord I was satisfied that this re-</p>
+<p>five-yearly religious assembly (Pañcha-</p>
+<p>rassa-parishad), the Chinese symbols are pan-cha-yuc-sse (hunui), where yue record I was satisfied that this re-storation was wrong, and in a paperread before the Royal Asiatic Society,J. R. A. S., vol. xv. part 3, I ven-tured to assert that the Chinese char-acter "fung," "a peak," was a mis-</p>
+<p>are pan-cha-yuc-sse (kanui), where yueevidently corresponds to va. Again,throughout Taou-Sün's work on thehistory of the Såkyas, the symbolsfor Chakkavat are cha-ka-yue, whereagain yue is equivalent to vat. Andso aga Durga. I was gratified some months afterwards to find in Taou-Sün a com-plete confirmation of my opinion, ashe in his account of this district</p>
+<p>Koți). Caspian. Were the Vajjis or Vatis, then, a people allied to&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Viz., in many passages in theworks of Sang-yui and Taou-Sün.4 The symbol chi is convertiblewith ii (as before noticed).5 I have called attention to theequipment, &amp;c., of the Lidéchavis invol. xix., Sacred&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>I cannot suppose that he meantto say that the different storeys were constructed in the shape of the animals by emblems of these animals.
+2 Cl. the figure of Mithra in Dr.
+Bruce's Linerarium Scylentrinale,
+and also "Abstract of Four Lectures,"</p>
+<p>257, n. 2. p. 159.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>In confirmation, I would againrefer to the testimony of the sculp-tures at Sanchi; vide my short anduncorrected paper, J. R. A. S., Jan-&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Cf. Sir H. Rawlinson, J. R. A. S.,</p>
+<p>xv. p. 258.
+4 "Blind heretics;" vide Zenda-vesta by Darmesteter and Mills, pass.
+5 Derefsh-i-Kavani.
+6 Vide paper by M. Aurel Stein,Ind. Antiq., April 1888. uary 1882.2 Collected Essays, Trübner's edition, p. 17.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>The Kushans are constantly men- The Australia are constantly included in the constant of the symbol lih correspond with the Accadian lik or lig, ride p. 46, in/ra, n. 5.
+* Records, vol. i. p. 35.
+* It is curious that the Mallas are i.e., power as interpreting this language at Śri-bhoja. We learn too from othersources that these Condore negroes&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Records, &amp;c., vol. ii. p. 96.*2 It is curious to find that the inhabitants of the Condore Islands atthis time were of the Negro type, with</p>
+<p>were largely used as servants or slaves thick woolly hair, and that their lan-</p>
+<p>at Canton and Southern China about guage was used in all the neighbouring districts. I-tsing speaks of himself</p>
+<p>this time.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>The expression chief-priests, on the page referred to; is equal to Stkaviras.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Vide Buddhist Records, &amp;c., p. 36, 119. 2 There is much mention of the fung king in I-tsing; is he the une as the Balá-rai who seems to 1 Vide Records, p. 176 n., and p. 242 n. 119.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>There is much mention of theMung king in I-tsing; is he thesame as the Balá-rai who seems to&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>With respect to the other priests the Amaravati country vide Records, named by I-tsing, we can only here ii. 209, n. 70. give an abstract of his notices. For&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>The coast of Annam.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Huining. He left China by sea for the south in the year 665 A.D., and passed three years in the country called Ho-ling.1&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Kalinga.&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>It is doubtful whether the Maha-&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>This may be restored to Kuruka, bhôdi named here does not referto the Tu-ho-lo Temple mentioned</p>
+<p>and may possibly refer to the Kuru</p>
+<p>country. above.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Reckoning from the west, thenames of the islands are, Po-lu-see,Mo-lo-yan (the same as Shi-li-fo-yan),&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>The people of this country alone</p>
+<p>have woolly hair and black skins.With this exception, the people ofall the other countries are like those Mo-ho-siu, Ho-ling, Tan-Tan, Pwan-pwan, Po-li, Kiu-lun, Fo-shi-po-lo,Ho-shen. Mo-kia-man, and otherlittle islands not catalogued.</p>
+<p>of China,-Ch. Ed.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>That shore, i.e., the other side of the stream of transmigration.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>This title, which corresponds to the Chinese Fa-sse, will be applied to Hiven-Tsiang throughout the present work.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>Old University at Peking.&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="book-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. BOOK I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. BOOK I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

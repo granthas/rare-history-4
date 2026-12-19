@@ -1,0 +1,653 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-4/rare-history-4/lib-report00cunngoog-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="archeological-report-1861-62.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3631ae3495"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Archaeological Survey of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="archaelogical-survey-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ARCHAELOGICAL SURVEY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="archeological-report-1861-62.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ARCHEOLOGICAL REPORT: 1861-62
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-operations-of-the-archaeological-surveyor-to-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. REPORT OF OPERATIONS OF THE ARCHAEOLOGICAL SURVEYOR TO THE GOVERNMENT OF INDIA DURING SEASON 1862-63
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>of the steps which led to the discovery; but as his letters to me convey a much more vivid and lively account of the untiring perseverance which secured his success, I will give a connected version of the discovery in his own spirited language by extracts from his letters</p>
+<p>11th May 1837.—“ Here are two plates addressed to me by Harkness on the part of J. R. Steuart, quarto engravings of 28 Saurashtra coins, all Chaitya reverses, and very legible inscriptions, which are done in large on the next plate. Oh! but we must decipher them! I’ll warrant they have not touched them at home yet. Here to amuse you try your hand on this” (here follows a copy of three of the coin legends, with the letters forming the words Rajnah and Kshatrapasa, each of which occurs twice, marked, respectively, 1, 2, 3, 4, 5, 6, shewing that he had begun to analyze them the same day).</p>
+<p>12th May, 7 o'clock, a. m.—‘ You may save yourself any further trouble. I have made them all out this very moment on first inspection. Take a few examples (here follow both the original legends and the Nagari renderings) 1 to 4—Raja Kritiamasa Rudra Séhasa Swdémi Jahatuma putrasa. 5 to 8—Raja Krittamasya Sagadamta Raja Rudra Sdhasa putrasya. And thus every one of them gives the name of his father of blessed memory, and we have a train of some eight or ten names to rival the Guptas!! Hurra! I hope the chaps at home wont seize the prize first. No fear of Wilson at any rate! I must make out a plate of the names on ours added to Steuart’s, and give it immediate insertion. It is marvellously curious that, like the modern Sindhi and Mult&amp;ni, all the matras, or vowels, are omitted, and the Sanskrit terminations sya, &amp;c., pdléi or vernacularized. This confirms the reading which I had printed only a day or two ago, Vijaya Mitasa for Mitrasya, of Mithra, identifying him and the devise with our Oxpro bull coin! Bravo, we shall unravel it yet.”</p>
+<p>Here we see that, although he had mastered the greater part of these legends almost at first sight, yet the readings x INTRODUCTION. of some of the names were still doubtful. But two days later he writes as follows:</p>
+<p>Sunday (postmark, May 14, 1837).—‘‘ Look into your cabinet and see what names you have of the Saurdshtra series. Steuart’s list is as follows:</p>
+<p>Rajas Rudra Sak, son of Swdmi Janadéma.</p>
+<p>» Atri Damd ,, Rudra Sah.</p>
+<p>**The Sanskrit on these coins is beautiful, being in the genitive case after the Greek fashion. We have Rajnya for Raja, Atri-Ddmnah for Atri-Ddma, Vira-Ddmnah for Vira- Ddma, Viswa Sdhdsya for Viswa Sdha, which are all confirmed by the real name losing the genitive affix when joined to putrasya.</p>
+<p>‘‘ T have made progress in reading the Peacock Saurashtrans—;</p>
+<p>Sri bama saga deva jayati kramaditya paramesa. *¢Chulao bhai, juldee puhonchoge!”’*</p>
+<p>In these lively letters we see that the whole process of discovery occupied only three days, from the first receipt of Steuart’s plates to the complete reading of all the legends. Nothing can better show the enthusiastic ardour and unwearying perseverance with which he followed up this new pursuit than these interesting records of the daily progress of his discoveries. When TI recollect that I was then only a young lad of twenty-three years age, I feel as much wonder as pride that James Prinsep should have thought me worthy of being made the confidant of all his great discoveries.</p>
+<p>But the decipherment of the legends on the Saurdshtran coins was but the precursor of a still more important discovery. Success only seemed to inspire James Prinsep with fresh ardour. No difficulty daunted his enthusiasm, and no labour tired his perseverance. Only a few years previously he had analyzed the characters of Samudra Gupta’s inscription on the Allahabad pillar, and had distinguished the<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup></p>
+<p>INTRODUCTION. xI attached vowels, a,e,#, and #; but the long ¢ he mistook for 0. At that time he had despaired of reading these old inscriptions,* from ‘“‘ want of a competent knowledge of the Sanskrit language.’’ But his present success stimulated him to renew his former attempt. Fortunately just at this time he received a number of short inscriptions from the great stupa at Sanchi near Bhilsa. These he read almost at a glance with the exception of two or three letters, which, however, soon yielded to his perseverance. He then proceeded to examine the inscriptions on the Delhi pillar, and at once read the opening sentence without any difficulty or hesitation.</p>
+<p>Prinsep’s final readings of the Saurashtran coin legends was announced to me on the 14th May, and this later discovery of the still older inscriptions of the Sanchi Stupa and Delhi pillar was completed before breakfast on 23rd May, or only nine days later. His formal account of the discovery is given in the journal; ¢ but his brief announcement to me is very interesting, as it shows that he had aé¢ once determined to attempt the translation of the whole of Asoka’s edicts. I give this letter entire.</p>
+<p>23rd May 1837.—* My DEAR CUNNINGHAM,—Hors du departement de mes études!{ Sultan Adil, &amp;c. No, but I -can read the Delhi No. 1, which is of more importance, the Bhilsa inscriptions have enlightened me. Each line is engraved on a separate pillar or dhwaja. Then, thought I, they must be gifts of private individuals, whose names will be recorded. All end in ddnam—that must mean ‘gift, or given,’ ddnam—genitive must be prefixed. Let’s see.</p>
+<p>Isa-phlitasa-cha Sdémanasa-cha ddnam.</p>
+<p>“The gift of Isa-Palita (protected of God) and of Samana.</p>
+<p>Sdmanerasa Abeyakasa Sethinon ddnam</p>
+<p>“The gift of Samanera and Abeyaka Sethi.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">2</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">3</a></sup> XII INTRODUCTION.</p>
+<p>Buddha-pdlitasa lickhunon dénam.</p>
+<p>** The gift of the protected of Buddha, the Lichhun4n.*</p>
+<p>Vijigatasa daénam.</p>
+<p>‘Eh? will not this do? and the pillar inscription</p>
+<p>Devidnam piya piyadasit Raja hevam ahd.</p>
+<p>“The most particularly-beloved-of-the-gods Raja declareth thus.</p>
+<p>IT think with Ratna Pdla, whom I shall summon, we shall be able to read the whole of these manifestoes of the right faith—Buddha’s bulls. Willsend plates after breakfast.</p>
+<p>** Yours,</p>
+<p>The formal announcement of this discovery was made in the June number of the journal which was published in July, by which Prinsep had recognized the true values of all the letters which he had yet found, and the old alphabet was complete with the exception of the very rare letters gh and jh, and the gutteral, palatal, and cerebral n’s.</p>
+<p>To Professor Lassen belongs the honor of having been the first to read any of these unknown characters. In the previous year, 1836, he had read the Indian Pali legend on the square copper coins of Agathokles as Agathukla Raja.t James Prinsep was puzzled by finding ‘that nearly the same characters appear on the coins of Pantaleon.” He admitted, however, that “it might be possible to assimilate the word to the Greek on the supposition of the first syllable being wanting,” thus forming ¢falava. On referring to the coin indicated I find that the first letter is actually wanting, and that he had read the three letters of the name correctly. So near was he to making the discovery at that time that it would probably have been completed at onte had there been<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">4</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">5</a></sup></p>
+<p>INTRODUCTION. XIII</p>
+<p>As mentioned in his letter to me, Prinsep had at once invited Ratna Pala, the P4li scholar, to assist him in reading the inscription, and with his aid he was able to translate at once several important passages, such as, “in the twenty-seventh year of my reign.” So unremitting was his industry and so rapid his intuitive perception, that he had finished his translation by the end of July, and the complete version appeared in the journal for that month, which was published in the middle of August.</p>
+<p>Coins and inscriptions now poured in upon him so fast from all parts of India that much of his valuable time was now occupied in private correspondence, and when I left Calcutta towards the end of October 1837, he was working from twelve to sixteen hours daily. Much of his time was, of course, occupied with his public duties as Assay Master of the Calcutta Mint, as he wrote to me, “my whole day is consumed at the scales. What a waste of precious moments |”</p>
+<p>A few days after my departure he received copies of the Udayagiri and Khandagiri inscriptions from Kittoe, and faithful impressions of all the inscriptions on the Allahabad pillar from Colonel Smith. With all his wonted industry and enthusiasm he set to work upon these new records, and was able to give a revised translation of Samudra Gupta’s inscription in the November number of his journal, and a long and valuable note on the inscriptions from Udayagiri and Khandagiri in the December number. Yet, in spite of all these labours, so little conscious did he feel of exhaustion that he wrote to me on “ December 27th, 7 a.M., to get a new Gupta inscription for the January Number! !”</p>
+<p>Prinsep now took up the rock-inscriptions of Asoka, and in a postscript to a letter of 12¢h February 1838, he said to me ‘“‘dont expect me to write again for a long spell. I must set to work on the Girnari.” But on the 3rd March I heard from him again that he had “made une découverte epouvantable! no less than the treaty (an article at least) between Antiochus and Sophagasenas. Shall I leave you to guess how, where, and when? No, but keep it secret till I announce it at the Society. I have happily discovered that many of the edicts at Gujarat and Cuttack are verbatim the same. Among them is one announcing the establishment</p>
+<p>INTRODUCTION. xv tT have no time to expatiate hereupon. I shall publish in the next journal, although probably I shall be forced to alter my Antiochus the Great theory to the contemporary Antiochus of Ptolemy Philadelphus (247 8B. c.), in whose time Magas held part of Egypt (Cyrene), and whose period agrees better with Asoka’s reign. Hurrah for inscriptions!”</p>
+<p>Prinsep’s bold appeal to the head of the Government was of course successful, for Lord Auckland was a liberal patron of both literature and science. The Governor of Bombay was accordingly requested to depute a qualified officer for the purpose of taking a fac-simile of the inscriptions.* The new impressions were made with great care, but they did not reach Calcutta until after Prinsep’s departure. I was not even aware that they had been sent to Calcutta until last January, when, looking for some of Kittoe’s inscriptions, I stumbled on the Girnfr edicts of Asoka.</p>
+<p>In the meantime Prinsep continued his labours by publishing a translation of the Junagarh inscription of Rudra Dama in the April number of the journal ; an “examination of the separate edicts at Dhauli in Cuttack” in the May number; translations of some additional short records from the SAnchi Stupa near Bhilsa in the June number; and the ‘discovery of the Bactrian alphabet” in the July number; which was published about the middle of August. These were his last contributions tothe Journal of the Asiatic Society of Bengal.t</p>
+<p>After his revision of the Bactrian alphabet, he naturally turned to the inscriptions which Ventura and Court had extracted from the stupas at MA&amp;nikyAla, and which Masson had obtained from the stupas of the Kabul Valley. His attention was also turned to the reading of the later coins “which mark the decadence of Greek dominion and Greek skill. These are the most precious to the student of Indian history. Through their Native legends we may yet hope to throw light on the obscure age of Vikramaditya and the Scythian successors of the Greeks on the north of India.” So important did he consider this class of coins that he<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">6</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">7</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">8</a></sup></p>
+<p>INTRODUCTION. XVII James Prinsep had done his work; for all his brilliant discoveries, which would have been the labour of ten or a dozen years to most other men, were made during the last three years of his career; and althoughehe was still young in years, he had already done the work of a good old age. The career of James Prinsep has been fitly and eloquently described by his friend Dr. Hugh Falconer, who knew him well. From this able sketch I extract the following appreciative notice of Prinsep’s rare talents: “Of his intellectual character the most prominent feature was enthusiasm—one of the prime elements of genius; a burning irrepressible enthusiasm, to which nothing could set bounds, and which communicated itself to whatever came before him. The very strength of his mental constitution in this respect was perhaps opposed to his attaining the excellence of a profound thinker ; it led him to be carried away frequently by first impressions, and to apply his powers toa greater range of subjects than any haman mind can master or excel in. To this enthusiasm was fortunately united a habitude of order, and power of generalization, which enabled him to grasp and comprehend the greatest variety of details. His powers of perception were impressed with genius—they were clear, vigorous, and instantaneous.”’*</p>
+<p>Dr. Falconer formed a true and just estimate of Prinsep’s powers of perception, which were equally remarkable for their vigour and their instantaneousness. The quickness of his perception was indeed wonderful, so that many of his discoveries may be said literally to have flashed upon him ; or, as he himself describes one of them in a letter to me, “like inspiration, or lightning, or Louisa’s eyes, the light at once broke upon me.”t But the great point in Prinsep’s character was his ardent enthusiasm, which charmed and melted all who came in contact with him. Even at this distance of time, when a whole generation has passed away, I feel that his letters still possess the same power of winning my warmest sympathy in all his discoveries, and that his joyous and generous disposition still communicates the same contagious enthusiasm and the same strong desire to assist in further<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">9</a></sup> XVIII INTRODUCTION.</p>
+<p>The powerful impulse given to Indian archsology by James Prinsep was produced quite as much by the enthusiasm which he kindled in every one who came in contact with him, as by his tramslations of the old inscriptions of Asoka, which gave life to records that had been dead for more than two thousand years, and that now form our chief land-marks in ancient Indian history. The impulse was not lost after his death; but the progress of research, which during his life-time had been conducted as one great voyage of discovery under his sole command, has since been limited to lesser expeditions in various directions. As these were led by many different persons, each acting independently, the amount of progress may, perhaps, seem comparatively little, whereas it has been really great, and only seems little because the work actually done has been very gradually achieved and has never yet been summed up and gathered together.</p>
+<p>Of James Prinsep’s successors during the last thirty years, the most prominent have been James Fergusson, Markham Kittoe, Mr. Edward Thomas, and myself, in Northern India; Sir Walter Elliot in Southern India; and Colonel Meadows Taylor, Dr. Stevenson, and Dr. Bhau Daji in Western India.</p>
+<p>From the foundation of the Asiatic Society by Sir William Jones in 1784 down to 1834, a period of just half a century, our archzeological researches had been chiefly literary, and, with a few notable exceptions, had been confined to translations of books and inscriptions, with brief notices of some of the principal buildings at Delhi and Agra and other well known places. The exceptions are several valuable essays by Jones, Wilford,* Colebrooke, and Wilson, on the religion, the geography and the astronomy of the Hindus, which have already been noticed. These early labourers’ may be called the Closet or Scholastic Archzeologists. The travellers of their day gave glowing accounts of the wonders of Ellora, of the massive grandeur of the Kutb Minar, and of the matchless beauty of the T4j Mahal at Agra. But all was vague and indefinite. There were but few measurements and no plans. True history was then but little known, and<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">10</a></sup></p>
+<p>INTRODUCTION. xIx the lying gabble of Brahmans, which connected every place with the wanderings of RAma or the exile of the five Pandus, was accepted as the real voice of genuine tradition.</p>
+<p>But a new era opened for Indian archeology in 1834, when James Prinsep gave to the world the first results of Masson’s researches in the Kabul valley, and of Ventura’s and Court’s explorations in the Panjab, followed immediately by my own excavation of the stupa at Sarnath, Banaras, and of the ruins around it. Facts now poured in rapidly, but though many in number, they were still bare and unconnected facts, mere fossil fragments of the great skeleton of lost Indian history. The full skeleton has not yet been set up; but many of its members are now almost complete, and we have acquired a very fair knowledge of the general outline and of the various forms which it has assumed at different periods. For this result we are much indebted to men who are not Sanskrit scholars, and whose success has been achieved by actual measurements and laborious explorations in the field, combined with patient research and studious investigation in the closet. During James Prinsep’s life-time, the materials collected by these “field archeeologists,” or ‘travelling antiquarians” as he called them, were all made over to him, but since his death, each observer has worked independently in his own line, and has published separately the results of his own labours.</p>
+<p>Amongst the foremost and most successful of the later archzologists is my friend JaMES FERGUSSON, whose masterly works on Indian architecture are the result of extensive travels through a great part of India, undertaken for the express purpose of studying this important and interesting subject. It is entirely his own, and I trust that he may shortly be able to fulfil his long-cherished project of publishing an illustrated history of Indian architecture, such as he only can give us.</p>
+<p>Mr. Fergusson’s first publication was an account of the ‘ rock-cut temples of India, 1845, in which he gives a detailed account of all the groups of caves that were then known, and endeavours to fix their approximate dates by differences of style and other distinctive characteristics. This rule is rigorously true in principle ; but to make its results of any value, it is absolutely necessary that we should have at least xx INTRODUCTION. afew fixed stand-points of known dates for comparison. Thus we may be quite certain that any temple Bis an improvement on A, and is less advanced than C ; and we conclude accordingly that it is of intermediate age between A C. Butif the dates of A and © are both unknown, our deduction is comparatively of little value; and even if we should know the date of C, any deduction as to the date of B will be liable to at least half the amount of error in the assumed date of A. No one is more fully aware of this than Mr. Fergusson himself, as he admits that his conclusions “ have been arrived at almost entirely from a critical survey of the whole series, and a careful comparison of one cave with another, and with the different structural buildings in their neighbourhood, the dates of which are at least approximately known.”* But I think that he is inclined to overrate the value of these critical deductions, when he says that “‘ inscriptions will not certainly by themselves answer the purpose;” and he gives in proof of this assumption the fact that there is a comparatively modern inscription in the Ganes Gumpha Cave at Udayagiri. But what proof have we that many of the caves were not originally quite plain like those of Bardbar, and that the ornamentation is not the work of a much later age? I differ from Mr. Fergusson on this point, as I consider that inscriptions are, beyond all doubt, the most certain and the most trustworthy authority for determining the dates of Indian monuments, whether buildings or caves. I freely admit the corroborative value of architectural evidence when it is founded on ascertained dates; but when it is unsupported by inscriptions, I look upon it, in the present state of our knowledge, as always more or less uncertain, and, therefore, weak.</p>
+<p>The best proof which I can give of the weakness of Mr. Fergusson’s argument, in the present state of our knowledge, is to quote the dates which he has deduced for the well-known caves of Kdnhari in Salset, which he assigns as follows: ‘ First those in the ravine in the fourth or fifth century, those last described, with those on each side of the great cave, probably at least a century later; then the great cave.”’+ Now the inscriptions in the Kanhari caves are very<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">11</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">12</a></sup></p>
+<p>INTRODUCTION. XxIr numerous ; and though there are a few medizval records, yet any evidence of Jate date which they might be supposed to afford is utterly annihilated by the presence in the same caves of much older inscriptions of the same style and character as the mass of the Kanhari records, which are certainly not later than the Gupta inscriptions of Northern India. In fact, one of them gives the date of 30 of the Sakaditya-kdla, or A. D. 108. I have copied part of the inscription in the great cave with my own hand, and, after comparing my copy with that of Mr. West, I can see no difference of age between the characters used in the great cave and those in the other caves. I therefore refer the great mass of the Kanhari inscriptions to the first: and second centuries of the Christian era, so that there is a difference of at least four centuries between Mr. Fergusson’s mean date and mine.</p>
+<p>The Karle caves Mr. Fergusson is inclined to assign to the first, or even the second century before Christ.* One of the caves is certainly older than the Christian era, as it possesses an inscription of the great Satrap King Nahap4&amp;na.t But there are two others of King Pudumayi, the son of Vasithi, whom I place in the beginning of the second century of the Christian era, but whom Mr. Fergusson assigns to the middle of the fourth century, although in his chronology he admits that Ananda, also a son of VAsithi, and therefore most probably a brother of Pudumayi, and the founder of one of the gateways of the Great Sanchi Tope, lived towards the end of the first century.</p>
+<p>I have entered thus fully into the question of the dates of the Western Caves, partly lest my silence should be looked upon as acquiescence in Mr. Fergusson’s conclusions,{ and partly out of deference to his deservedly high mame and well-earned reputation as an earnest and able enquirer into Indian History and Archeology. Mr. Fergusson is well aware that I differ from him on many points<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">13</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">14</a></sup><sup id="fnref:p36-3"><a class="footnote-ref" href="#fn:p36-3">15</a></sup> XXII INTRODUCTION. of early Indian chronology; and I believe that by thus publicly stating my views on these points, we shall the sooner arrive at the truth, as probably others will now be led to think upon the subject, who would otherwise perhaps have passed it entirely over as a matter that was undisputed, and therefore finally settled.</p>
+<p>In his next work, entitled ‘ Picturesque Illustrations of Ancient Architecture in India,” Mr. Fergusson makes use of the same principles of characteristic differences and similarities of style to fix the dates of the medisval temples of the Brahmans and Jains. Here I agree with him throughout; for the process of deduction is now perfectly trustworthy, being founded on actual dates, as there isa sufficient number of structural temples of the Jains and Brahmans of known age to furnish us with data for determining very closely the ages of uninscribed buildings. This is specially noteworthy in the case of the rock-cut Brahmanical temples of Dhamndér, which, from their general style, Mr. Fergusson has assigned to the eighth or ninth century,* a date which must be very close to the truth, as I found astatue in one of the smaller temples inscribed with characters which certainly belong to that period. The examples of Indian architecture given by Mr. Fergusson in this work are very fine and choice, especially the rich temple at Chandravati, which I have seen, and which I agree with him in thinking “the most elegant specimen of columnar architecture in Upper India.”</p>
+<p>In his ‘“ Handbook of Architecture (1855) he has given a classification of all the different Indian styles, both Hindu and Muhammadan, which is considerably enlarged and improved in his later work, the ‘“ History of Architecture” (1867). In the latter we have the matured result of a long and critical study of the subject. The classification is complete and comprehensive, and though perhaps exception may be taken to one or two of the names, yet it is difficult to find others that would be better. The limited space at his command has obliged him to treat each different style very briefly, but the distinctions are so broadly and clearly defined in the typical examples selected for illustration, that I cannot help feeling impatient for the appearance</p>
+<p>Rock-cut Temples of India, p. 44.</p>
+<p>INTRODUCTION. xxut of his great work, the ‘‘ Illustrated History of Indian Architecture,” which he originally projected more than a quarter of a century ago, and for which, during the whole of that time, he has been assiduously collecting materials.</p>
+<p>Mr. Fergusson’s last work, named “Tree and Serpent Worship” is the most sumptuously illustrated work on Indian antiquities that has yet been published. In it he gives a description of the two richly-sculptured Stupas of Sanchi and Amaravati, with a profusion of excellent illustrations from Colonel Maisey’s accurate drawings and Captain Waterhouse’s photographs of the former, and from Colonel Mackenzie’s drawings, and the actual bas-reliefs of the latter which are now in London. Mr. Fergusson has accepted my dates for the Sanchi Tope and its gateways, namely, B. C. 250, during the reign of Asoka for the former, and the first century A. D. for the latter; but the Amaravati Tope he places three hundred years later, in the first half of the fourth century A. D. I understand that he has been led to adopt this difference of age chiefly on account of the difference of style which he has observed in the sculptures of the two monuments. I must confess that this great difference of style is not palpable to me. On the contrary, from the similar dress of the men, and the similar general nakedness of the women, save only the peculiar belt of five rows of beads, the sculptures of the two monuments appear to me to be of much the same age. I draw the same conclusion also from the inscriptions which are undoubtedly of the same age as those of the caves of KAnhari and of the Sanchi Tope Gateways. AsI have already pointed out, there are in the Kanhari caves two inscriptions of Pudumayi, the son of Vasithi, in exactly the same characters as those of Ananda, the son of Vasithi, on the south gateway of the Sanchi Tope. I conclude, therefore, with some certainty, that Pudumayi and Ananda were brothers; and consequently I refer all the inscriptions of the King Gotamiputra Satakarni and his successors Pudumayi and Yadnya Sri to the first and second centuries A. D. As by far the greater number of the Amaravati inscriptions are in exactly the same characters, it seems almost certain that they must belong to the same period. This conclusion is strengthened by the fact that Buddhist coins of all these three Princes have been found at Amara- ' vati, with types and inscriptions which range them as XXIV INTRODUCTION. contemporaries of the Satrap Chiefs of Surashtra. Mr. Fergusson has adopted the statement of the Puranas, that the Andhras ruled over Magadha in succession to the Kanwas; but this position is quite untenable, as we know from Pliny that at this very time the Prasii, that is the people of Palasaka or Magadha, were dominant on the Ganges, and possessed an army six times greater than that of the Andare ndi.* . With respect to the title of this last work of Mr. Fergusson,— Tree and Serpent Worship,’—I submit that it is not borne out by the illustrations; and further, that, as serpent-worship was antagonistic to Buddhism, such a title is not applicable to a description of the religious scenes sculptured on a Buddhist Stupa. I can perceive no serpent-worship in these illustrations. On the contrary, I find that the Nagas are generally doing homage to Buddha, in perfect. accordance with all the Buddhist legends, which invariably represent the N&amp;gas as at first the bitter enemies of Buddha. Afterwards, when converted by his preaching, they became his staunchest adherents, and are specially stated to have formed canopies over his head with their hoods to protect him from the sun and rain. The presence of Ndgas in the Amaravati sculptures is only natural, as the king of the country and his subjects are described in all the legends as Nagas. In the sculptures, therefore, the king and his women are generally represented with serpent hoods; but, as far as I have observed, they are invariably the- worshippers of Buddha, and not the objects of worship. ‘</p>
+<p>On these two points I am sorry to be obliged to differ from Mr. Fergusson. But neither of them affects the main purpose of the work, which is devoted to the illustration and restoration of the Amaravati Tope. This work he has done most thoroughly, and I accept his restoration as almost certain.</p>
+<p>MarxuamM KiIrroe was already known for his architectural taste by his design for the little church at Jonpur, and his drawings of Muhammadan buildings, when, towards the close of 1836, the march of his regiment from the Upper ‘Provinces to Medinipur brought him through Calcutta,<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">16</a></sup></p>
+<p>INTRODUCTION. xxv where he first saw James Prinsep. He was then engaged in the preparation of a work, which apppeared in 1838, under the title of “Illustrations of Indian Architecture.” The work was chiefly valuable for its illustrations, of which many have now been superseded by photographs. Kittoe’s antiquarian zeal and architectural knowledge were strong recommendations to James Prinsep, who induced him to pay a visit to the Khandagiri rock to examine the inscription in old Pali characters, of which Stirling had published a poor and imperfect copy in the Asiatic Researches. The result was an excellent copy of a very important inscription of King Aira, and the discovery of one of Asoka’s edicts at Dhauli, with sketches of the more important caves and principal sculptures.</p>
+<p>Kittoe’s services were warmly acknowledged by James Prinsep in the Journal of the Asiatic Society, and also in a letter to me of 4th November 1837, in which he mentions ‘‘a beautifully illustrated journal from poor Kittoe,” and begs me to “keep an eye to his interests, for he would be an invaluable antiquarian traveller.” At this time Kittoe was temporarily removed from the army for bringing indiscreet charges of oppression against his Commanding Officer, for which there was but little foundation save in his own over-sensitive disposition. Through Prinsep’s influence he was appointed Secretary of the Coal Committee, which led to his extended tour through Orissa, the results of which were published in the Bengal Asiatic Society’s Journal for 1838 and 1839. He was afterwards restored to his position in the army, and appointed to the charge of one of the Divisions of the High Road from Calcutta to Bombay, leading through Chutia Nagpur.</p>
+<p>For several years he was employed in the uncongenial work of a Road Officer, and it was not until 1846 that he had the opportunity of returning to his archeological researches. In doing so he felt that he was partly carrying out the wishes of James Prinsep, “ who oft expressed a wish that he should ramble over the district of Bihar, and cater for him.”* During 1846 and 1847, he accordingly travelled over a great part of the districts of Bihdér and Shahabad, and added much valuable information to our knowledge of</p>
+<p>® Bengal Asiatic Society’s Journal, 1847, p. 273.</p>
+<p>INTRODUCTION. xXVIT June 1653. Like Prinsep he sank from overwork, and at about the same age.</p>
+<p>As adraughtsman Kittoe was painstaking and accurate, and therefore always trustworthy; as an explorer, he was enthusiastic and indefatigable, qualities which generally command success; but as an investigator, he was wanting in scholarship and faulty in judgment. As specimens of his defective judgment, I may cite his continued doubts as to the identity of Asoka and Piyadasi, and his serious suggestion that the Bardbar Cave inscription of Dasaratha, which Prinsep had truly assigned to the historical Dasaratha of Magadha, one of the immediate successors of Asoka, might probably be referred to the half fabulous Dasaratha of Ayodhya, the father of Rama.</p>
+<p>Kittoe’s chief discoveries were limited to temples, sculptures and inscriptions, and I cannot recal a single locality which he identified, or a single historical doubt which he settled, or a single name of any dynasty which he established. His discoveries were the result of unwearying exploration, and not the fruit of mental reasoning and reflective deduction. Such also, when his career was drawing to a close, was his own modest estimate of himself. On the 19th May 1852 he wrote to me: ‘ Let me not lead you to suppose that I claim knowledge. Iam woefully deficient. I am a self-educated man, and no Classic or Sanskrit scholar; I merely claim a searching eye and mind, and a retentive memory of figure and fact, and place or position. Hence my great success in finding inscriptions where many have searched in vain !—Cuttack and Gya to wit.” ‘This estimate of himself seems fully to justify my opinion of him, while at the same time it corroborates the prophetic judgment of James Prinsep that Kittoe would make “an invaluable antiquarian traveller.”</p>
+<p>The principal subject which has engaged the attention of Mr. Epwarp THomas is the History of India as illustrated by its coins and inscriptions, and other monuments. His numerous essays, range over the long period of eighteen hundred years, from the establishment of the Bactrian monarchy in B. C. 246 to the final extinction of the Pathan empire of Delhi on the accession of Akbar in A. D, 1554. The following list of his principal essays shews the extent XXVIII INTRODUCTION. and variety of the contribution which he has made to Indian archeology during the past twenty years.</p>
+<p>1. 1848—Journal of Royal Asiatic Society, Vol. IX.,— Coins of the Hindu Kings of Kabul.</p>
+<p>2. 1848—Ditto ditto, Vol. IX.,—Coins of the Kings of Ghazni.</p>
+<p>8. 1850—Ditto ditto, Vol. XII.,—Coins of the Sah Kings of Saurashtra.</p>
+<p>4, _1855—Journal, Bengal Asiatic Society, Vol. XXIV., —On the Epoch of the Gupta Dynasty.</p>
+<p>5. 1855—Ditto ditto, Vol. XXIV.,—On the Coins of the Gupta Dynasty,</p>
+<p>6. 1855—Ditto ditto, Vol. XXIV.,—On ancient Indian Numerals.</p>
+<p>7. 1858—Prinsep’s Indian Antiquities, 2 Vols., thick 8vo; with numerous plates of coins, and many able independent notices, bringing the state of knowledge in each branch up to the date of publication.</p>
+<p>8. 1860—Journal, Royal Asiatic Society, Vol. XVII.,— Supplementary Notice of the Coins of the Kings of Ghazni.</p>
+<p>9. 1864—Journal, Bengal Asiatic Society, Vol. XXXIV.,—-On ancient Indian Weights (continued in the same journal for 1835).</p>
+<p>10. 1865—Ditto ditto, Vol. XXXV.,—On the identity of Xandrames and Krananda..</p>
+<p>11. 1866—Ditto ditto, Vol, XXXVI.,—The Initial Coinage of Bengal.</p>
+<p>12. 1871—Chronicles of the Pathin Kings of Delhi.</p>
+<p>On all these different periods and subjects Mr. Thomas has thrown a flood of light by his accurate observations and critical sagacity. But his principal researches have been directed to the Muhammadan History of India, and more especially to the two periods of the Ghaznivide and Pathan dynasties. Here he has had the field entirely to himself; and tu his critical sifting of evidence and noteworthy accuracy, we are mainly indebted for the clear and satisfactory settlement of the chronology of the Muhammadan kingdoms of Ghazni and Delhi. He has also initiated the same accurate arrangement of the chronology of the</p>
+<p>INTRODUCTION. xxix Pathin kingdom of Bengal, which will eventually be completed as more coins and inscriptions are brought to light and made available.</p>
+<p>The greater number of Mr. Thomas’s essays have been confessedly limited to the almost technical description and illustration of various important series of oriental coins. But in his notes and independent articles, inserted in his edition of Prinsep’s Essays, and more particularly in his last production,—the ‘‘ Chronicles of the Pathan Kings of Delhi,’’—he has made good use of all accessible inscriptions, and of numerous passages of historians and geographers, which bear upon his subject. His “leading object,” as he himself states, ‘has been to collect materials for history, in the form of documents, which it was primarily desirable to retain in their most authentic form.” This object he has accomplished in the most complete and satisfactory manner; and the future historian of Muhammadan Tndia will be saved much of the weary and vexatious trouble of weighing the respective values of conflicting evidence, and of balancing the probabilities of opposing dates. All this laborious work has been well and carefully done by Mr. Thomas, whose critical sifting of evidence, and able scrutiny of all available information, have effectually winnowed most of the chaff of doubt and dispute, and left little but the true grains behind.</p>
+<p>In Madras Sir WALTER ELLIoT completed what Colonel ‘Mackenzie had left undone. Mackenzie’s great collection of 8,076 inscriptions was made chiefly in the TAmilian provinces to the south of the Krishna River, while Sir Walter’s collection of 595 inscriptions was formed principally in the ancient Karn4ta country, amongst the upper branches of the Krishna. His first contribution to Indian archeology was a very valuable and interesting historical sketch,* founded solely on the inscriptions of the principal dynasties which had ruled over the countries between the Narbada and the Krishna for nearly eight centuries. Of these the great Chalukya family was the oldest, the strongest, and the most lasting ; and its line has since been traced back to the early part of the fourth century by the discovery of other inscriptions. Its career probably began in A. D. 318. For the</p>
+<p>®@ In Royal Asiatic Society’s Journal, IV.,. for 1836, and re-printed with corrections fn the Madras Literary Journal, Vol, VII, p. 190.</p>
+<p>INTRODUCTION. XXxI tumulus ; and as the Sanchi monuments is an undoubted Aryan structure, the probabilities seem to be rather in favour of the Aryan origin of its prototype, than that the Aryas borrowed the design from the earlier Turanian settlers. This however is, at present, a matter of opinion which will probably be settled by further researches. In the meantime the public is deeply indebted to Colonel Taylor for the very full and accurate details which he has given of the early stone monuments of Southern India.</p>
+<p>In his Student’s Manual of Indian History, Colonel Taylor has assigned the building of the second tope at SAnchi to Pushpamitra, the first of the Sunga dynasty of a, whom he affirms to have been Buddhists, and ** famous for their religious zeal in the construction of religious edifices and excavation of cave temples.”* Now, this is certainly a mistake, as Pushpamitra was a noted persecutor of the Buddhists, and is recorded to have offered a reward of one hundred dinars for the head of every Srimana.t As Colonel Taylor rarely quotes authorities, it is impossible to trace the source of this error. I can only conjecture that it is founded on a misreading by Dr. Stevenson of one of the cave inscriptions, which will be presently noticed, in which he identifies a petty Buddhist chief, Néyak, named Agnimitra, with the great Sunga King of Magadha, who would certainly appear to have been a Brahmanist, as well as his father, -Pushpamitra.{</p>
+<p>To the REVEREND J. STEVENSON, D. D., we owe the only series of translations that have yet appeared of the numerous inscriptions in the caves of Western India. These were published in 1857* from copies of the inscriptions prepared by Lieutenant Brett, which, though carefully and laboriously made, are deficient in many places, and are not sufficiently accurage in others to be fully relied upon. For these reasons several passages, and even a few whole inscriptions, were left untranslated by Dr. Stevenson, whilst others were insufliciently or incorrectly rendered by him. New and much more accurate copies of the inscriptions in the KAnhari and N&amp;sik caves have since been published by Mr. West, but even<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">17</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">18</a></sup></p>
+<p>INTRODUCTION. Xxxiit</p>
+<p>To Dr. Stevenson we owe the first real progress that was achieved since Prinsep, in reading the numerical figures of these old inscriptions. But he contented himself with noting the more obvious cyphers, and hastily adopted values for others, which in one case led him to make the curious blunder of assigning thirty-two days to a fortnight. This happened from reading the letter y as the figure for 30, by which he changed “ batiya 2” into “ bati 32.’’*</p>
+<p>Dr. Stevenson also published several papers on the early religion of the Hindus of Southern India,+ and a single paper on the Tithyas or Tirthakas of the Buddhists, whom he identifies with the Gymnosophists of the Greeks, and with the Digambara sect of Jains. These papers show much patient research and accurate observation in a new and interesting field of inquiry, and lead us to regret that Dr. Stevenson should have been cut off in the very midst of his career, just when his judgment had become mature, and promised to guide his acknowledged scholarship to useful results.</p>
+<p>Since Stevenson’s death the study of archeology in Western India has been taken up ably and enthusiastically by a Native gentleman, Dr. Baav Daj, whose contributions to the Bombay Journal have thrown much light on the early history of the northern half of the peninsula. As a scholar he very early earned the thanks of all students of Indian literature and history by his essay on the Poet Kaliddsa, and by his translations of the inscriptions in the Ajanta Caves, and of the inscriptions of Rudra Dama and Skanda Gupta at Junagarh.§ His reputation has since been amply maintained by his interesting and valuable notice of the<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">19</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">20</a></sup> XXXIV INTRODUCTION.</p>
+<p>But Dr. Bhau DAji’s judgment has not kept pace with his scholarship, and he has consequently been led to the publication of several very grave errors. He thus rashly announces his condemnation of Dr. Mill’s translation of part of the Bhitari Inscription: ‘I may now warn writers on Indian antiquities against implicitly receiving as correct the names given by Dr. Mill of the female connexions of the Guptas, namely, Lichchhavi and Kuméri Devi.”* I am happily in a position to settle this point by proving the absolute accuracy of Dr. Mill’s translation, by referring Dr. Bhau Daéji to the gold coins of Chandra Gupta bearing two figures, male and female, on the obverse, and a female seated on a Jion on the reverse. These precious coins would almost seem to have been designed by Chandra Gupta’s mint-master for the special purpose of refuting Dr. Bhau DAji’s assertion, by labelling the two figures on the obverse as “‘ Chandra Gupta” and “ Kumdri Devi,” and by adding the name of Lichchhavayah on the reverse.</p>
+<p>In another place he has seriously proposed the alteration of the Chinese chronology of the pilgrim Hwen Thsang by sixty years to suit the date of Jayendra of Kashmir, simply because Hwen Thsang méntions that, on his arrival at the capital of Kashmir, he was lodged in the Jayendra Vihdéra. But surely one may sleep in a palace of Akbar without becoming a contemporary of that great Mogul. If not, then Hwen Thsang’s date is hopelessly dubious, for he had already lodged in the Hushkara Vikdra opposite Vardhamila, and must, therefore, have been a contemporary of the Indo- Scythian prince Hushka or Huvishka, at the latter end of the first century before Christ.</p>
+<p>I pass over some wild identifications proposed in Dr. Bhau Daji’s “ Brief Survey of Indian Chronolgy,”’ to note the curious error in what he calls a correct genealogical table of the Balabhi Kings supported by dates from copper plates. In this genealogy I notice that Dhruva Sena, who is dated in 310, is followed by siz generations, all of which are made to pass away by 346, so that seven generations, including Dhruva<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">21</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">22</a></sup></p>
+<p>INTRODUCTION. XXXV Sena, or six without him, are born, marry, and die in 36 years, which allows exactly six years to each generation.*</p>
+<p>His last proposal is to read cha Gilika rdjena in the Khalsi version of the famous passage in Asoka’s edicts, which gives the names of the four Kings,—Ptolemy, Antigonus, Magas, and Alexander,—thus making Gilika a Pali form of the Latin Greci. But this name was not applied to the Hellénes until long after Asoka’s time, and could not properly have been applied to the Macedonians at any time. Dr. Bhau Daji says—“ I take this opportunity of announcing that the word Kilakila, or Kailakila, Yavanas, which puzzled me before, is only a corruption, or rather a mislection of Gélika or Greek.”+ AsI furnished Dr. Bhau® DAji with his copy of this portion of the KhAlsi inscription, I am quite familiar with the words which he has thus strangely perverted. I read them as chatuli, 4, rajena, “the four, 4, Kings,” taking the character, which he has made a &amp;, to be the numerical symbol for 4, a mere repetition of the written word chatuli. The same repetition is found also in the Ariano Pali version of Kapurdigiri, where the word chaturi is followed by four upright strokes 1111, like the well known Roman numeral, which cannot possibly mean anything else but the simple number 4.</p>
+<p>But in spite of these errors due to hasty opinions and rash speculations, which will no doubt be modified hereafter by more mature judgment, I feel that Dr. Bhau Daji is a worthy successor of Dr. Stevenson, and that he has well sustained the cause of Indian archzology in the Bombay Presidency.</p>
+<p>Of my own share in the progress of Indian archeology I may be permitted to give a brief statement of what I have written, and of the discoveries which I have been able to make during a long and active career in India. The following is a list of my writings on my Indian antiquities</p>
+<p>1.—1840—Bengal Asiatic Society’s Journal, IX., p. 867—Description of some new Bactrian coins. # Bombay Journal, VIIL, p. 236, “Brief Survey of Indian Chronology ;’—Genealogy of Balabhi Kings, p. 245.<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">23</a></sup> XXXVI INTRODUCTION.</p>
+<p>2.—1842—Bengal Asiatic Society’s Journal, XI., p. 1380—Second notice of some new Bactrian coins.</p>
+<p>3.—1843—Royal Asiatic Society’s Journal—Account of the discovery of the ruins of the Buddhist city of Sankisa.</p>
+<p>4,—1843—-Numismatic Chronicle—The ancient coinage of Kashmir.</p>
+<p>5.—1843—Numismatic Chronicle—Attempt to explain some of the monograms on the Greek coins of Ariana and India.</p>
+<p>6.—1845—Bengal Asiatic Society’s Journal, XIV., £: 480—Notice of. some unpublished coins of the Indocythians,</p>
+<p>7.—1854—The Bhilsa Topes, or Buddhist Monuments of Central India, 8vo.</p>
+<p>8.—1854—Bengal Asiatic Society’s Journal, XXIII.— Coins of Indian Buddhist Satraps with Greek inscriptions.</p>
+<p>9.—1863—Bengal Asiatic Society’s Journal, XX XII.— Translation of the Bactro-Pali inscription from Taxila.</p>
+<p>10.—1865—Bengal Asiatic Society’s Journal, XXX1IV.— Coins of the nine Nagas, and of two other dynasties of Narwar and Gwalior.</p>
+<p>11.—1867—Numismatic Chronicle—Coin of the Indian Prince Sophytes, a contemporary of Alexander the Great.</p>
+<p>12.—1868-1869-1870—Numismatiec Chronicle—* Coins of Alexander’s successors in the East,” Part I.; the Greeks of Bactriana, Ariana, and India.</p>
+<p>13.—1870—The ancient Geography of India, Vol. I.; the Buddhist period, 8vo.</p>
+<p>In my account of James Prinsep’s final labour, I have been able to show from his letters that the anxiety which he publicly expressed to obtain more specimens of the latter coins, ‘which mark the decadence of Greek dominion and Greek skill,’’ and of “those coins on which the Native and Greek legends differ, or record different names,” continued down to the last, when in October 1838 he was compelled by ill health to give up work and to seek for change of air in England. This subject I was able to follow up in 1840, when the acquisition of a large number of coins from Afghanistan put me in possession of new specimens of Gondophares and Abdagases, which I published in the Journal of</p>
+<p>INTRODUCTION. XXAVIE the Asiatic Society for that year. Several collectors then placed their cabinets at my disposal; and with the purchase of a second collection from Kandahar and Sistan, I was able to prepare during the years 1840-41-42 no less than fifteen lithographed plates of all the known coins of the Greek and Indo-Scythian Kings of Bactriana, Ariana, and India.</p>
+<p>While this work was in progress, I published, in 1842, a second notice of new Bactrian coins, in which I first made known the names of the Greek Kings Straton, Telephus, Hippostratus, Nikias, and Dyonysius, of the Greek Queen Kalliope, and of the Scytho-Parthian Kings Arsakes and Pakores. In these two papers I gave the true symbols of the Arian letters d, g, and ph, from the Native legends of the coins of Gondophares, Abdagases, and Telephus, and the true symbol for the compound letter s¢ from the coins of Straton and Hippostratus. These discoveries were followed up by finding the title of Strategasa, for the Greek Stratégos or General, on the coins of the Aspa Varmma, which bear the name of the great King Azas on the obverse, and that of his Hindu General on the reverse. ‘These,’ as Prinsep truly said, “are the most precious to the student of Indian history,” for they prove that the military discipline of the Greeks was still in use nearly half a century after their dominion had passed away.</p>
+<p>At the same time I found that the reverse legends of the coins of Queen Agathokhia, which had puzzled Prinsep and Lassen, contained only the titles and name of Straton, who must, therefore, have been her husband. Continuing my discoveries, I obtained the true value of the Arian bh from the words bhrata-putrasa, or ‘‘ brother’s son,” which, on the coins of Abdagases are the equivalent of the Greek Adelphideés. Following up this clue I next discovered the symbol for gh on the coins of the Native King Amoghabhute.</p>
+<p>About the same time I assigned one of Prinsep’s series of imitations of the Indo-Scythian money to its proper country Kashmir, by identifying the coins of no less than eighteen of the Hindu Rajas, from Toramana to Jaga Deva, who tuled from about A. D. 500 to 1200. This discovery was published in the Numismatic Chronicle for 1843. A few years later, in 1847, I was able to assign another series of some</p>
+<p>INTRODUCTION. XXXIX in B. O. 241, a statement altogether erroneous, as Mogaliputra, Maudgala, or Maudgaldyana, was one of Sdkya’s first disciples three centuries earlier.’ In this passage it is Wilson’s own statement that is ‘altogether erroneous,” and not mine; and I now repeat my former assertion that Mogaliputra did preside at the Buddhist synod held in the reign of Asoka. The mistake which Wilson has here made is a strange one for an oriental scholar, as he not only ignores the detailed history of this council given in the Mahawanso,* but stranger still he confounds Mogaldna or Maudgalydyana, the disciple of Buddha, with one of his descendants, for Mogaliputra bears the same relation to Mogali that Will’s-son, or Wilson, does to Will.</p>
+<p>A little further on he falls into another error, equally great, and almost as strange as that just noticed. He objects to the date of the Bhilsa topes, which I had inferred from the inscriptions on the relic caskets, because ‘no legitimate conclusions can be drawn from inscriptions of this class as to the date of the Sanchi monuments,” as the presence of relics in any monument is no more a proof of its antiquity, than would the hairs of Buddha, if ever dug up, prove the Shwé- Dagon of Rangoon to have been built in his day.” Here the professor has entirely lost sight of the one great fact on which I relied, that the inscriptions on the caskets are engraved in characters of Asoka’s age. On this fact alone I argued that the stupas which contained these relic caskets must be as old as the reign of Asoka. Having ignored this fact altogether and tilted against an argument which I never used, he then proceeds to say that the topes of Ceylon ‘‘ appear to be of an earlier date, if we may credit the tradition which ascribes the erection of the Ruanvelli mound at Anurddhapura to King Dutthagdmini, who reigned 161 B.C.” to 137 B,C.” So that, in the opinion of one of the most eminent Sanskrit scholars, a tradition is of more historical value than a self-evident fact, the truth of which has been admitted by every one except Wilson himself.</p>
+<p>Having thus settled to his own satisfaction that the topes of Ceylon, which could not have been built before the<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">24</a></sup> XL INTRODUCTION. conversion of the Ceylonese to Buddhism by Mahindo, the son of Asoka, are older than the great Sanchi stupa, which, as I have pointed out in my Bhilsa topes, almost certainly gave its name to the hill of Chetiyagiri which was known by that name before the birth of Mahindo, Wilson continues his remarks as follows: ‘A somewhat earlier period than that of the Indian stupas may be assigned to another important class of Buddhist monuments, the cave temples belonging to that persuasion, but they also, as far as has been yet ascertained, are subsequent to Christianity.” Thus, according to Wilson, the cave temples of Western India, in which not a single inscription of Asoka’s period has yet been found, are older than the SAnchi stupa, the railings of which are literally covered with inscriptions of Asoka’s age.</p>
+<p>But although the points to which Wilson so strangely took exception are not inaccurate, there are in my Bhilsa topes several undoubted errors, of which, perhaps, the worst is my making the five Kings of Magadha, whose names are mentioned by Hwen Thsang, form a continuation of the great Gupta dynasty. Their true period would appear to have been seven hundred years prior to Hwen Thsang’s visit, or about 66 B. C. Accordingly I look upon these five Kings as the immediate successors of the Sunga dynasty in Magadha, and the predecessors of the Guptas, while the Kanwa Kings of the Purinas were their contemporaries in North-Western India. Following out this view, I now place the building of the great temple at Bodh-Gaya in the first century B. CO.</p>
+<p>In the same year, 1854, I published a notice of the _ © Coins of Indian Buddhist Satraps with Greek inscriptions,” in which I made known the symbols for the Arian letters ch and chh and rm,* and applied the discovery of the former to prove the Buddhist faith of the Scythian King Kozola Kadaphes, who calls himself on his coins Sachha dharma thidasa, the “ supporter of the true dharma.”+ Here, again, I was met by the adverse and erroneous criticism of Wilson,} who<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">25</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">26</a></sup><sup id="fnref:p55-3"><a class="footnote-ref" href="#fn:p55-3">27</a></sup></p>
+<p>INTRODUCTION. XLI objected that ‘ the legends of these coins had not been satisfactorily read ; and he especially objected to the reading of the word Kshatrapasa or Satrap, the letters of which were very doubtful, and no other evidence being found to prove that this title had ever been borne by a Hindu prince.” The statement that no other evidence had been found is strangely incorrect, as Prinsep had found the title in the Girnar bridge inscription of Rudra Dama, a Hindu prince, and Wilson’s own translation of this inscription, afterwards farnished to Mr. Thomas,* contains the title of Mahakshatrapa applied to Rudra Dama. The Satraps whose coins I brought to notice in this paper were Zeionises or Jihoniya, and Raziobalos or Rajubul; and I may add of the legends of their coins, which Wilson declared ‘had not been satisfactorily read,” that every single letter was rightly assigned.</p>
+<p>In the same paper I first made known the names of the Scytho-Parthian Kings Orthagnes and Sasi, or Sasan, both of whom claim on their coins to be connexions of the great King Gondophares. I also added my mite towards the identification of Chandra Gupta Maurya with Sandrakoptos by bringing to notice a fragment of Euphorion, the librarian of Antiochus the Great, which makes ‘“ the Indian Morias live in wooden houses,” and the statement of Hesychins that ‘‘ the Mérias were Indian Kings.”</p>
+<p>In November 1861 I began my explorations as Archeological Surveyor to the Government of India, and the results of my four years’ work form the subject of the present volumes, in which are recorded the discovery of many ancient cities, of which the most famous are Taxila and Sangala in the Panjab, Srughna, Ahichhatra, KosAmbi, and Sravasti in the north-west, and Nalanda in the east.</p>
+<p>In 1862 I discovered the names of the Macedonian months, Arfemisios and Apellaios, in two of the Ariauo Pali inscriptions from Afghanistan. This discovery was also made independently by Professor Dowson; and, although objected to by Babu Rajendra 14], it has since been fully confirmed by the further discovery of the names of Panemos and Daisios in other inscriptions. The name of Panemos occurs in the well known Taxila inscription of the Satrap<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">28</a></sup></p>
+<p>INTRODUCTION. XLII whom only seven are mentioned in history. As the coins of several of these princes are found in considerable numbers in the Panjab and North-Western India, there can be little doubt that their conquests extended far into India, as stated by several Greek writers, and as admitted in a few passages of Sanskrit writers, which have only lately been made accessible, The history of the Eastern Greeks is, therefore, intimately connected with that of India for more than a century after the time of Asoka, when their dominions passed to the Indo-Scythians, whose occupation of Northern India, though equally certain, is barely acknowledged by Hindu writers.</p>
+<p>Of my last work, “The Ancient Geography of India,” which appeared at the close of 1870, I will say no more than that it is chiefly devoted to the illustration of the campaigns of Alexander and of the pilgrimage of Hwen Thsang.</p>
+<p>In closing this review of the progress of Indian archeology, in which the chief share has been achieved by men who were not professed scholars, I beg it to be distinctly understood that we field archzologists make no claim to more than ordinary scholarship, and that if we have been successful in many of our archeological researches, we can truly ascribe our success in great measure to the hitherto difficult path having been smoothed by the labours of our great Sanskrit scholars, whose translations have placed within our reach nearly all the chief works of Indian learning. If we have sometimes been able to perceive what had escaped the notice of our more learned contemporaries, it has been ‘owing to the lift that we have got from them; for, as the old scholiast says, Pygmai gigantum humeros, §c., “even pygmies on the shoulders of giants can see farther than the giants themselves.”</p>
+<p>SRhatnandan_</p>
+<p>° Lalite Patan</p>
+<p>Lisi</p>
+<p>Passale nis eee ZA wa aa ; n 7 l a Shane Te the Surveyor Genera!’s Orfice, Calcutta, June 1871 Report of operations of the Archmological Surveyor to the Government of</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0029.jpg" alt="Page 29 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 29.</strong> Page 29 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0041.jpg" alt="Page 41 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 41.</strong> Page 41 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0045.jpg" alt="Page 45 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 45.</strong> Page 45 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0053.jpg" alt="Page 53 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 53.</strong> Page 53 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0057.jpg" alt="Page 57 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 57.</strong> Page 57 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0059.jpg" alt="Page 59 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 59.</strong> Page 59 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0060.jpg" alt="Page 60 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 60.</strong> Page 60 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0061.jpg" alt="Page 61 of the scan: a picture, a plate or a page with little text." loading="lazy" width="816" height="1159">
+<figcaption><strong>Scan page 61.</strong> Page 61 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 24–61 of the <a href="https://archive.org/details/report00cunngoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>This is the common exclamation of palki bearers to encourage one another—“ Go on brother, we shall soon get there!”&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>See Journal of Bengal Asiatic Society, 1834, p, 117, and compare 1837, p. 452.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>In Bengal Asiatic Seciety’s Journal, 1837, p. 460. t This was an expression by the famous French academician, Raoul Rochette. regarding the Arian legends of the Bactrian coins. It tickled Prinsep’s fancy icularly ; and he was frequently quoting it. In the present instance I had sent him a Muhammadan coin and asked if he could read it. Instead of saying no, he quoted Raoul Rochette, a perfect coin of Pantaleon to refer to for the first letter of the name.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>This word should be Bhichhuno, the mendicant monk, but Prinsep had not then recognised the true form of the bh. He took / for bk, and when he came tothe true / in laja, he read the word as Raja, as in the next instance which he gives from the Delhi&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>Ina letter to James Prinsep referred to in the Journal of Bengal Asiatic Society, 1836, p. 723,&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>See Bengal Asiatic Society’s Journal, 1838, p. 365.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>These different articles will be found in the Journal of the Bengal Asiatic Society for 1838, pp, 864, 484, 562, &amp; 636..&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Bengal Asiatic Society’s Journal, 1831, p. 655, achievements. @ Extracted from the Colonial Magazine for December 1840, by Mr. E, Thomas in his edition of Prinsep’s “ Essays on Indian Antiquities,”.&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Letter of 27th January 1888. The name of Louisa is written in Asoka characters as Lu-ija.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>I consider Wilford’s essays valuable in spite of their wild speculations, as they contain much information and undigested learning, in which important facts and curious classical references will be found imbedded in a mass of crude speculation.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Rock-cut Temples of India, p. 2.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>Rock-cut Temples of India, p. 89.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Rock-cut Temples of India, pp. 30-84.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Journal, Bombay Asiatic Society, V.; K&amp;rli Inscription No. 5, for Nahapana; and Noa. 4 and 18 for Pudumayi. { This, indeed, has already happened, as Mr. C. R. Markham, in his Memoir on the Archeological Survey, p, 181, concludes that Mr. Fergusson’s Rock-cut Temples of India&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-3">
+<p>may be considered as having placed the theory of the age and uses of those monuments on a basis of certainty, which bas never since been called in question.”&#160;<a class="footnote-backref" href="#fnref:p36-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>James Prinsep saw that these Successive dynasties of the Purfnas must have been parallel or contemporary.—Journal, Bengal Asiatic Society, 1888, p. &#36;47,&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Student’s Manual of Indian History, page 54,&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>Burnonf “Introduction a1’ Histoire du Buddhisme Indien,” page 481, t See the drama of MAlarikdgnimitra in Wilson’s Hindu Theatre.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Inroads of the Scythians into [Skt.] and by his discovery of the values of several of the unknown early numerals which had puzzled Dr. Stevenson. tin 2 Journal of Bombay Asiatic Society, Vol. V., No. 18, inscription from Karle,&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>Royal Asiatic Society’s Journal, V., pp. 189, 264, and VI., 239, “On the ante- Brahmanical worship of the Hindus of the Dakhan ;” ditto, VII., 1, ‘ On the intermixture vf Buddhism with Brahmanism in the religion of the Hindus of the Dakhan ;” ditto, [Skt.] 64, “ On the Buddha-Vaishnavas of the Dakhan.” t Bombay Asiatic Society’s Journal, Vol. V. [Skt.] Bombay Asiatic Society's Journal, VI., published in 1867, “On the Sanskrit Poet KalidAsa ;”’ ditto, VII., “ Ajanta Inscriptiona,"” and “ Translations of the Rudra Dama and Skanda Gupta Inscriptions at Junagarh.”'</p>
+<p>fi Ditto, IX., p. 189, “ The Inroada of the Scythians into India.”</p>
+<p>{ Ditto, [Skt.] p. 225, “ The Ancient Sanskrit Numerals in the Cave Inscriptions, and en the Sah Coins.”&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Bombay Asintic Society’s Journal, VII., p. 216.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>I possess two of these coins with the legends quite legible. The names of the King and Queen are written perpendicularly. The reverse legend has hitherto been erroneously read as Panch Chhavayah,&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Bombay Asiatic Society’s Journal, IX., p. [Skt.] I note that both Dr. Bhau Daji and Babu Rajendra Lal use the barbarous word “ mislection.” I believe that the Kilakila Yavanas are not mentioned until after the Andhras, that is, not until several centuries after the total extinction of the Greek power in North-West India and the Panjab. They were probably either Indo-Scythians, or Parthians.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>It seems almost superfluous to refer to the Mahawanso for a fact which is so well known ; but as Wilson has publicly asserted that Mogaliputra was a disciple of Buddha himself, and has branded my statement as “altogether erroneous,” I refer the reader to the 8rd Chapter of Turnour’s Mahawanso for the proceedings of the First Buddhist Syn&amp;d under Mahakassapo ; to the 4th Chapter for the Second Synod ; and to the 6th Chapter for the Third Synod, held during the reign of Asuka, under the guidance of Mogaliputra,&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Ch is found in aprati-chakra, “invincible with the discus,” chk in chhatrapa or Satrap, and rm in the two Hindu names, Aspavarmma and Indra Varmma,&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>I have adopted the reading of thidasa from Professor Dowson, in lieu of pida which was my original rendering.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-3">
+<p>London Athenxum, 15th March 1856.&#160;<a class="footnote-backref" href="#fnref:p55-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Prinsep’s Essays on Indian Antiquities, II., 68.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="archeological-report-1861-62.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. ARCHEOLOGICAL REPORT: 1861-62">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. ARCHEOLOGICAL REPORT: 1861-62
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

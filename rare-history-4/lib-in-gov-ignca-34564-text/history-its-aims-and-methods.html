@@ -1,0 +1,531 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-4/rare-history-4/lib-in-gov-ignca-34564-text/history-its-aims-and-methods.html">
+<link rel="prev" href="introductory.html">
+<link rel="next" href="ancient-history-its-problems.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3631ae3495"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. HISTORY. ITS AIMS AND METHODS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-history-its-aims-and-methods" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. HISTORY. ITS AIMS AND METHODS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">History of the Ancient World (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-history-of-the-ancient-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+A HISTORY OF THE ANCIENT WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. HISTORY. ITS AIMS AND METHODS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="history-its-aims-and-methods.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. HISTORY. ITS AIMS AND METHODS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-history-its-aims-and-methods" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 HISTORY. ITS AIMS AND METHODS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ancient-history-its-problems.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ANCIENT HISTORY : ITS PROBLEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="earliest-history-of-mesopotamia.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. EARLIEST HISTORY OF MESOPOTAMIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="political-history-of-mesopotamia-and-egypt.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. POLITICAL HISTORY OF MESOPOTAMIA AND EGYPT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-and-civilization-of-egypt-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. GOVERNMENT AND CIVILIZATION OF EGYPT AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="political-history-of-the-ancient-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. POLITICAL HISTORY OF THE ANCIENT EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="political-development-and-culture.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. POLITICAL DEVELOPMENT AND CULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="political-history-of-the-east-at-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. POLITICAL HISTORY OF THE EAST AT THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="culture-and-art-in-the-east-during.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CULTURE AND ART IN THE EAST DURING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="political-social-and-economic-organization.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. POLITICAL, SOCIAL, AND ECONOMIC ORGANIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religious-development-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. RELIGIOUS DEVELOPMENT IN THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="greece.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. GREECE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="greece-and-the-aegean-kingdoms.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. GREECE AND THE AEGEAN KINGDOMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anatolian-greece-economic-revolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ANATOLIAN GREECE. ECONOMIC REVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sparta-her-social-economic-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SPARTA : HER SOCIAL, ECONOMIC, AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="athens-and-attica-from-800-to-600-b-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. ATHENS AND ATTICA FROM 800 TO 600 B.C.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="civilization-of-greece-in-the-seventh.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CIVILIZATION OF GREECE IN THE SEVENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-persian-wars.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE PERSIAN WARS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-athenian-empire.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE ATHENIAN EMPIRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-peloponnesian-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE PELOPONNESIAN WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="greek-civilization-and-social-development.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. GREEK CIVILIZATION AND SOCIAL DEVELOPMENT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-history-its-aims-and-methods" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 HISTORY. ITS AIMS AND METHODS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-history-its-aims-and-methods">Chapter 1: HISTORY. ITS AIMS AND METHODS<a class="headerlink" href="#chapter-1-history-its-aims-and-methods" title="Permanent link">&para;</a></h1>
+<h2 id="11-history-its-aims-and-methods">1.1 HISTORY. ITS AIMS AND METHODS<a class="headerlink" href="#11-history-its-aims-and-methods" title="Permanent link">&para;</a></h2>
+<p>ancient times down to our own day.</p>
+<p>History owes its origin to the same characteristic of man’s nature which has created the other departments of learning I mean the desire for knowledge innate in humanity. The object of this knowledge is the world in its entirety and, above all, man himself. In this desire to learn about the world and mankind and those powers which work in nature and human life, an important part is played by our inborn desire to know about our own past and the past of the world. From the earliest times man has endeavoured to record the Joiean incidents of his own personal life, of the life of is family, clan, and country, and, eventually, of the life of humanity as a whole.</p>
+<p>In this, as in other departments of knowledge, practical roblems have moved side by side with this innate desire. fan learns by experience, and experience lies in the past. Many of our rights and claims are founded on incidents which took place in past times; and hence the desire to record these incidents and to preserve them from the possibility of being at any time forgotten.</p>
+<p>ut the memory of man is short, and his imagination is fertile. Facts in their actual form are easily forgotten and soon covered over by the accretions of imagination. Religion and reality overlap in human life; and therefore historical incidents easily assume the form of fairy-tales and legends, and are mixed up with man’s belief in higher powers which direct his life. For this reason many historical facts, in the course of oral or even of written transmission, assume the form of myths, or tales which describe the interference in human life of divine and superhuman powers.</p>
+<p>As soon as man devised the means of perpetuating the 8850.1 B2 incidents of his life in writing, it became possible for the first time to record exactly what had happened, and written historical tradition began. With the development of civilization man's interest in his own past increased, a number of facts known to him concerning that past were accumulated, and methods were contrived for putting these facts together and combining them into a connected narrative dealing with the past of this or that group of men or of all mankind in general. Just as in other fields of knowledge, a disorderly accumulation of separate observations was followed by a period when these observations were reduced to order and system, and this again by a period when they were utilized by means of a series of methods intended to clear up these two questions: What are the laws which operate in man's life and control him ? Is it possible to learn these laws from the facts of history and, having learnt them, not only to understand the past but to foretell the future ?</p>
+<p>Different methods have been invented by man in order to learn about his own past. The first duty of history is to collect facts about that past. Incidents which aroused the interest of men were sometimes recorded by them immediately, at the moment of their occurrence, and sometimes, in a less exact form, later and from memory. But much was never recorded at all, and merely reflected in this or that form assumed by the outward and inward life of man : and therefore it is obviously the business of the historian to collect not only the written records of man’s past but also the material relics of his existence at different periods of his development. For the former purpose all written memorials of the past are collected in archives, libraries, and museums; these are read, and the most important are published, and thus there is created the skeleton of history—a series of facts recorded by man in writing. To accomplish this task, the historian must be a philologer: in other words, he must know the languages in which historical documents are written, and also the gradual development of those languages, that is, the form which they possessed at different periods in the existence of this or that nation. Again, since the symbols which were and are used by man to denote the sounds, syllables, and words of language are unlike, and since this has given rise to an infinite variety in systems of writing, therefore the historian must be a palacographer ; that is, he must know the development of these systems and their peculiarities.</p>
+<p>The unwritten monuments of man’s history which bear witness to his gradual advance in civilization are studied by specialists known a= archaeologists. The results and methods of this specialist study must be completely known by the historian, because many eras of human life have left no written monuments. For it must be remembered that the first written symbols were invented not earlier than the fourth millennium B.c., and therefore have not existed more than 6,000 years, whereas the years of man's life on earth are reckoned by tens of thousands. It must also be remembered that the peoples of Europe, for the most part, were decidedly later than the peoples of the East in making use of written symbols—later by some millenniums—and that the earliest written monuments left by the Greeks, the pioneers of Eurocivilization, are not older than the eighth century B.C. or the period that precedes writing, the material and, in part, the spiritual life of man must be ascertained almost wholly by a single method—by collecting and studying the records of his life left by him in the runs of his dwellings and in his tombs, This period in the life of man in general and in the life of separate nations in particular is commonly called the prehistoric period.</p>
+<p>When the historian has collected facts concerning the life of this or that nation, and wishes to make use of them to reproduce the past, he must, first of all, settle the sequence of these incidents and define which was earlier and which later; he must, that is, make clear their relative chronology. His next business is to define more precisely the time when this or that incident took place, and the interval that divides it from his own age; this we call the determination of absolute Sliiuiclogs. For this purpose, the historian must study and master the different methods of reckoning time which were devised by man in different places and at different epochs. These methods are infinitely different and very complicated; and all of them, including those which we now use, are exceedingly imperfect. We must not forget that our year is shorter than the astronomical year, and that our reckoning from the Birth of Christ is merely provisional, because we do not know the year in which Christ was born. Hence it is one of the fundamental problems of the historian to be able to calculate, precisely or approximately, by means of a series of observations and comparisons, the date of a given event or Epoch in the life of a people.</p>
+<p>order to understand the events of history and estimate them aright, it is not enough to know what happened and when it happened : we must know also where it happened; that is, we must be able to connect the event with a definite place and have exact knowledge of the peculiarities of that place. Not only must man and his manner of life be known but also the sphere of his activity—the earth, with its different parts, with their geological and climatic differences, with their flora and fauna. In short, it is necessary to know the conditions of man’s life in different places and at different epochs of his existence. The study of the earth is the business of the geographer. But this is not enough for the historian he must know not merely the present appearance of the earth but also its changes and its history. He must know, too, the changes that have taken place in the distribution of mankind upon the globe, the location of this or that people, and the main centres of the life of separate nations and of the different kingdoms and empires. The history of the earth is taught us by physical geography, while historical eography deals with the relations of man to the earth which ¢ inhabits.</p>
+<p>The fact that a man belongs to this or that clan, to this or that race, is of vast importance in human history. Clans and races differ from one another in physical peculiarities, and in peculiarities of habit and language. To explain these differences is the business of anthropology, which studies man, #4 a part of the animal world, in his historical development. Closely connected with this are two other sciencesethnography, which studies the peculiarities of separate nations, and comparative philology. The historian must be acquainted with the methods and conclusions of all these sciences.</p>
+<p>The facts collected by the historian, when arranged in order of time and definitely assigned to the places and peoples concerned, form only the skeleton of history. These facts, especially such as are recorded in written and oral tradition, require verification. I have said already that man has not only a strong impulse to learn truth but an equally strong impulse to mutilate it, consciously and unconsciously. Man's tendency to poetic creation and the fertility of his imagination cause him often to restate facts till they are unrecognizable; he fills up gaps where he is ignorant and alters what he knows; he mixes up the region of religious and fabulous conceptions with the sphere of actual events. Myth and legend are inseparable from history, and even in our own time grow up round great historical events and, even more, round great historical persons. Together with this process, facts are also deliberately distorted under the influence of various motives—material advantage, or the endeavour to defend the reputation of the narrator or his friend, or the tendency to support a particular point of view or political theory. The influence of patriotism is active here: the writer wishes to prove that the nation to which he belongs is superior to all others, that it is always in the right and its adversaries always in the wrong. We must never forget that historical events were not recorded by machinery but by men, distinct personalities with definite characteristics of their own. Few of them have kept free from prejudice while recording historical events which, in one way or another, touched themselves nearly. Hence the historian, while collecting facts, must at the same time verify them and convince hi f that they correspond with the reality. This is a complicated and difficult problem : it requires great caution and familiarity with various methods of verification. This part of the historian’s work we call historical criticism.</p>
+<p>When the historian has collected and verified his facts, he then proceeds to set them forth. But, while methods have been developed and perfected for dealing with facts, in order to collect and comprehend them, to date them and arrive at a critical estimate of them, there has arisen at the same time a different view of the historian’s task, that is, of the immediate object of his labours. The number of historical facts is infinite, and they bear reference to different sides of the infinite variety of human life. Which among this multitude of facts are most valuable and important ? What sides of life deserve study more than others ? For long, history was mainly political history, and historical narrative was confined to an account of the most important crises in political life, or to an account of wars and great generals. But even the Greeks realized that if these facts, the incidents of man’s history in politics and war, are important, it is still more important to ascertain the causes of these incidents and their connexion with one another and with the other phenomena of the life of communities. It has become clear that war, in spite of the profound impression it produces, is only one phase of man’s life, and not the most important phase, and that the origin and course of wars are closely connected with the development of economic, social, and religious life and civilization. From this point of view politics and war have not become less interesting and important in the history of the separate groups of mankind ; but men’s eyes have been opened to the immense importance of studying the conditions of human development during periods that were not disturbed by war. From another side, a more thoughtful attitude to historical events has shown the very great importance of personality in the history of man's development; hence the historian endeavours to explain the psychology of the most prominent individuals in history, and to throw light on their character and the conditions which created it. And gradually another fact has come to light—that, if the psychology of individuals has an important influence upon the course of historical development, history is affected not less, and perhaps even more, by the psychology of separate groups of men, the * psychology of the herd’, which finds its expression both in the organization of small groups of men, the family, for instance, and in the peculiar ordering of larger units—the clan, country, and nation. Lastly, it became clear how strongly this ‘ psychology of the herd’ has affected acute crises in the life of the community, such as find expression in wars and revolutions.</p>
+<p>In the endeavour to comprehend the complicated structure of man’s social life, history works hand in hand with the departments of scientific inquiry which have gradually become separate both from history and from philosophy : these are the economic sciences, sociology, political and juristic science, psychology, and such branches of knowledge as literature and art, which bear upon man’s spiritual life and the special products of his civilization.</p>
+<p>In close connexion with other departments of human knowledge, history tends to become more and more a science, whose end is to define the laws under which the life of man develops, and the regular process by which one type of communal life is displaced by another. Nevertheless, history still remains a branch of literature, because the narrative of events and the lively and picturesque transmission of them, together with the truthful and artistic delineation of important historical characters, will always remain one of the historian’s chief tasks, a task of a purely literary and artistic nature. While becoming more and more a department of exact science, history cannot and must not lose its literary, and therefore individual, character.</p>
+<p><em>Scan pages 32–38 of the <a href="https://archive.org/details/in.gov.ignca.34564">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introductory.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTORY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTORY
+</div>
+</div>
+</a>
+<a href="ancient-history-its-problems.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. ANCIENT HISTORY : ITS PROBLEMS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. ANCIENT HISTORY : ITS PROBLEMS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

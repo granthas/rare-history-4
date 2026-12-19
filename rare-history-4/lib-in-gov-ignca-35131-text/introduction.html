@@ -1,0 +1,549 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-4/rare-history-4/lib-in-gov-ignca-35131-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="prelude.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3631ae3495"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aurangzeb and his times (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aurangzeb-his-times.html" class="md-nav__link">
+<span class="md-ellipsis">
+AURANGZEB & HIS TIMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="prelude.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELUDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Aurangzeb’s reign is an important period of Indian history. His coming to power, his treatment of the Hindus, his conquest of the Deccan, his fight with the Rajputs, his quarrel with the Sikhs, and his campaign against the Marathas have been incidents of far-reaching consequences. If the historian takes these events and confines his survey to the latter half of the sixteenth century only, paying but little attention to the movements and tendencies of the preceding periods, his conclusions are bound to suffer. For the sake of a right perspective, events have to be traced to their very origin, causes analysed, and their diverse effects studied in a historical sequence. Sometimes there are forces at work, the ramifications of which are not clearly discernable and which do not disclose their full growth and strength until after sometime has elapsed. The result is, that, when these influences manifest themselves in a violent form, people lose sight of decisive factors, the real issue gets involved, and responsibilities are wrongly placed. Aurangzeb’s reign is a case in point. In dealing with this period, the spirit of the times and the prejudices of the people have hitherto been completely ignored. It has mot been realise] to any appreciable extent that Aurangzeb was the product of his time and environment.</p>
+<p>The war of succession has usually been viewed mainly from a moral standpoint. No attempt has been made to apprehrnd the perilous position of the Mughal princes, and the religious factor involved in the struggle has been completely overlooked. These points have been dealt with at some length in this thesis.</p>
+<p>, Auraugzeb’s dealings with the Hindus have, up till now, been noticed in a somewhat detached manner. No complete list of officials and nobles of previous reigns has been compied, nor any endeavour made to discover the principles underlying the discriminative regulations. For instance, it is not generally known that no Hindu rose to a higher rank than that of “5000” in Shahjahan’s time, in contrast to facts during the reigns of Akbar, Jahangir and Aurangzeb. Itis equally unknown that no Afghan was ever given the charge of any important fort in Aurangzeb’s reign. Temples weve destroyed both by Jahangir and Shahjahan, and yet they were no bigots, They cherished sincere good will and sympathy towards the Hindus. What were the reasons, then, that prompted the demolition of the temples ?</p>
+<p>Taking Aurangzeb’s treatment of the Hindus, an investigntion of the evidence shows that the imposition of the Jizyah was not a tax on heresy; that, barring those which were pulled down as a consequence of a rising, only new temples, the construction of which was forbidden by the law then prevailing, and which had been erected inspite of the knowledge of the restrictions, were destroyed; that the Hindus were not turned out of employment, and that he never attempted to convert them by force.</p>
+<p>The campaign in Rajputana consequent upon the flight of the infant sons of Maharaja Jaswant Singh was precipitated by the rash and hasty acts of the Rajputs who, it will be found, had given enough cause of annoyance to Aurangzeb.</p>
+<p>The transactions of the Mughal emperors, from Akbar downwards, with the Deccan States, have been briefly surveyed in order to follow Aurangzeb’s attitude towards them. The invasion of Bijapur by Aurangzeb under Shahjahan’s order has been severely commented upon by historians. A careful search of pertinent documents establishes the fact, that, long before Aurangzeb, in the reign of Jahangir, the Sultan had accepted the Mughal’s suzerainty and was paying an yearly tribute,</p>
+<p>The Sikhs and the Marathas occupy a few chapters of this thesis. A study of their early history proves that Aurangzeb was not directly responsible for the rise of the two communities. Events shaped themselves in such a way that these people were bound to achieve strength and vigour.</p>
+<p>The general administrative system of the Mughals and the salient features of provincial administration have been briefly described. Enough space has been devoted to social and economic conditions of the period with special reference to the system of the land-tenure.</p>
+<p>It is a curious fact, that, while Aurangzeb had been condemned for some of his actions, his predecessors have been spared criticism under similar circumstances. The historians have been severe to the former, while they have been unduly generous towards the latter. What have been the causes of this discrimination in historical treatment ? . After Aurangzeb’s death, his successors, engaged in quarrels for succession, failed. to keep. the empire intact. After a time two new powers, the Sikhs and the Marathas began to struggle for the possession of the floating wreckage of the Mughal Kingdom, and each of them traced their rise to the bigotry of Aurangzeb. When historians began to chronicle the history of events they based their judgments on inadequate sources, and some of them could not help repeating historical heresies propagated by those who held very strong feelings against Alamgir. As a consequence, the diagnosis and treatment of the causes that brought about the disruption of the Mughal empire suffered both in accuracy and generosity.</p>
+<p>Some of the Persian authors too were not free from a certain bias. For instance, Khafi Khan's account of Aurangzeb’s promise to give the threne to Murad is wholly untrue. While the author recapitulates the causes that brought about the conquest of Bijapur and Golkunda on the ground of their secret league with the Marathas, he cannot help an innuendo that Aurangzeb conquered the two States because their sultans were Shins. The reader will find that the final collapse was not due to any sectarian prejudice.</p>
+<p>An important point in connection with the history of India, namely, the exact status of the Musalmans in the country, has not been fully grasped. Are they to be treated as foreigners or as people domiciled in the country. The Muslims did come first as invaders, but India became, in the course of time, the home of the Musalmans as much as that of the Hindus. The Muslims conquered Hindustan and settled there as the Normans did in England. The Musalmans accepted Hindu customs, while the Hindas adopted Muslim manners. One Muslim prince freely sought alliance with a Hindu Raja against another Muslim. Rebellion was as frequent among the Hindus as among the Musalmans. The Central Government spared neither the one nor the other. In considering, therefore, the wars between the. Hindu Rajas and - the Mughal Emperors one should keep in view the actualities of the circumstances. Whether the risings of the Rajputs and the Marathas could be justified simply on the ground of the “foreign” character of the Mughal rule is an important question. . The author of the Rajasthan has eulogised the treacherous conduct of Raja Jaswant Singh on the above presumption. Many have looked at similar incidents of Indian history from the same angle of vision.</p>
+<p>If words of criticism have been used with reference to Siveji’s initial movement, it is because his activities could not otherwise be justly characterised. If he is hailed as a hero, there is no reason to grudge him the appellation, as he has been responsible for the making of the Marathas. His vigorous qualities, his dash and pluck, are sufficient "to thrill any people, and the Marathas can well take pride in his exploits If it is a fact that Sivaji understood Aurangzeb, it is no less true that Aurangzeb had also taken the measure of Sivaji. The comparison of the two characters is a study in itself. We see, as it were, the moves and counter-moves of two expert chess-players and, far removed as we are to-day from those stirring times, it is impossible not to admire the acuteness of their minds. Fresh historical materials are daily coming to hand, and in the light of research, it may be hoped, a truer sense of proportion shall come to prevail as regard the actors in the drama of that age and a juster estimate made of their varied activities.</p>
+<p>The sources of this book are indicated in the Bibliography. I have attempted to use as far as I could every material, both printed and manuscript, available in Persian, Urdu, Hindi, Marathi, and English.</p>
+<p>The arrangement of different chapters is not based on any chronological order. The attempt has not been to write a connected history of Aurangzeb, as it has been already written: by an. eminent authority, but to review the main incidents of his reign, to envisage every situation from a broader point of view than has hitherto been done, and to give correct interpretation to the tendencies of the times.</p>
+<p>As controversies centre round many incidents of the period under review, I have deliberately given extensive quotations from contemporary authors, as the narration of importsnt events in their own language rather than in an epitome tends to preserve historic fidelity.</p>
+<p>The number of Aurangzeb’s critics is legion. It is open to every investigator of truth to expose the weaknes:es of and point the finger of scorn at any historical personage. But a critic who condemns Aurangzeb not only on the basis of his own misdeeds, but also on account of his profession of Islam “ whose followers are taught to regard robbery and murder as a religious duty” and which “is incompatible with the peace of the world,” and in which “toleration is illegal” betrays an attitude of mind which is extremely uncharitable. Not less uncharitable is the view that the Mughal rule was a “ thinly-veiled brigandage.”*</p>
+<p>In a nation’s history there are multitudinous strata which merit exploitation, but to understand the position of that nation in the world’s history no one strata can be considered apart from the olhers. History must be approached without any dominating passion and should not be used asa propaganda even in the best of causes. *‘ If wrongly studied, it may end in filling the streets with blood and the countryside with trenches and bursting shells. The Franco-Prussian war of 1870 was ascribed by some to the writings of Theirs and the greater catasrophe of our own era to those of Treitschke, There was probably an element of truth in these charges.” “Men talk of verdict of history ”* says Dr. Trevelyan, Regius Professor of Modern History, whom we have quoted above, “But on most points of real jnterest.that verdict is not unanimous: and is constantly being reversed. The verdict of history is one thing in France, another in Germany, one thing in England of 1840, another in 1890, yet a third thing to-day. Action and reaction is as much the method of historical as of political progress.”</p>
+<p>In presenting this book I do not for a moment claim that my conclusions are infallible. The following pages will indicate that there can be different points of view concerning Aurangzeb and his doings. In the words of Professor Bury, I have only attempted to add one spadeful of knowledge to the ever-growing mountain of historical material. It will be<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">1</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">2</a></sup></p>
+<p>The period of history covered by this book is full of controversial facts, and any student who wants to throw a fresh light on them has to face enormous difficulties. Historical conclusions, based on misleading premises and inadequate data, have tended to stereotype popular judgment, and any attempt to present a different view has the disadvantage of being pre-judged from an antiquated standpoint. This attitude must be avoided, if we are to have a right perspective. Many historical judgments have been reversed in the light of research, and in the case of Aurangzeb, it is hoped, a dispassionate view will ultimately be taken of his varied activities,</p>
+<p>ZAHIRUDDIN FARUKI. ABBREVIATIONS. Abdul Hamid</p>
+<p>Badshah-Nama.</p>
+<p>Adab-i-Alamgiri.</p>
+<p>Ain-i-Akbari. Ain</p>
+<p>Alamgir-Nama. Anecdotes</p>
+<p>Ancedotes of Aurangzeb.</p>
+<p>Wagiat i-Alamgiii. Agqil Basatin</p>
+<p>Basatin-i-Salatin. Chitnis</p>
+<p>Shiva-Chhatrapati-Chen</p>
+<p>Saptaprakaran-atmak Charitra.</p>
+<p>Dabistan-ul-Mazahib. Dabistan</p>
+<p>Faiyaz-ul-Qawanin. Firishta</p>
+<p>Tarikh-i-Firishta. Futuhat</p>
+<p>Futuhat-i-dlamgiri. Khafi; K. K.</p>
+<p>Muntakhab-ul-lubab.</p>
+<p>Khulasat-ul-Tawarikh. Letters</p>
+<p>Letters of Aurangzeb.</p>
+<p>Ma’asir-i-dlamgiri.</p>
+<p>Ma’ asir-ul-Umra. Sabhsad</p>
+<p>Life and Exploits of Shivaji.</p>
+<p>Tarikh--Hind. Waris</p>
+<p>Badshahnama.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0023.jpg" alt="Page 23 of the scan: a picture, a plate or a page with little text." loading="lazy" width="542" height="885">
+<figcaption><strong>Scan page 23.</strong> Page 23 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0025.jpg" alt="Page 25 of the scan: a picture, a plate or a page with little text." loading="lazy" width="542" height="885">
+<figcaption><strong>Scan page 25.</strong> Page 25 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 16–25 of the <a href="https://archive.org/details/in.gov.ignca.35131">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p21-1">
+<p>conceded, I hope, that rival contributions, however modest, on any historical subject are helpful in appraising the truth.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>See History of Aurangzeb by Sir Jadunath Sarkar.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="prelude.html" class="md-footer__link md-footer__link--next" aria-label="Next: PRELUDE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+PRELUDE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

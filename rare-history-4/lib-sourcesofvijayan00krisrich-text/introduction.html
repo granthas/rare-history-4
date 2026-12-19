@@ -1,0 +1,557 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-4/rare-history-4/lib-sourcesofvijayan00krisrich-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="kamparayacharitam-of-ganga-devi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3631ae3495"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sources of Vijayanagar History (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sources-of-vijayanagar-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+SOURCES OF VIJAYANAGAR HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="kamparayacharitam-of-ganga-devi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KAMPARÂYACHARITAM OF GANGĂ DĚVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jaimini-bharatamu-asvamedhaparvamu.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. JAIMINI BHĀRATAMU, AŠVAMĒDHAPARVAMU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saluvabhyudayam.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SĀLUVĀBHYUDAYAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramabhyudaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. RĀMĀBHYUDAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prapannamrtam.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PRAPANNĀMRTAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="acharyasuktimuktavali.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ÂCHÂRYASŪKTIMUKTĀVALĪ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madhaviya-dhatuvrtti.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MĀDHAVIYA DHĀTUVRTTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udaharanamala-of-bhoganatha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. UDĀHARANAMĀLĀ OF BHŌGANĀTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tarkabhasha-vyakhya-of-chennubatta.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TARKABHĀSHĀ VYĀKHYA OF CHENNUBATTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narayanivilasam.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. NÄRÄYANIVILÄSAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prayogaratnamala.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PRAYÓGARATNAMÄLA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kridabhiramam-of-vinukonda-vallabharaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. KRIDĀBHIRĀMAM OF VINUKONDA VALLABHARĀYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="haravilasam-of-srinatha.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. HARAVILÂSAM OF SRĪNĀTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="srinatha-s-visit-to-vijayanagar.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SRINATHA'S VISIT TO VIJAYANAGAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="commentary-on-the-kavyalankara-sutra-of-vamana.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. COMMENTARY ON THE KĀVYĀLANKĀRA SŪTRA OF VĀMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seshadharmamulu.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SESHADHARMAMULU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gangadasapratapavilasam.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. GANGADASAPRATAPAVILASAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>foundation of this empire. A body of learned men with the two famous brothers, Mādhavāchārya and Śāyana at their head, were at the instance of Bukka himself, set to work upon committing to writing various works and commentaries bearing upon the religion of the Vedas. The fact that Bukka asked Madhavacharva to set about this indicates the exalted position which the latter held at court. The date of death of Madhavacharya is now ascertained to be A.D. 1387 on epigraphical evidence, and he himself says that he lived 85 years. So the period of his life is clearly A.D. 1302 to 1387. He must have been a ripe scholar of great reputation at the beginning of the empire of Vijayanagar, and that Bukka entrusted him with this extraordinary commission is only confirmatory of his great reputation for learning. Apart from all other considerations. it seems very likely that this was the man who is known to tradition as Vidyāranya, notwithstanding the fact that this Mādhavācharva is nowhere actually equated with the name 'Vidyaranya.' The confusion has arisen apparently from another minister and general of Bukka, who lived about the same time and is sometimes described as 'the establisher of the path of the Upanishads.' The two Mādhavas were of different gotras and sūtras as is clear from the extracts. The actual difficulty is that the one seems to have been a Saiva, and the other an Advaitin. The designation 'establisher of the path of the Upanishads', as applied to the second Madhava, seems deliberately intended to distinguish him from the other, who is described as the 'establisher of the path of the Vēdas.' The former designation seems to be the result of an effort to make rigid Saivism conform to the path of the Upanishads. This Madhava was the son of Chaundappa, who has again been confounded with the author of a Vaidic Work, Prayogaratnamala. a commentary on the Srauta Sutras. At the commencement of this work, which was written by him in the court of Bukka II, he says that he wrote the work at the request of Vidyāranya, and acknowledges that in the commentary he follows the instruction he derived from Vidyāranya. The following six lines give a character to Vidyāraņya which agrees point by point with the description of Madhavacharya, the brother of Śayana, we get from<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">1</a></sup></p>
+<p>वेदार्थविशादीकर्ता वेदवेदाङ्गपारवित् ।</p>
+<p>विद्यारण्ययतिज्ञीत्वा श्रीतस्मार्तकियापरैः ॥</p>
+<p>श्रीचौण्डपार्यप्रमुखैः विद्वद्भिर्वाह्मणोत्तमैः ।</p>
+<p>व्याचक्ष्वाध्वरतन्त्रं त्वं समन्त्रार्थामेति सफुटम् ॥</p>
+<p>Thus it is clear that this Chaundappa, the minister of Bukka II, could not be the father of Madhavamantrin, a general of Bukka I, who died in A.D. 1384. This Mādhavamantrin cannot be the Vidyāranya described in the terms quoted above. The very terms in which Chaundappa refers to Vidyāranya unmistakably indicate Mādhavāchārya, the brother of Śāyana, to be the Vidyāranya of tradition.</p>
+<p>III. OVERSEA TRADE OF VIJAYANAGAR.</p>
+<p>The end of the first dynasty of Vijayanagar was almost coeval with the coming of the Portuguese on the West Coast. While we have so much information about the internal organization of Vijayanagar, we have had absolutely no information about any organization which the empire had for its foreign trade.</p>
+<p>The Haravilāsam of Śrīnātha, who enjoyed the patronage of Dēva Rāva II and Sarvagña Śingama, has an interesting statement regarding another patron of his, Avachi Tippayya Śetti of Nellore (Vikrama Simhapura). This Śețți, to whom Śrīnātha dedicates his work, had his own ships and traded overseas on his own account. He imported horses from Ormuz, elephants from Ceylon, camphor from the Punjab, fine silks from China, various other articles from places which are not yet capable of identification. He enjoyed the monopoly for the supply of the articles in demand at the courts of Harihara II, Firoz-shah Bhāmani and Kumāragiri Reddi of Kondavīdu. The arrangement for provision and protection of private trade like this, detailed in Marco Polo and in the Motupalli inscription of the Kākatīya king Gaņapati, seems to have continued intact.</p>
+<p>IV. VIJAYANAGAR EXPANSION TOWARDS THE</p>
+<p>TELINGANA COAST.</p>
+<p>The next item of information calling for remark in this collection is the existence of a Vijayanagar governorship at Vinikonda, a railway station south-west of Guntür in latitude little beyond 16° and longitude 79° 30". The translation of a kind of Sanskrit drama called 'Prēmābhirāmam' into Telugu under the name of 'Krīdābhirāmam' was made by one Vallabha Rāya who calls himself the Governor of Vinikonda. He gives a number of details about his ancestors who were all officers of distinction under the predecessors of Deva Raya II. He himself was the Governor of Vinikonda and enjoyed the revenues of certain villages as salary of the office.</p>
+<p>This seems the first instance of a governorship in this particular frontier under Vijayanagar. It was under Sultan Firoz of the Bhāmani kingdom that the effective conquest of the territories of Warrangal was undertaken by the Bahmani Sultans. This vigorous policy was continued by his two successors, Sultans Ahmad and Allau-d-din. The transfer of capital from Gulburga to Bidar. otherwise called Ahamadabad-Bidar, seems to have been done with the same object. Allau-d-din's wars against his Muhammadan neighbours of Khandesh and Malwa and sometimes even of Gujarat, almost undid the work of his predecessors in the east. When he felt himself free to adopt a vigorous policy in the east. he found the work too much for him single-handed, and he had to - call in the assistance of Orissa, now coming into prominence under Kapileśvara Gajapati. This alliance it was that gave possession of the Telingana coast to the monarch of Orissa while the Bahmani Sultans themselves had to remain content with that part of Warrangal which was within the eastern frontier of the present Nizam's dominions. This advance of Orissa accounts for the loss of the influence of the Reddi chiefs who regarded themselves politically independent of all suzerain authority.</p>
+<p>V. THE SUCCESSORS OF DEVA RAYA II AND THE</p>
+<p>ADVANCE OF ORISSA TOWARDS THE SOUTH.</p>
+<p>With the death of Deva Raya II a dark half-century sets in and all the information we had hitherto of this period was based on a few inscriptions and the confused accounts in the Portuguese chronicles, which only contributed to make the confusion worse confounded. An interesting extract from a contemporary Sanskrit drama called the 'Gangādāsapratāpavilāsam', of which we have so far only the rather full abstract of Professor Eggeling in part 7 (No. 1610) of Sanskrit Manuscripts in the India Office Library, throws the much needed light upon this dark point. So far as is known at present this is the only work which gives a specific reference to a joint invasion of Vijayanagar by the Bahmani Sultan and the Gajapati king of Orissa. The death of the great monarch was taken advantage of by these two rulers to carry their expansion southwards, Orissa along the Telingana coast and the Bahmani Sultan over the rest of the frontier of Vijayanagar.</p>
+<p>The invasion was obviously beaten off as the extract says, and Mallikārjuna, the son of Dēva Rāya, succeeded to the throne. But the danger from Orissa continued to be real and it had very important consequences. The aggressiveness of Orissa is seen in the claim made in behalf of the Gajapatis of a successful advance by them as far as Kanchi, in a dramatic romance called 'Kanji-Kāvēri-Pothi.' It is this successful aggression on the part of Orissa that gave the occasion for Saluva Narasimha to build up his power and ultimately to occupy the imperial throne.</p>
+<p>VI. VIRŪPĀKSHA'S SUCCESSION—A USURPATION.</p>
+<p>Who succeeded Mallikārjuna after his comparatively short rule, and what exactly was the nature of the succession, have been. problems for which an answer seemed till lately impossible to attempt. One of the extracts given from the 'Prapannāmrtam' read in the light of the Śrīśailam plates inscription (published as an appendix to my article on Virūpāksha II of Vijayanagar in the Bhandārkar Commemoration Volume) from which an extract is also given, makes it quite clear now that Virūpāksha usurped the throne. He succeeded his elder brother by setting aside his two nephews of whom we have had a few inscriptions all along. There is the further information in the extract that either on the occasion of the usurpation, or more probably a little later, he perpetrated a massacre of all those near enough to him to set up a counter-claim, a very faint glimmering of which we find in the Portuguese chronicles themselves. It is this usurpation that must have compelled Saluva Narasimha to decide upon usurping the empire, and given him the necessary moral support of the other chieftains of the empire. There is a statement in the extract which is worth noting here: Virūpāksha, in gratitude for the raising of the ghosts that afflicted him, as the result of the devotional reading of the Rāmāyana in his behalf by Ettūr Narasimhāchārya, changed his sign-manual from Śrī Virūpāksha of this dynasty to 'Śrīrāma' which may partially explain the appearance of this sign-manual in some of the later inscriptions.</p>
+<p>VII. SOMADEVA RAJA-'THE CAPTURER OF</p>
+<p>THE SEVEN FORTS'.</p>
+<p>There is one interesting extract from a professedly historical work known as 'Rāmarājīyamu' of which an edition was issued by Dr. Oppert though the book has been for some time out of print. A number of historical passages are extracted in the course of this collection as the historical matter in it has not been properly exploited till now. The extract under reference here relates to the period of the first dynasty, and refers to the ancestor of the famous brothers who lost the battle of Tālikota. He is called Somadeva Raja and was the fifth ancestor of Araviti Bukka who was one of the officers of Saluva Narasimha and the great-grandfather of Rāma Rāya who fell in the battle of Tālikota. This Somadeva among his many achievements is said to have fought against the Muhammadan ruler Muhammad and taken him prisoner. It is he that is credited with the capture of seven forts rhetorically described as having been taken in a day. The importance of this consists in the explanation that this provides for certain expressions occurring in epigraphical records the meaning of which has been much misunderstood. The capture of the seven forts is a fact, and perhaps the capture was made in one campaign. The campaign was in all probability against Muhammad Shah I, Bahmani.</p>
+<p>VIII. SĀLUVA NARASIMHA.</p>
+<p>The next following group of extracts all relate to Saluva Narasimha and throw considerable light upon the course of Saluva Narasimha's rise in the Empire of Vijayanagar. The chief place is to be given to the yet unpublished work 'Saluva-abhyudavam' of which so far only one manuscript is available, which is itself in a condition hardly suitable for publication. This throws much needed light upon this dark period of Vijayanagar history, and gives a clear idea of the circumstances that led to Saluva Narasimha's usurpation. We already referred to a joint invasion of Vijayanagar by the Bahmani Sultan and Kapileśvara Gajapati of Orissa, immediately after the death of Deva Raya II. That seems to have been the beginning of the southward march of the Gajapati ruler who had won the mastery over the Telingana coast. Though beaten off from the walls of Vijayanagar by Mallikārjuna, the successor of Deva Raya II, the Gajapatis extended their conquests southwards. When Saluva Narasimha appears on the scene, we find the Gajapati already in effective possession of the Nellore district, giving his boasted advance upon Kanchi, a historical foundation. The whole of the region between Kanchi and Rajahmundri was in the possession of the Orissa monarch and Sāļuva Narasimha's first service to the empire was the beating back of this enemy right up to Rajahmundri where the Bahmani Sultan, Muhammad, found him strongly entrenched in one of his campaigns. As the 'Burhan-i-Ma'sir' puts it, when the army arrived in the neighbourhood of the fortress of Rajahmundri, "they saw an immense city, and on the farther side of the river the infidel Narasimha Rāya with 700,000 cursed infantry, 8,500 elephants like mountains of iron, had taken his stand. On this side of the river he had dug a deep ditch, on the edge of which he had built a wall like the rampart of Alexander, and filled it with cannon and guns, and all the apparatus of war." The date of this is 1474-5. This position of Sāļuva Narasimha makes it clear that his operations against the Gajapati were crowned with success. It is not likely that he made any further advance into the Gajapati's territory proper. During the same period of time he also brought under his influence several of the provinces of the empire in the middle and in the west, without his action being called in question from headquarters, or meeting with serious opposition from the governors themselves. Such a state of things is a sure indication of the unpopularity of the imperial headquarters as the extract from the Prapannamrtam, regarding Virūpāksha, shows. He began with his ancestral Chandragiri, took possession of Udayagiri, which was the headquarters of an early viceroyalty, and a number of other possessions up to the frontier of the Godavari. He is then said in these extracts to have mastered possession of Penukonda, Kongu, Dhārāpuram, Gingi. His inscriptions are found scattered across the region extending from Chandragiri to Nāgamangala, not far from Seringapatam. The usurpation merely completes this gradual acquisition of power and position. For further information relating to this dark period reference may be made to my 'A Little Known Chapter of Vijayanagar History.'</p>
+<p>IX. NARASA NĀYAKA.</p>
+<p>Among the distinguished generals who were the companions of Sāļuva Narasimha in all his early campaigns that ultimately led him to the empire, there figured four men most prominently; they are Āravīți Bukka and his son Rāma, and Īśvara Nāyaka and his son Narasa. All these four distinguished themselves in the campaigns of Narasimha against the last great Bahmani Sultan Muhammad of Bidar. The youngest of all the four probably was Narasa, and he is certainly the most distinguished among those that served Saluva Narasimha. Narasa had his baptism of fire in a battle against the Sultan of Bidar referred to in Telugu works, as Bedanda-Kota where the brunt of the fighting on the side of Vijayanagar appears to have fallen on his father Isvara. In various works, both Sanskrit and Telugu, which describe the campaigns in which he played any part, the general order observed seems to be that adopted in the Sanskrit work called Varadāmbikā-Pariņayam compiled in honour of Achyuta Rāya's marriage with Varadāmbā or Varadāmbikā. The poem seems the earliest composed among the works dedicated to Achyuta Rāya, as it stops short soon after the birth of his son, whereas the Achyuta-Rāya-abhyudayam begins with his coronation, when that son was anointed in the Yauva-Rājya (heir apparentcy) at the same time. This authority may be followed as being the nearest to Narasa, among the works that describe his early career. After the affair against the Sultan of Bidar, he is said to have carried on the campaign against the Telugu country. This was very likely in the company of Saluva Narasimha against the Gajapati of Kalinga and the Bahmani Sultan in the north. Then he is said to have gone to the south against the Chola country. It may be that in this part of the campaign as well he accompanied his master. but there are specific achievements ascribed to him in this campaign which are not mentioned in the various accounts relating to Saluva Narasimha. He is said to have marched against Madura, defeated the Chola, perhaps killed a Pandya, who is called Manabhusha in one, and simply Marava in another. He is then said to have marched northwards to Seringapatam where he defeated the Heuna, governor or general, at the place, and took possession of the island, having constructed a bridge, when the river was in floods, to cross it. He is then said to have marched westwards from there through a few places which are not identifiable, to Gokarna on the West Coast. His having gone to Rāmēśvaram might have been in the company of Sāļuva Narasimha or by himself alone. According to the order of campaigns set forth in this account he must have been on the banks of the Godavari in 1475 with his master. It may be then that he marched southwards in the company of his master. The circumstances necessitating a campaign against Madura must then have arisen, and he must have been deputed on that commission.</p>
+<p>Since the campaign of Kumāra Kampaņa, Madura seems to have been at least nominally under the empire. The two famous brothers Lakkanna and Mādanna were respectively governors of Madura and the Chola country under Deva Raya II. The former had for his sphere of office 'the Lordship of the Southern Ocean' along with the governorship of Madura when he was promoted from the middle division, Dēva Rāya's brother-in-law Sāļuva Tippa taking his place there. What happened in the Pandya country after Lakkanna left Madura to go to headquarters is not quite clear. There are inscriptions of a few chieftains whose titles were Vānādi Rāvar and their inscriptions range from A.D. 1453 to 1476 or thereabouts. In all likelihood the province of Madura was organized by Lakkanna, and these Bana chieftains whose original homes should have been in the North Afcot district were put in charge of various localities as sub-governors under him. They perhaps attempted to make themselves independent when the troubles in the empire assumed great dimensions under Virūpāksha. It may be something like this that called for the active intervention of the imperial general Narasa Nāyaka. There is another alternative possible; it may be that the Pandyas, who had practically retired into the Tinnevelly district by now, attempted to regain their former position in the Madura district. This would account for the defeat of the Pandya king Manabhusha as some of the inscriptions state. We have a Mānābharana among the Pandyans whose descendants were associated with Tenkasi, a city founded by one of them. What provision he made for carrying on the administration of Madura after he left, we have no means of knowing. But obviously there was no trouble in that frontier till we come to late in the reign of Krishnadeva Rava. After the progress through Seringapatam to Gokarnam, is described in some detail, the campaign against Suratrana (Sultan) at a place called in Sanskrit Mānavadurga (Mānvi in the territory of Bijapur). This seems to be a campaign against the Adil Shah of Bijapur. This is the last warlike achievement of Narasa after which he is said to have entered Vijayanagar. This is in all probability the campaign undertaken by Narasa as Regent against Yusuf Adil Shah immediately after the death of Saluva Narasimha in A.D. 1493. Even inscriptions do not seem to mention any campaign in which he took part after this year. Narasa's warlike life seems to begin in the fifties of the 15th century and takes him through all the campaigns of his master Saluva Narasimha, and one great campaign which included Madura, Seringapatam and the West Coast by himself alone, before we come to his last war as Regent of Vijayanagar. While the details are abundant, we have as yet no means of arranging them in any chronological order with absolute certainty, so far as this particular portion is concerned.</p>
+<p>X. KRISHNADĒVA RĀYA</p>
+<p>The next group of extracts bear upon the reign of the greatest ruler of Vijayanagar, Krishnadeva Raya. His rule made such an impression upon the people that his name is handed down in tradition as 'the king.' There is no need to discuss the extracts in detail in this introduction as the matter is fully treated in my published paper on this subject. It would be enough to point out here that these together correct in many essential particulars the Portuguese chronicles on which Mr. Sewell mainly relied for his account of this great monarch. One extract from the 'Pārijātāpaharanam' makes the relation clear between the rebellion of Ganga Rāja of Ummattūr and the capture of Sivasamudram. The hitherto not well exploited 'Krishna Raya Vijayam' and the 'Rayāvā chakamu' throw much light upon the actual cause of Krishna Rāya's campaign against Orissa. What is more, the statement in the Prabodha Chandrodaya Vyākhya of Nādindla Gopa, a nephew of Krishna's chief minister Saluva Timma, makes it absolutely certain that Krishna Deva did marry the Gajapati Pratāpa Rudra's daughter, a marriage on which some doubts were cast, not altogether without reason. The fact that the other two queens figure prominently in some of the records of the reign. while the Orissa princess figures nowhere, lends colour to the tradition that she was neglected. We cannot at this distance of time say why. The five stanzas ascribed to her are included in this collection for whatever historical value they may have. All that is said in the Portuguese chronicles of the last ten years of the reign of Krishna Deva Raya, it is to be regretted, we have no means of checking from literary sources, though the large number of inscriptions of this monarch makes it clear that the chroniclers had not access to unimpeachable sources of information. Krishna Rāya was a great patron of letters and himself somewhat of a voluminous writer. There are only two works of his, however, that have come down to us, the Telugu Amuktamalyada and the Sanskrit drama 'Jāmbavatī Kalyāņam', from both of which short extracts are given.</p>
+<p>XI. ACHYUTA. With the death of Krishna Raya we come upon a period which is anything but clear to the historian. Krishna died in 1530 and was succeeded by his surviving brother Achyuta. According to the Achyuta-Rāya-abhyudayam he succeeded without any trouble and had himself anointed at Tirupati, quite close to Chandragiri, where he was at the time. His uterine brother Ranga seems to have died by this time, leaving a son who later on ascended the throne as Sadāśiva. Achvuta himself had been a married man for some time, and had a son old enough to be installed as Yuva Rāja on the occasion of his coronation. His name is given in the manuscript part of the work referred to above, as Venkata. Though Nuniz was a contemporary of Achyuta and was actually in Vijayanagar in Achyuta's reign, what he has to say of this reign is so utterly confused that it is difficult to say whether any reliance can be placed on his account at all. According to the Achyuta-Rāyaabhyudayam, Achyuta was anything but a coward. The first affair to draw his attention was a rebellion in the middle of the empire. A certain governor who seems to have attained to rank and influence in the reign of Krishna Deva Raya rose in rebellion. This person seems to have enjoyed the title of Saluva Nayaka and is described by the name Vīra Narasimha Rāya. He is described in one of his records as the son of a Taluva Kulaindan Bhattar, and seems to have gone by the familiar name of Sellappa (the pet one or the dear one) Sanskritised in the above work as Chellappa. Achyuta marched against him soon after his coronation. Why Vīra Narasimha revolted and why he fled for protection to the Travancore country, and when actually the rebellion took place, are matters which it would be of the utmost importance to definitely settle in the history of this transaction. All that the poem says is that this Chellappa, the Governor of the Chola country, created trouble, and when he was defeated in the field, fled for protection to the Travancore country (Tiruvadi Rājyam). A Pandya seems to have carried the complaint to Achyuta who himself marched at the head of his army on this mission to Srirangam. While in camp there his brother-in-law volunteered to go forward and carry the enterprise to a successful conclusion if Achyuta would only consent to give him the commission.</p>
+<p>This brother-in-law Salaka Rāju Timma Rāju marched to the Tiruvadi country, defeated the king who gave asylum to the rebel and returned to Srīrangam, bringing as prisoners Vīra Narasimha and the Tiruvadi Rāja himself. This is the transaction as it is described in the Sanskrit epic under reference.</p>
+<p>The epigraphical records of VIra Narasimha range between R., 1908p. 184-5. 1510 and 1528, and he seems to have been one of the trusted officers of Krishna-deva-Raya occupying a very high and responsible position in the heart of the empire. Why he should have taken a sudden fancy to revolt, and flee for protection to Travancore after. being defeated in the field, does not appear anywhere. Tradition, as embodied in the Mackenzie records, says that during the last years of Krishna's reign, one of the foremost of his generals was governing in the Pandya country, having gradually dispossessed the titular Pandyan of his territory. The dispossessed Paudyan is said to have carried a complaint to Krishna-deva-Raya himself that Nāgama Nāvaka, who was sent to help him against his Chola rival Vīra Sēkhara, had by slow steps superseded him in authority, making the Pandya kingdom his own. Krishna then called for volunteers to go on this expedition, from among the most valiant of his generals, and Nagama's young son Visvanatha volunteered his services to go and defeat his father, and bring the head of the rebel to the king. Having obtained the commission, the story goes on to say, Visvanātha defeated his father and returned to the capital bringing Nagama as prisoner with him. If this embodies correct tradition, and if Achyuta Rāya's invasion at the request of a Pandya king took place immediately after his coronation, it is likely that Vīra Narasimha's revolt has some connexion with Nāgama's disobedience. The truth seems to be, both Nāgama and Vīra Narasimha were masterful men who carried on their administration in a thorough-going fashion, making encroachments upon the sovereigns of the localities still left with petty possessions of proud kingdoms, showing by their acts a tendency to set up kingdoms if the headquarters showed weakness. If Krishna sent a punitive expedition against Nagama in Madura near the close of his reign, he might have sent a similar one against the rebel Vira Narasimha Rāya as well. It was probably an expedition like that which defeated the powerful governor who fled for safety to the Travancore country. He could not, however, be allowed to remain there to work further mischief, and Achyuta's expedition might have been in continuation of what Krishna Rāya began.</p>
+<p>While it seems very probable that the last years of king Krishna were troubled with these rebellions which the great monarch manfully struggled to bring under control with considerable success, the invasion of Achyuta after Krishna's death and the restoration of the Pandyan monarch which the poem records, seem apparently to go against the foundation of the Nayakship of Madura by Viśvanātha. Viśvanātha is generally recognized as the founder of the Nayak kingdom of Madura, and Nelson, when he wrote the Manual of the Madura country, found the most convenient time for this achievement of Visvanātha in A.D. 1559. Whatever excuse Nelson might have had for doing so, those that have followed him blindly had some material before them to consider whether this dating of Nelson could be reconciled with the facts which have since become accessible. Without going into a full discussion of the matter, we might state it here that Nagama was an officer of reputation in Vijayanagar already in the days of Sāļuva Narasimha. There are inscriptions (No. 318 of 1909, Madras Epig. Col.) that make him the foremost general of the time. He must have been a very old man under Krishna, and the description which tradition gives of him as embodied in the various records agrees with this position of his, as we make out from his inscriptions. Visvanātha was appointed governor in succession to his father according to the same tradition. If this were true what is his position in relation to Achyuta and what actually did happen to him as a result of Achyuta's invasion of the Pandya and Travancore country? What again was his position in the period intervening Achyuta's invasion and the end of the period of Rāma Rāja Vittala's activity in that part of the country? We shall consider these questions later. Returning to Achyuta, he set forward to his capital from Srīrangam, and went to Seringapatam on the way. Starting from there again, he marched across his territory to Raichur. Raichur seems by now to have passed into the hands of the Adil Shah and Achyuta had to lay siege to it. The poem, Achyuta-Rāya-abhyudayam, gives him credit for a victory, and ascribes to the Adil Shah an abject submission. This statement of the poem finds support in an inscription (No. 47 of 1900), dated A.D. 1534, according to which Achyuta Rāya made a grant for the merit of his mother, while encamped on the banks of the Krishna river. So far then Achyuta shows himself quite a worthy successor of king Krishna-deva-Raya. Some change obviously comes over him now, and the rest of his reign is one of internal trouble and confusion, if we are to take the account of Nuniz and Ferishta which alone are the sources of information available to us.</p>
+<p>About this time it is quite likely that the two brothers-in-law both of them called Tirumala, distinguished Pedda (elder) and Pinna (younger) sons of Salaka Rāju, and brothers of the Queen Vāradāmba, seem to have become prominent in the administration<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">2</a></sup> to us is that these brothers concentrated all power in their hands and created for themselves a powerful opposition which centred round the family of the late monarch Krishna. The two queens of the late monarch appear to have been yet alive, and wielded some influence at court. Achyuta's nephew Sadāśiva seems to have had their support. These queens had each one a daughter according to these accounts, who were married respectively to Rāma Rāja and Tirumala, two among the three famous brothers who fought the battle of Talikota. These last belong to an influential family themselves, were sons-in-law of the late great king and had a counter-claimant to the throne under their influence. Thus there were all the necessary elements for internecine guarrels ready to hand. If Achyuta continued personally to exercise his authority vigorously as he did in the first years of his reign, he might have kept these disturbing elements under control. Whether he actually did so is very doubtful from the glimpses that we are able to get of the latter half of his reign. Both Nuniz and Ferishta record an invasion of Vijayanagar itself by the Adil Shah. If that could be taken for a fact, that is certain evidence of disaffection on the part of the three brothers, the cause of which could only be the abdication of all direct authority by Achyuta Rāya himself and the unpopularity of his brothers-in-law in the exercise of that authority. More than that it would be difficult to say from the material at our disposal. In all probability these brothers had to bide their time till Achyuta should die. Achyuta's son naturally succeeded, his uncles continuing to exercise all real authority. Among them the elder who appears to have been the one more directly implicated, got rid of his nephew by assassination. That was the signal for the brothers to throw off the mask, put their own candidate Sada. siva on the throne and carry on the administration in their turn for Sadāśiva. Finding himself unequal to the three brothers, the elder Tirumala who is described as a mad man, invited his Muhammadan neighbours to his assistance. According to the annals of Hande Anantāpura, the three brothers overpowered the mad man first, and killed him, and marched forward to meet the allied Sultans of Ahmadnagar, Bidar and Golkonda. Having defeated them in the field the brothers returned to headquarters and installed Sadāśiva duly as the Emperor.</p>
+<p>XII. SADĀŚIVA AND RĀMA.</p>
+<p>The whole group of extracts relating to these two fall into three divisions, not in the arrangement of order or chronology, but in respect of their subject matter. One group of them refers to Rāma Rāya's wars against Salakam Timma Rāju, the brother-in-law of Achyuta, and the installing of Sadāśiva on the throne. Our authorities only mention, as usual without date, that Rāma Rāya and his brothers retired to Gutti (Gooty) out of dissatisfaction with the management of affairs at headquarters by Salakam Timma. Adoni. Gooty, Penukonda, Gandikōta, Kandanol (Kurnool) were the districts where they found the most support. Having gathered such forces as they were able to raise in these districts which seem to have been all along their special charge, they marched upon Vijayanagar, defeated Timma Rāju outside the capital, and entering the city installed Sadāśiva on the throne of Vijayanagar.</p>
+<p>That done, they had to march forward to meet the allied armies of Ahmadnagar, Bidar and Golkonda, and beat them back from the territories of Vijayanagar to which they had marched, as was stated in the previous section, on the invitation of Timma the Mad. This is the beginning of a series of wars with the Muhammadans, a number of which are described in some detail, both in the 'Rāma rājīyamu' and the other works from which extracts are made. The three brothers Rāma, Tirumala and Venkata, the four sons of the first, two sons of the next and at least two nephews of these. brothers, all of these figure in the various engagements against one or other or all of these Sultans in combination. The localities mentioned are all of them either on the northern frontier of Vijayanagar or within the territories of these Sultans. Though by themselves their historical value may not be very much, they are of very great value read in combination with Ferishta for this period. It is hardly necessary to go into a detailed investigation in this introduction.</p>
+<p>The only other matter of importance calling for notice here is the expedition sent out under Rāma Rāju Vițțala and Tirumala (usually known Chinna Timma) to the south. The two leaders were first cousins of Rāma Rāja and are said in the contemporary sources to have marched successfully across the Chola and the Pandya countries into Travancore. They are given credit for having set up a pillar of victory on the Tamraparni and even to have sent out an invasion to Ceylon. These documents do not enlighten us as to what exactly was the important cause that called for this imposing expedition within a decade of the more or less similar expedition undertaken at the beginning of the reign of Achyuta Rāya. It is possible to suggest two causes of vital importance to the Empire. The accession of Sadāsiva to the throne coincided almost with the extraordinarily successful effort of the sovereign of Travancore, Udaya Mārtānda Varman to extend his dominion across the peninsula. He had established himself so far successfully in the south that he held Kāyal on the fishery coast in his possession and appointed a viceroy. This hemmed in the Pandya feudatories of the Empire, who, since the advent of the Vijayanagar authority in the south, had retired to the western parts of the Tinnevelly district and had broken up into five comparatively petty chieftaincies. Imperial intervention might have been called for in their behalf. The next cause is the politically disintegrating activity of the Portuguese government and the missionaries on the pearl fishery coast, the industrious inhabitants of which were being converted to Christianity in large numbers under pressure of circumstances, which conversion appears to have been held to imply a transfer of political allegiance to the Portuguese. The expedition must have been somewhat thorough-going in its operations. The conquest and the organization of the territory under a vigorous and more satisfactory administration required the presence of these princes of the Empire for more than ten years in the far south.</p>
+<p>During the interval between the death of Krishna Deva Raya, just before which we already stated the foundation was laid of the Nayakship of Madura under Visvanātha, and the termination of office of Pinna Timma, what exactly was the position of Visvanātha and his successor does not appear to be specifically defined anywhere in the available sources. The course of this dark period of history seems to have run somewhat as follows in respect of the foundation of the dynasty of the Nāyakas of Madura. Inscriptions up to A.D. 1528 (Saka 1450) show that Vira Narasimha Raya held the position of governor of the south. He must have revolted soon after, being defeated and turned out of the country in consequence. As he found asylum in Travancore Achyuta Rāya had to undertake a war against that country. We have already pointed out that in all probability Nagama Nayaka had been sent to Madura before this, and had made an attempt to secure himself there, with a view ultimately to attain to independence. He was defeated by his son Visvanātha who in turn was appointed Governor of Madura. This dignity of the Governorship of Madura for Visvanātha Nāyaka could not have carried with it the freedom of action that the greater governors or viceroys enjoyed. If Visvanatha was a governor he must have played a very subordinate part in Salaka Rāju Timma's campaign in Travancore. He must have played the same part in the still greater campaign carried on by Rāma Rāju Vittala and his brother in the same region. What is more, during the period of little more than a decade when Chinna Timma was actively organizing the province of Madura, Visvanātha must have played the same subordinate rôle. His son Kumāra Krishnappa it is likely bore his own share in these campaigns as his name is mentioned in inscriptions (417 of 1905, Mad. Epi. Rep.). Thus while on the one side the comparatively subordinate position of Visvanātha is made clear, the great probability of Visvanātha having been governor of Madura during this period is also established. This position of his, finds confirmation in a few inscriptions which mention his name specifically as Viśvanātha Nāyaka, son of Nāgama Nāyaka, of dates A.D. 1535 and 1560 (113 of 1908, Mad. Epi. Rep.; Sewell's Lists of Antiquities, I, 209, Anniyūr). The conclusion seems therefore warranted that the foundation of the Nāyakship of Madura under Visvanātha has to go back to a date at least a quarter of a century earlier, may be about thirty years. The date A.D. 1559 given by Nelson may have now to be definitely abandoned.</p>
+<p>The extracts under this head give a number of details in regard to the campaigns of Rāma Rāya against the Muhammadans which ultimately brought about the epoch-making battle of. Tālikōta. would be far too elaborate to deal with this matter in this introduction. It would be enough for our purpose to say here that in the battle of Tālikota, all the three brothers Rāma, Tirumala and Venkatādri fought. Rāma was undoubtedly killed, and Tirumala lost one of his eves which Cæsar Frederick has noted. This detail is referred to very cleverly in a verse-extract in Telugu which addresses the king saying "You are God Siva himself when you sit along with your wife and you are Sukracharya seated alone, being in either case the 'all knowing' (Sarvagña)". The point of the joke consists in this. The comparison is to two people, who are all-wise, which is the compliment the author obviously intended to pay. Siva and his wife constitute one body with the ordinary two eyes and the third eye in the forehead peculiar to Śiva, Tirumala having only one eye and his wife two. Śukra was blinded of one eye when he attempted to prevent Mahābali from gifting away the three feet of earth prayed for by the dwarf Vishnu.</p>
+<p>XIII. TIRUMALA AND THE EMPIRE. It was the next brother of Rāma that succeeded him in the administration, Sadasiva continuing to be the ruler in name. Tirumala was as much of a scholar as a general. He seems to have removed the capital definitely from Vijayanagar to Penukonda, where he had to withstand an attack by the Muhammadans whom, according to these authorities, he succeeded in ultimately beating off. He was able to hand down the empire intact, though in so doing he appears unwittingly to have sowed the seed of its dismemberment. Of his four sons, three were alive, the eldest of whom Śrīranga succeeded him in the Empire, Sadāsiva being no more. The next son Rāma was appointed to the Viceroyalty of Seringapatam and the last Venkatapati was given charge of Madura and the other viceroyalties with headquarters at Chandragiri. Śrīranga had like his father to stand a siege in Penukonda by the Sultan of Golconda, possibly with the assistance of one or more of his brother Sultans. In the course of the wars connected with this, he was defeated, and he fell a prisoner into the hands of the Muhammadans. In consequence of this misfortune, the Muhammadans were able to gain effective possession of the territory north of Penukonda. This happened about the year 1579-80. One of the consequences of this misfortune was the second change of capital from Penukonda, this time to Chandragiri. The general course of history following this war is that Śrīranga died in 1586 leaving no children. Rāma seems to have died in Seringapatam a little before Śrīranga, leaving two sons, the elder of whom was still too young to take his place. So the empire became united under Venkațapati who ruled from 1586 to - 1614 from Chandragiri as his capital. Tirumala, his young nephew of Seringapatam was sent to put down a rebellion in Madura, who rewarded his uncle's confidence by practical defection to the enemy with whom he came to an understanding and retired to his vicerovalty of Seringapatam, where he tried to set up independently. This defection met its reward about the year 1610, when he fell ill of a serious disease. One of the smaller chieftains under the viceroyalty, Raja Wodeyar of Mysore, laid siege to Seringapatam and captured it. He got himself confirmed in the possession of the viceroyalty by a grant that he obtained from Venkatapati Rava, the Emperor, in A.D. 1612. This was the first province effectively lost to the empire through defection. Venkatapati seems energetically to have asserted his authority over the southern provinces till his death in 1614 when he was succeeded by an adopted son of his, Śrīranga, generally known as Chikka Rāva.</p>
+<p>XIV. SRIRANGA II.</p>
+<p>This was the second son of Rāma, and the younger brother of the Viceroy of Seringapatam. He seems to have been adopted for succession by Venkatapati and thus became heir to the empire with consequences tragic in the extreme. One of the queens of Venkatapati pretended to have a son who was a lad probably old enough to succeed, but perhaps Venkatapati was aware of the truth and adopted the course that he did. The Rāmarājīyamu which is circumstantial in regard to the other queens of Venkatapati, does not give the parentage of one of them who goes by the name Venkatamma. It is just possible that she was the queen designated Bāyamma by Barrados, as any lady could be called Bayamma in Telugu. The accession of this ill-fated Śrīranga II at once threw the empire into two hostile sections, one lovalist and the other traitor to the empire. It is hardly necessary to repeat the story of the massacre of the royal family at the instance of one Jagga Rāya, either the brother-in-law or the father-in-law of the late king Venkatapati. One child out of the royal family, by name Rāma, was smuggled out before the massacre at the instance of the loyalist Yāchama Nāyaka, the founder of the Venkatagiri family. Practically all the other chieftains of the empire ranged themselves on the side of the traitor with the exception of the Nayaka of Tanjore. Yachama had to fight single handed against Jagga Rāya and his confederates, and was able to beat a successful retreat with the prince in his possession to the Court of Tanjore, where after his arrival and having regard to the forthcoming war, the old Nāyaka Achyuta abdicated in favour of his son Raghunātha. Raghunātha assumed power, and having disposed of his other enemies such as the cruel Solaga, who had his stronghold on an island at the mouth of the Coleroon, and the Feringhis of Ceylon (Portuguese) who took possession of Jaffna, was ready to meet his enemies marching rapidly to Srīrangam to effect a junction with the Nāyak of Madura before advancing upon Tanjore. Information came to Raghunātha that they had cut open the Grand Anicut and were awaiting perhaps to cross the river to effect the junction. Raghunātha marched at once, met the enemy at Topur (now Tohur) not far from the Grand Anicut, and defeated them completely. The traitor Jagga Rāya fell in battle and the imperial fugitive was raised to the throne as Rāma II.</p>
+<p>XV. LAST DAYS OF THE EMPIRE.</p>
+<p>We have already stated, in the section immediately preceding, that with the exception of Yāchama Nāyaka and his cousins, and Raghunātha Nāyaka of Tanjore, all the more important chieftains of the empire had banded themselves together on the side of the traitor Jagga Rāya. Though the battle actually went against Jagga who fell in the course of the engagement, the empire did not return to its normal condition. A series of campaigns were required to defeat the several enemies, and a number of actions took place between the loyalist chieftains and one other of the confederates. The Muhammadans on the northern frontier did not fail to take advantage of the bad plight of the empire, and kept constantly harassing the northern frontiers of it. Even Venkatapati Rāya himself in his last days found his position in Chandragiri dangerous. This might have been the cause that led to Chenna, the brother-in-law of Yāchama Nāyaka, going to war with Linga of Vēlūr. Chenna took possession of the fort in behalf of his master. Vēlūr seems thenceforward to have become the actual capital of the Vijayanagar Empire. Some of Chenna's sons attained to considerable distinction; one of them Venkata distinguished himself in the wars against the Nayakas of Gingi and constructed a tank in the North Arcot district, which he named Chenna Sagaram after his father. Another of his brothers Anka was a literary man, in addition to being perhaps a warrior also. One of his works has come down to us, 'Ushāparinayam' by name. This gives us the interesting piece of information that the town of Madras was built _ by a half-brother of his, Ayyappa, who interposed this town between the Portuguese at Mylapore and the Dutch at Pulikat (Pralaya Kāveri) to prevent their constant quarrels on this boundary. He called the town Chennapatna in the name of his father. This Ayyappa lived on to make another exhibition of his loyalty in behalf of Rāma's successor Śrīranga in a battle at Erode where a confederacy of Chokkanātha of Madura, the general of the Tanjore Nāyak, this Ayyappa and one of the officers even of Bijapur supported the claim of Śrīranga against Mysore. Ayyappa fell in this battle. Srīranga had therefore to betake himself to the only other chieftain of the empire who was willing to help him, and that was the usurper Sivappa Nāyaka of Ikkēri. Sivappa Nāyaka had already rendered valuable service by compelling the enemies of Srīranga to raise the siege of Vellore which was the imperial capital at the time, and led an invasion in the name of Śrīranga against Chikka Dēva Rāya of Mysore. He was defeated at Hassan, and Sakkarepatna, and the result of this war was the extension of the Mysore boundary up to these places. Śrīranga passes out of the scene unknown after this particular incident. The only other incident which might be said to belong to the history of Vijayanagar Empire is an invasion of the Mysore territories by Kodanda Rāma, a nephew of this Śrīranga, the last scion of the imperial family of Vijayanagar so far known. He defeated in battle the army of the Rāja of Mysore, at a place called Āsana (Hassan) in Mysore. It was to him that the work Rāma-rājīvamu or Narapativijayamu was dedicated.</p>
+<p>By this time, after a series of invasions both by Bijapur and by Golkonda, a considerable portion of what was Vijayanagar had passed into the hands of the Muhammadans. The southern invasions of these Bijapur Sultans were entrusted to Shaji, Sivaji's father, and Venkāji or Ekoji, Śivaji's brother. It is well known that both Gingi and Tanjore fell into the hands of the Mahrattas. The Mysore general who is said to have been defeated by Kodandarāma at Hassan was one by name Dalavāy Kumārayya. He laid siege to Trichinopoly according to the Mackenzie MSS. and was defeated and driven into Mysore by the Mahratta armies of Sivaji and Ekoji of Gingi. By the time that Mysore had established itself firmly as an independent kingdom, the Vijayanagar Empire had passed out of existence. With the purchase of Bangalore from Ekoji by Chikka Dēva Rāya in 1687-8, the modern Mysore State comes into existence, the only part of the Empire of Vijayanagar which might lay claim to continue the traditions of Hindu rule.</p>
+<p>XVI. CONCLUSION.</p>
+<p>Besides the obvious value of these extracts to the historian of Vijayanagar, they throw considerable light upon the position of various subordinate families of the empire. It will be clear from them even to a casual reader that the imperial family and the subordinate chieftains alike, were patrons of literature both Sanskrit and Telugu. It is their extraordinarily liberal patronage of letters that gave a special stimulus to the development of later Sanskrit culture. It is hardly necessary to go into more detail in this introduction. The publication of this collection would, it is to be hoped, exhibit the Vijayanagar Empire in its proper setting in respect of its character and significance in the history of Hindu India.</p>
+<p>KAMPARĀYACHARITAM OF GANGĀ DĒVI.</p>
+<p>This very important historical poem was written by Gangā Devi, one of the wives of Kamparaya, the son of the Emperor</p>
+<p><em>Scan pages 27–46 of the <a href="https://archive.org/details/sourcesofvijayan00krisrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p27-1">
+<p>other extracts :-- पदवाक्यप्रमाणानां पारदृश्वा महामतिः । साङ्खचयोगरहस्यज्ञो बह्यविद्यापरायणः ॥&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>of the empire. It is the advent of these officers to high position at court that seems to have carried with it the seed of all the trouble. All that we are able to see from the traditions that have come down&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="kamparayacharitam-of-ganga-devi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. KAMPARÂYACHARITAM OF GANGĂ DĚVI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. KAMPARÂYACHARITAM OF GANGĂ DĚVI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

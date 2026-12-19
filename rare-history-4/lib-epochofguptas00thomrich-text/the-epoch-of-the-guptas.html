@@ -1,0 +1,603 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-4/rare-history-4/lib-epochofguptas00thomrich-text/the-epoch-of-the-guptas.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="legends.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3631ae3495"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>THE EPOCH OF THE GUPTAS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-epoch-of-the-guptas_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+THE EPOCH OF THE GUPTAS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Epoch of the Guptas (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+THE EPOCH OF THE GUPTAS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-epoch-of-the-guptas.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+THE EPOCH OF THE GUPTAS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-epoch-of-the-guptas_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE EPOCH OF THE GUPTAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="legends.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LEGENDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bilingual-coins-of-bukhara.html" class="md-nav__link">
+<span class="md-ellipsis">
+BILINGUAL COINS OF BUKHARA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-epoch-of-the-guptas_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE EPOCH OF THE GUPTAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="the-epoch-of-the-guptas">THE EPOCH OF THE GUPTAS<a class="headerlink" href="#the-epoch-of-the-guptas" title="Permanent link">&para;</a></h1>
+<h2 id="the-epoch-of-the-guptas_1">THE EPOCH OF THE GUPTAS<a class="headerlink" href="#the-epoch-of-the-guptas_1" title="Permanent link">&para;</a></h2>
+<p>series, which are discovered to be tri-lingual, expressed severally in imperfect but still legible Greek, Bactrian-Páli and Indo-Páli. An estimate may perhaps hereafter be formed from these and associate data as to the ultimate or extreme reasoning I inferred in 1862 to be that in which the Sah coins are dated (Journ. Bom, Br. R. As. Soc. vol. ix. p. 30).Did the Sanvat era originate with Nahapana? it may be asked. I see nosufficient reason for supposing this, though his influence and renown mustmanifestly have been great throughout t and deterfer to the seminents of their finites subjects in adopting the era whichdated from the defeat by Vikramáditya of their enemy and his—the Scythian.I must close with a few very brief remarks on the extent to whic</p>
+<p>1. Nahapana, B.c. 60 or 70.</p>
+<p>2. The unknown king whose coin is given as figure 10 of the plate.</p>
+<p>3. Chastana, son of Syamotika, B.C. 10 or 20.</p>
+<p>4. Jaya Dámá, son of Chastana.</p>
+<p>5. Jiva Dámá, son of (Dámá?) Shri, A.D. 38.</p>
+<p>6. Rudra Dámá, son of Jaya Dámá.</p>
+<p>7. Rudra Sinha, son of Rudra Dámá, A.D. 45-47.</p>
+<p>8. Rudra Sáh, son of Rudra Sinha.</p>
+<p>9. Shri Sah, son of Rudra Sáh.</p>
+<p>10. Sangha Dámá, son of Rudra Sáh.</p>
+<p>11. Dámá Sáh, son of Rudra Sinha.</p>
+<p>12. Yasa Dámá, son of Dámá Sáh.</p>
+<p>13. Damajata Sri, son of Rudra Sáh, A.D. 97.</p>
+<p>14. Vira Dámá, son of Dámá Sáh.</p>
+<p>15. Isvara Datta.</p>
+<p>16. Vijaya Sah, son of Dama Sah, A.D. 115.</p>
+<p>17. Damajata Śri, son of Dama Sah.</p>
+<p>18. Rudra Sah, son of Rudra Dama, A.D. 131, 141.</p>
+<p>19. Visva Sinha, son of Rudra Sah, A.D. 143.</p>
+<p>20. Atri Dama, son of Rudra Sah, A.D. 153, 157.</p>
+<p>Visva Sah, son of Atri Dama, A.D. 160, 168. Rudra Sinha, son of Svami Jiva Dama, A.D. 173 or 213.</p>
+<p>23. Asa Dama, son of Rudra Sah.24. Svámi Rudra Sah, son of Svámi Rudra Dama, A.D. 223, 235.</p>
+<p>25. Svámi Rudra Sah, son of Svámi Satya Sah. Where specific dates are given in this list for the kings subsequent to Chastana,they are taken from the coins on the supposition that the era was that of Vikramáditya. I see no reason to modify in any respect the results arrived at in my paper of1862 as to the succession of the Guptas to the Sahs, the Valabhi kings to theGuptas, and the Indo-Sassanians to the Valabhi line.The limits o limit of the period of the survival of the two former alphabets in the peninsula of Gujarát. The test coins bearing on the subject may be described as follows:</p>
+<p>Nahapana. Silver; weight 31 gr. Unique, trilingual. Mr. Newton.</p>
+<p>Obverse. King's head to the right, with rough hair, in free Scythic fashion, bound with a fillet. Very coarsely executed. Legend, in imperfect Greek, with traces of the title- τυΡΑΝΝουντος. Reverse. A crude spear, with an axe on the side, and a quasi-Indian definition of a thunderbolt? Legend, in Bactrian-Páli characters, reading from the right, commencing below the point of the spear, נהפנש Nahapanasa, following which, reading from the inside, but in the reverse direction, in Indian-Páli letters, नहपनस Nahapanasa.</p>
+<p>Chashtana. Silver; weight 23 gr. Legends, in three different characters. Obverse. King's head to the left, with flat cap and well-executed profile. The prototype of the Sáh Mint device. Legend, in imperfect Greek, with visible portions of the word -τυρΑΝΝοῦντος. Reverse. A chaitya, tope or tumulus, composed of superimposed arches, with a demilune capital. Serpent below; above a well-defined boldly-rayed sun to the right, with a corresponding moon to the left. Legend in Indian-Páli रज्ञ महचचपस ..</p>
+<p>तिवपत्रस</p>
+<p>Rajno mahakshatrapasa [Syamo]tikaputrasa repeated in</p>
+<p>נשתנשו</p>
+<p>चष्टनस</p>
+<p>Bactrian Páli.</p>
+<p>( Chastanasa</p>
+<p>Chashtanasa) Mr. Burgess informs me, that a coin of the father of Chastana has lately been found. The name appears in its archaic form as htran Syamotika. I conclude that the s has been placed below the y for the convenience of conjunction, an option often exercised in the Indian-Páli Inscriptions.1 As the Journal Asiatique of 1844 may be inaccessible to many of our readers, I quote in M. Reinaud's own words the entire passage regarding Indian eras contributed by Albírúní : 2 "On emploie ordinairement les ères de Sri-Harscha, de Vikramáditya, de Saka, de Ballaba, et des Gouptas . .. L'ère de Vikramáditya est employée dans les provinces méridionales et occidentales de l'Inde. On pose 342, qu'on multiplie par 3, ce qui tait 1026; on ajoute au produit ce qui s'est écoulé du schadabda, mot par lequel on désigne le samvatsara sexagésimal. . . . L'ère de Saca, nommée par les<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">2</a></sup> Indiens 'Sakakála,' est postérieure à celle de Vikramáditya de 135 ans. Saka est le nom d'un prince qui a régné sur les contrées situées entre l'Indus et la mer. Sa résidence était placée au centre de l'empire, dans la contrée nommée Aryavartha. Les Indiens le font naître dans une classe autre que celle des Sakya; quelques-uns prétendent qu'il était Soudra et originaire de la ville de Mansoura. Il y en a même qui disent qu'il n'était pas de race indienne, et qu'il tirait son origine des régions occidentales. Les peuples eurent beaucoup à souffrir de son despotisme, jusqu'à ce qu'il leur vînt du secours de l'Orient. Vikramáditva marcha contre lui, mit son armée en déroute, et le tua sur le territoire de Korour, situé entre Moultan et le château de Louny. Cette époque devint célèbre, à cause de la joie que les peuples ressentirent de la mort de Saka, et on la choisit pour ère principalement chez les astronomes. . .. "Ballaba, qui a donné aussi son nom à une ère, était prince de la ville de Ballaba, au midi de Anhalouara, à environ trente yodjanas de distance. L'ère de Ballaba est postérieure à celle de Saka de 241 ans. Pour s'en servir, on pose l'ère de Saka, et l'on en ôte à la fois le cube de 6 (216) et le carré de 5 (25). Ce qui reste est l'ère de Ballaba. sera question de cette ère en son lieu. Quant au Gouptakála (ère des Gouptas), on entend par le mot goupta des gens qui, dit-on, étaient méchants et puissants ; et l'ère qui porte leur nom est l'époque de leur extermination. Apparemment, Ballaba suivit immédiatement les Gouptas; car l'ère des Gouptas commencé aussi l'an 241 de l'ère de Saka. L'ère des astronomes commence l'an 587 de l'ère de Saka.</p>
+<p>C'est à cette ère qu'ont été rapportées les tables Kanda Khátaka, Brahmagoupta. Cet ouvrage porte chez nous le titre de Arkand. D'après cela, en s'en tenant à l'an 400 de l'ère Yezderdjed, on se trouve sous l'année 1488 de l'ère de Sri-Harscha, l'an 1088 de l'ère de Vikramáditya, l'an 953 de l'ère de Saka, l'an 712 de l'ère de Ballaba et celle des Gouptas." . . . Albírúní goes on in effect to say "Déjà je me suis excusé sur l'imperfection de ce qui est dit ici, et j'ai averti que les résultats que je présente offraient quelque incertitude, vu les nombres qui excèdent celui de cent." 1-Journal Asiatique, 4me série, tom. iv. (1844).2 Objections have been taken as to the intrinsic probability of Albírúní's statement in regard to any conceivable system of reckoning from the date of a king's death. But the author was no novice, when he wrote his Táríkh-i-Hind. Some thirty years previously he had examined in detail all analogous instances and parallel conditions within his reach-of which the following is his own outline: "As regards the well-known date of his (the Prophet's) death, people do not like to date from the death of a prophet or a king, except the prophet be a liar, or the king an enemy, whose death people enjoy, and wish to make a festival of; or he be one of those with whom a dynasty is extinguished, so that his followers among themselves make this date a memorial of him, and a mourning feast. But this latter case has only happened very seldom, e.g. the era of Alexander the Founder is reckoned from the time of his death, he having been considered as one of those from whom the era of the kings of the Chaldæans and the western kings was transferred to the era of the Ptolemæan kings, of whom each is called Ptolemy... Therefore, those to whom the empire was transferred, dated from the time of his death, consider-<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">3</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">4</a></sup> ing it as a joyful event. It is precisely the same in the case of the era of Yazdajird ben Shahryár. For the Magians date from the time of his death, because when he perished, the dynasty was extinguished. Therefore they dated from his death, mourning over him, and lamenting the downfall of their religion."-Albirúni, "Chronology of Ancient Nations," Prof. Sachau's Oriental Translation Fund edition, 1879, p. 35. As a fit supplement to the statements of Albírúní, I quote an instructive remnant of local tradition which comes to us from the Western coast. The tradition may be imperfect,1 as such old-world tales are liable to become, but it contributes, from independent sources, curious confirmation of otherwise obscure portions of the history rescued from oblivion by the Muhammadan author. It further indicates the course of the immediate transfer of power, combined with an incidental reference to the conventional practice of Imperial delegation of authority to a son over outlying provinces, and likewise furnishes us with a statement of the length of the reigns of two kings, to be found nowhere else. "The bards relate that Válá Ráma Rájá, son of Válá Warsingji, reigned at Junágadh and Vanthalí. . . . Ráma Rájá was of the Válá race. It is said in Sauráshtra that, previous to the rise of the kingdom of Junágadh-Vanthalí, Valabhinagar was the capital of Gujarát. The rise of Valabhi is thus told by the bards. 'The Gupta kings reigned between<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">5</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">6</a></sup> the Ganges and Jamna rivers. One of these kings sent his son Kumára-pál Gupta to conquer Sauráshtra, and placed his viceroy Chakrapáni, son of Prándat, one of his Amirs, to reign as provincial governor in the city of Wámanasthalí (the modern Wanthali). Kumára-pál now returned to his father's kingdom. His father reigned twenty-three years after the conquest of Sauráshtra and then died, and Kumárapála ascended the throne. Kumára-pál Gupta reigned twenty years and then died, and was succeeded by Skanda Gupta, but this king was of weak intellect. His Senápati, Bhattaraka, who was of the Gehlotí race, taking a strong army, came into Sauráshtra, and made his rule firm there. Two years after this Skanda Gupta died. The Senápati now assumed the title of King of Sauráshtra, and, having placed a governor at Wámanasthalí, founded the city of Valabhinagar. At this time the Gupta race were dethroned by foreign invaders. The Senápati was a Gehlot, and his fore-fathers reigned at Ayodhyá Nagarí until displaced by the Gupta dynasty. After founding Valabhi, he established his rule in Sauráshtra, Kachh, Lat-desh, and Malwá."-Major J. W. Watson, Legends of Junágadh, Indian Antiquary, Nov. 1873, p. 312.</p>
+<p>The next item, in our preliminary evidence, is the determination of the date of the Valabhis' assertion of supremacy, which is contributed by a standard local inscription in the following terms :--- "INSCRIPTION IN THE DEVANAGARI CHARACTER, IN PUTTUN SOMNATH, ONTHE COAST OF THE SAURASHTRA PENINSULA, FIXING THE ERA OF THESOVEREIGNS OF Balabhi, THE Balhara Kings of Nehrwalla. "Adoration to the Lord of all, to the light of the universe (the sun-god Bál?), etc., etc. In the year of Mohummud 662, and in that of Vicrama 1320, and that of Srimad Balabhi 945, and the Siva-Singa Samvat 151, Sunday, the 13th (badi) of the month of Asár."-Tod's Annals of Rajputana, vol. i. p. 801. Col. Tod goes on to say, "The importance of the discovery of these new eras has been descanted on in the Annals. S. 1320-945, the date of this inscription, =375 of Vicrama for the first of the Balabhi era; and 1320-151 gives 1169 for the establishment of the Siva-singa era-established by the Gohils of the island of Deo, of which I have another memorial, dated 927 Balabhi Samvat." 1 The bare outline of the genealogy of the Gupta family has been singularly well preserved, considering the limited range of their own proper inscriptions, and the persistent oblivion to which their successors would, perhaps, designedly have consigned them.2 The earliest of these epigraphs, in point of time, is the Allahábád manifesto of Samudra Gupta, the fourth in succession of an ancestry claiming little pretension to local position or ancient renown, and the second only, in the order of kings, who attained anything beyond restricted celebrity. This first heir to an imperial father took advantage of a ready pre-pared monolith to supplement, in the writing current in his day, an account of his own rise, in the form of a quasi-palimpsest,3 subjoined to the original contemporary palæograph in the old square lát character, in which Asoka, in the twenty-seventh year of his reign (B.C. 232), had proclaimed unwittingly-on the same stone-his undeveloped Buddhistic tendencies, and his advocacy of the more simple traditional Jaina doctrines of mercy to animals, the preservation of animal life and the alleviation of animal woes.4 The second record of the Gupta succession, likewise perpetuated on stone, may be seen in the brief Mathurá inscription found in the Katrá mound of the old city, wherein Samudra's parentage is apparently repeated in accordance with the tenour of the earlier monument.5 The genealogy of the family is further extended in the inscription on the<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">7</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">8</a></sup> Bhítari lát or pillar in the district of Gházipúr, and its counterpart at Bihár,1 which carries the succession down to Skanda Gupta and an unnamed heir.2 From these inscriptions the recognized line of kings may be restored after the following order</p>
+<p>The Gupta Kings.</p>
+<p>1. Mahárája Srí Gupta.</p>
+<p>2. Mahárája Srí Ghatotkacha.</p>
+<p>3. Mahárájádhirája Srí Chandra Gupta.</p>
+<p>Srí Samudra Gupta.</p>
+<p>Srí Chandra Gupta II.</p>
+<p>Srí Kumára Gupta.</p>
+<p>Srí Skanda Gupta.3 The dated Inscriptions of the race, either directly bearing upon their contemporary sovereignty or their posthumous era, may be arranged in the following order<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">9</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">10</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">11</a></sup><sup id="fnref:p20-4"><a class="footnote-ref" href="#fn:p20-4">12</a></sup><sup id="fnref:p20-5"><a class="footnote-ref" href="#fn:p20-5">13</a></sup><sup id="fnref:p20-6"><a class="footnote-ref" href="#fn:p20-6">14</a></sup><sup id="fnref:p20-7"><a class="footnote-ref" href="#fn:p20-7">15</a></sup></p>
+<p>No. A. Inscription of Chandra Gupta II.1 The short inscription at Udayagiri contains the name of Chandra Gupta under the title of "Parama-bhattáraka Mahárájádhi [rája]," and the date of Samvatsare 82 [in figures] 11th of the bright half of (Sravana) ashe</p>
+<p>No. B. Inscription of Chandra Gupta II.2 The inscription on the eastern gate at Sanchí, near Bhilsa, commences, "To all respected Sramanas, the chief priests of the ávasatha ceremonial . . . The son of Amuka, the destroyer of his father's enemies, etc., . . . obtaining the gratification of every desire of his life through the favour of the Mahárájádhirája Chandra Gupta ... has given, etc., as an act of grace and benevolence of the great emperor Chandra Gupta, generally known among his subjects as Deva Rája (Indra). . .. " San 93 [in figures], Bhádrapada 10th." No. C. Translation of an Inscription on the Monolith of</p>
+<p>Kuhaon, in the Gorakhpúr division, N. W. P., India.3 There has been a good deal of controversy as to the correct interpretation of this record, of which it may be necessary to give a general summary. The earliest translation of the recovered text of this inscription was made in Calcutta by Kumalá Kánta, in A.D. 1837. The local Pandits in those days were naturally undisturbed by more recent Indo-Germanic doubts, and rendered their interpretations by the same laws of grammar as, we may suppose, had served the original inditers on their own soil. His version of the opening passage was to the effect:<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">16</a></sup> "In the month Jyaistha, in the year 133 after the decease (Shanteh, of the repose, i.e. death) of SKANDA GUPTA, the chief of 100 kings, ... born of the royal race of the GUPTAS,"1 etc., etc. Dr. Fitz-Edward Hall, while he held the appointment of Superintendent of the Educational Department in the Saugor and Nerbudda Division-took considerable interest in the antiquities of that section of Central India, and studied this inscription with more than usual care. His first impression of the tenour of the text led him to translate it as, "The month of Jyeshtha having arrived, in the hundred and forty-first year; the empire of Skanda Gupta2 . . . being quiescent," etc. This version he afterwards modified into, "The month of Jyeshtha being current, the empire of Skanda Gupta-the floor of whose audience chamber had been swept by gusts from the bowing of the heads of kings by hundreds; sprung from the line of the Guptas . . . being extinct for the hundred and forty-first year,"3 etc. To this revision he added a note to the distinct effect, "I now accede to the view that the Kuhaon inscription is dated from the overthrow of the Guptas, of whom Skanda Gupta was the last." Professor Dowson, in analyzing Mr. Hall's interpretation and criticizing his reading of other passages,4 concludes, "The words [of the text] may therefore be rendered: In the year'141 since the kingdom of Skanda Gupta was humbled (by us), which is much the same thing as saying that it was taken possession of and occupied." On the other hand, the late Dr. Bhau Dájí, in his paper on Kalidasa, recorded his opinion that the Kuhaon inscription<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">17</a></sup> was "dated in the hundred and forty-first year of the Gupta dynasty, in the reign of Skanda Gupta, and not after his decease."1 Bábu Rajendralála in 18742 reviewed the whole question, comparing the conflict of interpretation of his predecessors, attacking, needlessly, General Cunningham's misprints in the Arabic passage of Albiruni, as reproduced in his "Bhilsa Topes" (p. 139), and adding a commentary of Dr. Blochmann's on the "corrupt" original text-which need scarcely detain us, as the latter concludes by saying, "As it is, I can see no fault in Reinaud's translation " (p. 368). The Bábu then enters upon a critical examination of the disputed passages, in the palæographic original, and arrives at the following result (p. 371): "Accepting the above arguments as correct, it is impossible to avoid the conclusion that Skanda Gupta was a reigning sovereign when the Kuhaon monument was put up." In this position he considers himself fortified by the tenour of a new inscription of Skanda Gupta [No. D. of the present series] from Anupshahar on the Ganges, which he translates as, "In the year one hundred and forty-six . . . of the thriving and invincible kingdom of his most noble majesty . . . Skanda Gupta." But, with all this, he gives me exactly what I require in another direction, in expressing his own conviction that the Chandra Gupta inscription at Sanchí [No. A.], the Skanda Gupta inscription at Júnágarh, etc., etc., are "all dated in the Saka era, which, being current and well known, needed no specification" (p. 372). It will be seen, hereafter, in the Table of the Dynasty that we have already recorded dates of Skanda Gupta in the identical year one hundred and forty-one, and I may add that I have, for years past, contended that the Saka was the only era applicable to these figures,3 so that this inscription evidence, however adjudicated, may be made to serve two masters. Our latest native authority on Indian Palæography-a re-<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">18</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">19</a></sup> presentative student who has done good service towards the Archæology of his own nationality-Pandit Bhagwánlál Indraji, has recently re-examined the original text on the pillar itself, and now pronounces that Mr. Hall's "first version" is the most accurate of the whole series of interpretations. The Pandit's improved rendering runs: "To the perfect one! He the floor of whose is swept, etc., in this Skanda Gupta's peaceful reign in the year one hundred and forty-one," when the month of Jyeshtha was come.1 But his own individual impressions are not very clearly defined in the English reproduction of his vernacular Gujárátí report. No. D. Translation of an Inscription of the time of Skanda</p>
+<p>Gupta, on a copper-plate grant found at Indor, near</p>
+<p>Anupshahar on the Ganges.2 The document opens with a stanza in praise of the sun-god, and refers to the obligations of a guild of oil-sellers to supply the temple of the sun, etc., etc. The date is rendered as follows by the translator. "In the year one hundred and forty-six, in the month of Phálguna, the — (?) of the thriving and invincible kingdom of his most noble majesty, the supreme sovereign of great kings, the auspicious Skanda Gupta, for the promotion of prosperity in the possession of the owner of Sarvanága in Antarvedi (or the Doáb of the Ganges and Yamuná)." No. E. Inscription of Skanda Gupta on the Northern face of the Girnár rock.3 "To the Perfect One! Vishnu, who snatched from Bali for<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">20</a></sup> the happiness of Indra," etc. "The asylum of kingly qualities, he, the far-famed Skanda Gupta, of great wealth, who on his father's attaining the friendship of the Devas (i.e. on his father's death), humbled his enemies by his might, and possessed himself of the earth" . . . (the text goes on to detail Skanda Gupta's difficulties in the selection of a fit ruler for Suráshtra and his ultimate choice of) "Parnadatta" . . . (who delegates his authority to his son) "Chakrapálita." .... "Afterwards, when in the course of nature the rainy season arrived, after the hot season, it rained copiously and continuously for a long time, whereby the Sudarsana burst (its embankments?). When a century of years plus thirty (six?) passed, on the sixth day of Bhádrapada, at night, counting from the era of Gupta" (Guptasya kála).</p>
+<p>(Some time seems to have elapsed before its repairs were either commenced or fairly advanced, when a record appears) "for the benefit of the king and of the city, in a century of samvatsaras (years) plus thirty plus seven" having passed ". . . Chaitra" (month).</p>
+<p>The concluding division of the inscription proclaims the completion of the undertaking, in the construction of a (memorial) temple to the discus-holding Vishnu, by Chakrapálita, when, "from the (k dot{a} l a) era of the Guptas [Guptánán kála] a century of years plus thirty-eight (having passed)."</p>
+<p>Up to this time, I have been disposed to question the validity of the above interpretation in respect to the use of the term Gupta kála. I have now had an opportunity of comparing Messrs. Westergaard and Jacob's facsimile, published in the Journ. Bom. Br. R. As. Soc. with Sir G. Le Grand Jacob's own eye-transcript in MS., and the improved version of the original, undertaken for Dr. Bhau Daji, by Pandurang Gopála Pádhye. I can have no hesitation in accepting the latter as the most intelligent reproduction; it brings out, in perfect form letters that were before merely fragmentary; it seldom conflicts with, yet constantly improves what were previously little beyond chaotic signs and symbols in the copies of Messrs. Westergaard and Jacob. This specific date of 130-(136), and onwards, has hitherto been claimed by the advocates of a special contemporary Gupta era, as a complete triumph and a distinct contradiction of Albiruni's suggestion of a post-dated method of reckoning from the close of an extinct dynasty. Of course it may be, primâ facie, admitted that, at some period, represented by the words and the implied figures, Skanda Gupta was lord-paramount in Surashtra. Now, as it seems to be in a measure conceded that the Vikramáditya era was in previous and comparatively free currency in that peninsula, or even if it merely survived in a popular sense, so as to find a refuge in the extreme southern promontory of Diu so late as 1320 of its own system-all the presumed difficulties may be reconciled by supposing that a new and foreign mode of calculating by the contrasted Solar (Saka) system impinging upon the Iuni-Solar year of Vikramáditya of local recognition, rendered it necessary to define the exotic dates of the Guptas, more deliberately by their distinctive designation. The resulting date fits-in absolutely with the limited group of the authentic dates of the dynasty obtained from other sources embodied in the general table (p. 26). So that we have only to concede that the Guptas in their conquering course brought their method of reckoning with them to the western coast, and that it was there employed in public documents during their sway, without entering into the question, in this place, as to the initial date of the era itself.</p>
+<p>No. F. The modifications that have been proposed in the translation of the opening passage of the joint inscriptions of Hastina are instructive. Of course the text, taken without the commentary of Albiruni and the confirmatory local tradition, involved uncertainty, as it was difficult to understand how grants came to be dated from the subversion of a race of kings. Prof. Wilson, who first furnished us with a translation, interpreted the text as, "In the 163rd year of the occupation of the kingdom by the Gupta Kings."1 In 1861, Mr. Hall submitted to the Asiatic Soc. Bengal2 an article on "Two Land Grants issued by King Hastina, bearing date in the years 156 and 163 after the subversion of the Guptas." Availing himself of the indications furnished by Albiruni, he produced the following version of the introductory passage: "In the year 156 of the extinction of the Gupta kings, in the year Mahávaisáka."3 The second grant is phrased in nearly parallel terms as "163 years after the domination of the Guptas had been laid to rest." Prof. Dowson in volume xxxii. of the same journal,4 took objection to some of the details both of Wilson and Hall's translations, and proposed as an alternative: "In the year 156 of (my dynasty's) possession of the realm of the Guptas," an emendation, I may remark, which would equally point to the downfall of the race.</p>
+<p>No. G. Gen. Cunningham, in his Archæological Report for 1875, vol. ix. issued in 1879 (p. 2), has anticipated the publication Vol. 1X. Issued in terre (1. . . . . . . . . . . . . . . . . .. of the full text of some inscriptions with new dates, during the sway of Rájas Hastina and Sankshobha, in which reference is again made to the Gupta era. He prefers to take the meaning of the term Gupta nripa rájya bhuktau, in concurrence with Rajendralála, as "during the peaceful sway of the Guptas." The new dates are 191 and 209. But I see that in the translation of the former grant he himself admits the words "one hundred and ninety-one years of the enjoyment of sovereignty of the Gupta kings having passed." As for the "peaceful sway" of the Guptas, their aggressive conquests and the reputation they seem to have left behind them scarcely fall-in with such a definition. It does not seem to have occurred to General Cunningham that these advanced figures conflict gravely with the probabilities of the position he assumes, in the matter of the average duration of life and length of kings' reigns. It was quite an open question to attempt to identify the Gupta dates on the Hastina grants with the corresponding entries on the coins, so long as their totals only ran-up to a reasonable period beyond the latest date engraved on the latter. But 191 and 209 take us to 45 and 63 years beyond the latest given date of Skanda Gupta's formal records, namely, 146.1 This alone would show that the earlier as well as the later Hastina grants must be assigned to some modified or posthumous era of the Guptas, the terms of which they did not follow themselves.</p>
+<p>Since the previous pages have been in the printers' hands, General Cunningham's Archæological Report, vol. x. Calcutta, 1880, has reached me. The most interesting novelty, bearing upon the present series of documents, has been discovered in No. 10, or the "Jaina Cave," at Udayagiri, "high up in the N.W. end of the hill in a not very easily accessible" position, which, the "inscription inside declares to have been dedicated to Páraswanáth, whose image was placed at the mouth of the cave."<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">21</a></sup></p>
+<p>"The inscription is engraved on the face of the rock in one of the northern rooms. It is in perfect order . . . in eight lines, which I read as follows" (in transliteration). "For the present translation, I am again indebted to the kind offices of ... Rája Sivaprasád (whose version commences): 'Salutation to the Siddhas! The glorious sea of merits, the family of the Gupta (were) good kings. During the very prosperous reign of these kings, in the year one hundred and six, on the fifth day of the waxing moon, in the month of Kárttika, at the mouth of the cave, the statue of Párswa Jina (Párasnáth), serene, grand, and great, was set up by Sangkara.' " The value of the evidence contributed by this Inscription, in the absence of the name of the ruling monarch, is somewhat negative for the purposes of the present inquiry, and there is an apparent inconsistency, or halting, in the translation itself, in the insertion of the word "were" in brackets, and the allusion to "during the very prosperous reign of these kings," which may reasonably imply a post-facto or memorial execution of the inscription itself-without at all derogating from its essential authenticity. In an appendix to vol. x. General Cunningham investigates at length a new method of determining the true place in historical time of the epoch of the Guptas. The test in this instance is supposed to be found in the coincidences of the periods of the twelve-year cycle, where years were named after the months, with those of the corresponding cycle of hundreds entered in the same document.</p>
+<p>I must confess I have but little faith in the process. Many years ago Mr. C. P. Brown, of the Madras C.S., for so long a leading authority on the "methods of reckoning time"1 in Southern India, wrote: "The Hindus also use a religious cycle of twelve years, called Pushcaram; but it is not of any chronological use."</p>
+<p>In Vol. I. N.S. of our Journal, Professor Whitney exposed, in a masterly manner, the inconsistencies of<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">22</a></sup> the so-called "Indian astronomy."1 And in a paper on the Lunar Zodiac published by the American Oriental Society2 he further examined the subject and pronounced the Vedic Jyotisha to be "a delusive phantom," and, following out the suggestion first put forward by Colebrooke, he proved to demonstration, that "the Hindus borrowed the foundations of their astronomy from the Greeks," and that the former was only fully developed so late as A.D. 560, or "the initial point of the sphere" of the Súrya-Siddhánta. Professor Whitney further remarked, that, even then, "their science is not a science of observation," but to be deduced "from given data, in the closet." Professor Whitney had previously3 summed up all the marked shortcomings attributable to the Hindus, in regard to these defective methods, to the effect, "They did all that could be expected of them, with their means and habits of mind, towards reconciling and adjusting the trying differences of solar and lunar time; and with all the success which was needful for their purposes." General Cunningham's position is this: because</p>
+<p>Srí Hastina's grant is dated both in 156, and in the corresponding year of the Jovian cycle Mahá Vaisákha, he proceeds to argue, "To apply this cycle for the determination of the Gupta era, it is only necessary to find all the possible dates on which the year Mahá Vaisákha, or 156 of the Gupta era, can have fallen "... He then goes on to say, "On calculation I find that the year 474 A.D. (or 318+156 of the Gupta era) was Mahá Phálguna, instead of Mahá Vaisákha," and hence he infers that Albírúní's "initial point of the Gupta era in the Saka year 241, or A.D. 319," was altogether wrong, and that the Gupta kál could not have any reference to that specific date. After what has been stated above, this criterion, even if valid in itself, seems to be very vague ground upon which to oppose all other available data and reasonable probabilities.<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">23</a></sup></p>
+<p>I myself, as will be seen hereafter, am not so clear on the point of the local princes in the Eastern provinces ever dating directly from Saka 241 (or A.D. 319), as I find a competitive epoch in the death of Skanda Gupta, and its more direct coincidence with the extinction of the Imperialism of the Guptas in their ancient seats of authority. But one circumstance has to be noticed, in this place, as apparently re-moving the period of the Srí Hastina line of kings from that of the Gupta proper dynasty, i.e. that the latter, as far as extant evidence extends, did not on any occasion date their inscriptions in the duplex form adopted by their successors.</p>
+<p>No. H. The date on the Morbi Copper-Plate grant has also an important bearing on the general question of the deferred use of the Gupta era. The tenour of the text proceeds: "Five hundred and eighty-five years of the Guptas having elapsed (गौत्रे ददावदो न्पः), the king granted this when the disc of the sun was eclipsed," repeated, in figures, Samvat 585, 5th of the bright half of Phálguna. Sign manual of Jáinka." Engraved by Deddaka, the son of Sankará.1 The practical survival of the method of dating from the extinction of the Gupta rule has lately received confirmation from a most unexpected quarter. The evidence to this point is fully open to criticism, in its novel application, but I myself see no reason to distrust it. Those of our readers, who care to refer back to the earlier volumes of our Journal, will find in Vol. IX. (1846), p. 177, a paper of mine, on the "Hindu Kings of Kábul." In the illustrative Plate accompanying that article, on the surface of coins Nos. 2 and 3, in front of the horse on the reverse, may be traced certain vague lines, the purport or meaning of which Numismatists have hitherto been unable to fathom. My own impression was, from the first, that these enigmatical flourishes would prove to be dates, but I scarcely expected to find-amid the ruling Hindí<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">24</a></sup> legends, on both sides of the coins-that these dates were couched in Arabic figures. Such, however, now proves to be the fact, a matter which will excite less surprise, when we come to consider the influence the Muhammadans already exercised over closely proximate territories, and that their attesting word نعدل 'just' [weight or value], in a later form of Kúfic, occupied a prominent position on the surface of some of the coins of the earlier members of the Hindu dynasty (No. 24, Plate). I have now ascertained that the Hindí letters in front of the horse's head, leading up to the three figures of the date, often express in various degrees of legibility, the words गुन्न Gupta, गुप Gup, and, latterly, the contracted form of J Gu, which ultimately is so obscured in its straggling definition as to lose its individuality, even to its attachment to the sequent figures; and beyond this, I further discover that the conventional Arabic date may be unhesitatingly interpreted as 11v = 617. Now it is a very singular and suggestive fact that A.D. 319, the era of the Guptas, plus this same 617, is equal to A.D. 936-a date within a single year of that which I originally suggested upon other evidence for the rise of Samanta.2 Sir Edward Bayley considers that he can extend the series of the dates of the family from some better-preserved specimens of the coins. For myself, I can see nothing beyond the oft-recurring 617, in various degrees of degradation, figures representing what I suppose to have been the dynastic date commemorating the uprising and success of the Brahman kings over the previous rulers of the Turki race.3<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">25</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">26</a></sup></p>
+<p>GUPTA COINS. The coinage of a rising race of kings naturally precedes the inscription manifestations of their advanced success, and such seems to have been the law with the Gupta kings. In India it was the rule that outlying cultivators should be left comparatively undisturbed by the movements of hostile armies, but the cities with their guilds, though they surrendered the peasant to the tender mercies of local moneychangers for their daily exchange, or for the values of their old hoards-demanded a fixed monetary standard upon which to base their own commercial dealings. So that the first duty of a conqueror, on his accession, involved the issue of a typical coin of definite value, usually emblazoned with his adopted symbols and devices, and, so to say, signed or stamped on its surface with his name and titles. The Gupta gold coinage, in its initial phase, under Gatotkacha, closely follows that of the antecedent Indo-Scythian family of Vásudeva, etc.1 The change in the leading devices, though sufficiently marked, really amounts to little beyond the substitution of a rather elegant standing figure of Párvatí, with the exotic cornucopia, in the place of the counterpart seated goddess, who, however, soon re-appears in the former posture. The former device seems merely to have been an imitation of the standing form of the earlier AP varDelta OXPO (Ard-Ugra), which happily superseded the odious combination of Siva half-feminine (Arrdha-náríswara), where Siva, man or woman, is represented as leaning on his Vahana (or special vehicle) the bull Nandi.2 The monarch, however, in these cases retains the self-same attitude of casting incense into the conventional Mithraic altar on his right, while in the golden figure of<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">27</a></sup> the sun, which surmounts the standard pole on his left, he seems to affect a solar descent. In the legends themselves, all obscurity of fading Greek is definitively abandoned, in favour of the current largelyimproved form of the Lát character which is characteristic of the Eastern Inscriptions of the family. The preliminary style and titles of the king on the obverse are indistinct, on the limited number of specimens available, but we are able to say that the term Mahárájádhirája is not to be found in the record-but his name, or a portion of it, is clear in frac{overline{a} ka}{overline{a} cha} under the left arm. On the reverse, on the other hand, he proclaims himself सर्वराजोच्छेत्त Sarvarájochchhetta, "exterminator of all Rajas." a title which appears in a more fully-defined form, on the pillar in Kumára Gupta's Inscription at Bhítari, which commences सर्वराजोच्छेन्न Sarvarájochchhettra,1 a reading that seems to accord more nearly with Prinsep's first interpretation of "Overshadower of all Kings."2 This is, in a manner, what Ghatot Kacha says about himself and his pretensions to royalty-we need not, in this place, follow the gradual developments of the titular claims of his successors, until we come to Chandra Gupta II., who designates himself on his coins, as Sri Vikrama, Vikramáditya, and Sinha Vikrama.3</p>
+<p>It is here important to note, that Wilford, who dug-out so much of the Indian old-world knowledge, and so patiently followed up the local traditions current in the land, during the earlier days of European contact with the unadulterated Native-who still retained intact his reverence for the legends and folklore of his race-in his essay on the subject, divided<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">28</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">29</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">30</a></sup> defined eras, into four divisions; his third era happens to be fixed in A.D. 191, and is designated as that of Rája Vikrama.1 Of course, it may prove to be a mere chance coincidence, but it is not the less strange, that this same period should so nearly correspond with the attainment or consolidation of imperialism by Chandra Gupta II. under the ordinary test of the Saka era, of 14 March, 78 A.D. In the subjoined Table, which is unaltered since its first publication,2 except in the matter of the insertion of new data within itself, Chandra Gupta II. is ranged by his own epigraphic tests as reigning from about 161 A.D. to 200 A.D. So that his claim to be the Vikramáditva of A.D. 191, if ever such a king existed, can hardly be contested, and with it, must follow the acceptance of the Saka era as that employed in the contemporary annals of the Guptas.3 The Gupta currencies, in the lands once held by the Indo-Scythians, followed their established standards in gold and less directly in copper. As the empire extended, they wisely adopted the silver medium of exchange, and the incidental types of the coinage of the several conquered provinces. It is in one section alone, however-that of the central division-that we discover consecutive figured dates,<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">31</a></sup> which coincide almost identically with the more formal returns of the same nature embodied in the engraved lithic and other Inscriptions. These two sources of information combined enable us to construct the following table of dates, covering the reigns of three kings, and ranging compactly from 82 to 146, which figures, estimated by the Saka era, which I still adhere to, correspond with the period of A.D. 161 to 225.</p>
+<p>ABSTRACT OF THE RECORDED Gupta Dates.1</p>
+<p>Result, A.D.,derived from the</p>
+<p>Tradition.</p>
+<p>Names of Kings.</p>
+<p>Inscriptions.</p>
+<p>Coins.</p>
+<p>Şaka Era. 1. Gupta ...... 2. Ghatot Kacha 3. Chandra Gupta I. 4. Samudra Gupta.</p>
+<p>160 - 1 5. Chandra Gupta II.</p>
+<p>169</p>
+<p>172</p>
+<p>Reigned 23 years after conquest of</p>
+<p>Sauráshtra.</p>
+<p>90 the unit 6. Kumára Gupta ....</p>
+<p>is illegible.</p>
+<p>200</p>
+<p>121</p>
+<p>126</p>
+<p>129</p>
+<p>208</p>
+<p>130</p>
+<p>130</p>
+<p>Reigned</p>
+<p>209</p>
+<p>136 years.</p>
+<p>138</p>
+<p>217 7. Skanda Gupta</p>
+<p>140</p>
+<p>220</p>
+<p>141</p>
+<p>223</p>
+<p>144</p>
+<p>224</p>
+<p>145</p>
+<p>224 - 5</p>
+<p>146</p>
+<p>Senápati</p>
+<p>Bhattaraka, two years before</p>
+<p>Skanda's</p>
+<p>Vallabhís .....</p>
+<p>death.</p>
+<p>319</p>
+<p>The first even nominal Mahárája of the Valabhis in the irregular dynastic lists is the third Senápati. The seventh ruler, in the same family order, seems to have been the earliest monarch of any real pretensions.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">32</a></sup> One of the weak points of the combination suggested in the above Table undoubtedly consists in the fact, that according to native epigraphic testimony, Skanda Gupta's death, in or about Saka 146 (A.D. 225),1 constituted, with some sections of the surviving community, a memorial epoch of well-defined import. Whereas Albírúní's date of Saka 241 or 318-9 A.D., some ninety-four years later, is stated to mark the simultaneous eradication of the Guptas and the initial date of the Valabhis. It is true that Albírúní speaks doubtfully (زر) ka'anna, as if, as though)2 about the absolute identity of the two systems of reckoning; but the continuity of the use of the self-same Saka era by the Valabhis, as attested by the second Dharasena's inscriptions of 252=330 A.D.3 and 272= 350 A.D.,4 is very weighty evidence of the dominance of the serial era, at whatever point the dividing-line may be placed. We have, then, only to conclude that the Western assertion of power was delayed until it reached a certain stage of abiding security, which might not be far removed from the fixed point of 319 A.D. This supposition receives a certain amount of confirmation from the recent discovery of a grant of Dhruvasena I. dated approximately in Saka 216, or A.D. 294, when the "Valabhi kings [confessedly] were not entirely independent." 5<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">33</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">34</a></sup> On the other hand, the unchanged retention of the date of Skanda Gupta's death, amid the minor divisions of his Eastern empire, and especially among the less-powerful survivors of the family, was only natural, and to them the rise and culmination of the distant sovereignty of the Valabhis was comparatively a matter of unseen and unfelt importance. Perhaps, after all, as suggested above, the survival of the era, either by the name of Gupta, or that of Valabhi, was largely due to the joint terminal and initial years chancing to constitute a fixed epoch and a convenient subdivision in the better established and more widely-spread system of calculation by the Saka era of earlier date, so largely employed by the astronomers: such as would naturally coincide with a combination of the 60 year cycle or 60 times 4 = 240 completed years of the Jovian Samvatsaras, with the leading<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">35</a></sup> INDO-SCYTHIAN COINS, WITH HINDI LEGENDS. By E. THOMAS. F. R.S.Reprinted from "Indraw Curtigran, 183.</p>
+<p><em>Scan pages 12–38 of the <a href="https://archive.org/details/epochofguptas00thomrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>In : J Isyá in the Dehli column, J.A.S.B. vi. 577, 584, the letters are otherwise placed, but int_{V} = vy is frequent; Girnár, viii. 1, ix. 8. The begin{bmatrix} -8 end{bmatrix} Báhmana, Girnár, viii. 3, ought to dispose of any doubt on the subject.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>Abú Ríhán Muhammad bin Ahmad al Bírúní al Khwárizmí was born about A.H. 360, A.D. 970-1. He was an astronomer, geometrician, historian, and logician, under which latter claim he obtained the sobriquet of “Muhakkik” or "the exact," on account of the rigorous precision of his deductions. Abú-l Fazl Baihakí, who lived about half a century after Al Bírání, says, “Bú Ríhánwas beyond comparison superior to every man of his time in the art of composi-tion, in scholar-like accomplishments, and in knowledge of geome says, “The Master Abdot{u} Rihdot{an} al Birúní excelled all his contemporaries inthe sciences of philosophy, mathematics, and geometry. He entered the serviceof Mahmíd bin Subuktigín, and in the course of his service h a work upon mathematics and geometry, named after the Sultán Mas'úd. Allthat the sages of India have said about numbers, ages, and eras (tdwarikh), hasbeen exactly given by Abi Rihán in his translation of the Bátaka was appointed by him to accompany the embassies which he sent to Mahmúd ofGhazni. Al Farábi and Abú-I Khair joined one of these embassies, but thefamous Avicenna, who was invited to accompany them, refused to go, being, an invitation which Avicenna declined. It was in the suite of Mahmúd and of his son Mas'úd that Abú Ríhán travelled into India, and he is reported to have stayed forty years there. He died in A.H. 430, A.D. 1038-9. (Sir H. Elliot's Historians of India.)&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Albírání, in another part of his work, attributes many of the complicationsand obscurities imported into Indian texts, to the prevailing system of reducingeverything into verse, for the sake of the obvious facility o&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>under which the Indian art of memory was forced and matured, is to be forcess,under which the Indian art of memory was forced and matured, is to be found inProfessor Haug's paper, presented to the Oriental Congress o transcript of the then unique but faulty Constantinople MS. of the Tarikh-i-Hind. It has frequently been called in question by those Indian commentators to whomits data came as a revelation from within their own citadels. As I had to a great extent accepted the value and importance of the information it conveyed, I sought extent accepted the value and importance of the information it conveyed, I soughtthe earliest opportunity of confirming or correcting its terms by the text of the newand more perfect manuscript of M. Schefer, which has b obtained from this new MS. will be found in Mr. Burgess's Report, p. 29.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>As Professor Bhåndarkar has criticised certain items of this tradition, I desire to let him speak in his own words:“But the tradition itself, though interesting as giving the truth generally, cannot be considered t&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>As Professor Bhandarkar has criticised certain items of this tradition, I V&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Prinsep incidentally remarks, “The Balabhi era . . . from its localityand connection with the Samvat [Vikramáditya], must have been of the sameconstruction, merely dating from a newly assumed epoch.”—Useful Tables, p. 158.2 “ Le silence des Bráhmans l'est encore moins. C'a été leur manière de sevenger d'un souverain et d'une dynastie qui en somme leur furent hostiles, que n'en pas parler du tout." — M. A. Barth, Révue Critique, 1874, p. 311. 3 Journ. As. Soc. Beng. vol. iii. p. 105; vol. vi. p. 978; Journ. Bom. Br. R. As. Soc. (revision by Bhau Da p. 233.
+4 "The Early Faith of Asoka," J.R.A.S. Vol. IX. p. 191; Ancient
+Indian Weights, International Numismata Orientalia, London, 1874, p. 27.
+Provide Archarological Report, vol. iii, plate xvi. No. 24,&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>General Cunningham's Archæological Report, vol. iii. plate xvi. No. 24, p. 37.&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Cunningham's Archæological Report, vol. i. pl. xvii. p. 38, and pl. xxx.p. 94; Journ. Bom. Br. R. As. Soc. 1871-2, p. 59; Bhau Daji's revisedreading; also Rajendralála's remarks, J.A.S.B. 1866, p. 271.&lt;/&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Gupta.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>Ghatotkacha.</p>
+<p>Lichchavi, a private Rájput,</p>
+<p>whose daughter was&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-4">
+<p>Chandra Gupta— + — Kumára</p>
+<p>Deví, Sanháriká, an independent princess,</p>
+<p>wife of the king.</p>
+<p>whose daughter was . Her</p>
+<p>(1) A Queen, name unknown,
+Line Rája and Sovereign } { (1) A Queen, name unknown,
+(2) Deví, daughter of Mahá- Datte&#160;<a class="footnote-backref" href="#fnref:p20-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-5">
+<p>Chandra Gupta II.&#160;<a class="footnote-backref" href="#fnref:p20-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-6">
+<p>Kumára Gupta. wer&#160;<a class="footnote-backref" href="#fnref:p20-6" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-7">
+<p>Skanda Gupta.</p>
+<p>Royal issue expected at the date of this inscription." See also my extracts from the Vishnu Purána, etc., p. 25, Burgess's ArchwologicalReport on Western India for 1874-5, together with the foot-notes, pp. 25 and36. See further Vishnu Purána, Mr. Hall's edition, vol. iv. not quoted.&#160;<a class="footnote-backref" href="#fnref:p20-7" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Cunningham, Bhilsa Topes, p. 151, plate xxi.; Archæological Report, vol. x. plate xix. p. 50; Prinsep's Essays, vol. i. p. 247; and Mr. Hall's note, J.A.S.B. vol. xvii. (1858) p. 226. 2 Jour&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Journal Asiatic Society of Bengal, vol. vii. p. 37, James Prinsep, for whomthis translation was made, adverts to the enigmatical way in which the total of this translation was made, adverte to the engineetical way in which the total of 133 is expressed, and admits his doubts about the correctness of the resulting figures. He adds, “It does not appear who succeeded him [Skand 1Trinsep's Essays, vol. i. p. 250.
+2 Journal of the American Oriental Soc. vol. vi. p. 530.
+3 Journ. As. Soc. Beng. vol. xxx. 1861, p. 3. In his comments on this inscription (p. 4) Mr. Hall&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>P. 31n.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>J.A.S.B. 1874, pp. 363-374. 3 J.R.A.S. Vol. XII. (1848) p. 5, note; Burgess, Archaeological Report, W. India, 1874-5, p. 70.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Indian Antiquary, May, 1881, pp. 125-6. An independent facsimile of the inscription is given with the Pandit's paper. He adds, inter alia, “The pillar we know from the sculptures on it to have been Jaina.” O&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>General Cunningham, Arch. Report, vol. ix. p. 21. This was GeneralCunningham's latest date, as it was mine. He now claims to have discovered a coin date of 149.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Carnatic Chronology, London, 1863, p. 26. So also the Súrya-Siddhántaitself says, “The mána of Jupiter is (used here) for knowing the 60 samvatsaras,and the other mánas are not always (used).” Calcutta edit. 1861, p.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>J.R.A.S. Vol. I. N.S. p. 316.
+2 1874, pp. 341-421. See also Colebrooke's Essays, Prof. Cowell's ed. 1873,
+pp. 125 et seq, and Prinsep's Essays, U.T. p. 154.
+3 J.R.A.S. Vol. I. N.S. p. 331.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Indian Antiquary, September, 1873, p. 258, translated by Prof. R. G. Bhándárkar.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>See also the examples, Nos. 3, 5, 6, 7, 9, in pl. xix. Ariana Antiqua; and Prinsep's Essays, pl. xxv. figs. 2, 4, 6, 7; Journ. As. S. B. vol. iv. pl. xxxvii. figs. 2, 4, 6, 7.2 '' A.D. 935.''-J.R.A.S. Vol. IX. p. 179.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>“A.D. 935, “—J.R.A.S. Vol. IX. p. 179. 3 “Le dernier roi de cette dynastie fut Laktouzeman. [كتوران] Katurán Sháh Kutour, etc.] Ce prince avait pour vizir un brahmane nommé K p. 153.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>J.R.A.S. Vol. XII. o.s. Plate VI. Fig. 12, and IX. N.S. pp. 11 and 212; Ariana Antiqua, plate xiv. figs. 19, 20, pp. 416, 425; J. A. S. Beng. 1836, pl. 12; Arch. Rept. W. India, pp. 35, 36.
+Ariana Antiqua 350. "The figure in many instances appears by the breasts and protubera his prominent sections of the historical calendar, or the better&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Gen. Cunningham's Arch. Rept. vol. i. 1871, pl. xxx.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>J.A.S.B. vol. v. p. 645.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>J.R.A.S. XII. o.s. Plate V. Figs. 18, 25, 27, 30a, p. 75; Plate VI. Fig. 13; Plate VII. Figs. 1, 6, 7, 9; Prinsep's Essays, Plates xxiii. xxix. xxx. the same figs.; vol. i. p. 383; Journal As. Soc. Bengal, vol. iv. p xxxvi. and xxxviii. the same figs. pages 360, etc.&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Wilford, As. Res. ix. (1807). "In these different lists, the principal Eras are, the accession of Mahá Bali to the imperial throne, 355 years B.C., his death in327, the massacre of the Imperial family in 315, and finally the explation ofChánakya, 312 years B.C., and of these remarkable events I too "The third epoch is that of king Suraka, called also Aditya, and RájaVikrama, who began his reign in the year 191."The fourth era is that of Vikramáditya the son of Gandharupa, whose reignbegan in the year 441" (pp. 138 is that of Suraka who was succeeded by his brother Krishna, according to The Puranas. He began his reign in the year 191, and was also considered as a Vikramáditya, or rather a Samvatika, or author of a civil period” (ix. 142). “The second Vikramáditya is the same with Srí Karna Deva, called al a The second Vikramaditya is the same with Sri Karna Deva, called also Sudrakaand Suraka. . It seems that he attempted to establish an era of his own, whichhowever did not last long. . These new eras were soon doome A.D. 230 to 260.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>The New Inscriptions Nos. 3, 4, 6, 8, are quoted from General Cunningham's reports.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>General Cunningham speaks of a coin of Skanda Gupta with the later date of 149. Arch. Report, x. p. 112.2 The qualifying word is omitted in M. Shefer's MS.3 Mr. J. F. Fleet, C.S., "Valabhi grant of Dharasena II.," I.A. Nov. 1879, p. 305.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Prof. Bhandarkar, Ind. Ant. 1872, p. 45. In this instance the writer has, seemingly, no more doubt about the universality of the use of the Saka era, than the native authority in Calcutt already referred to, p. 17 ante. See also his re-marks on the genealogy of the early members of the family at p. 17, Jan. 5, 1872.Dr. Buhler adds the date of 310 for Druvasena II. as well p. 80. p. 80.5 Dr. Buhler, who has paid great attention to the history of the Valabhís, aftertranslating a grant of King Dhruvasena I., illustrates this point in a more directmanner, in his commentary on the text. An abstrac test of the initial point of 14th March, 78 A.D.1 "My own sign manual. On the 3rd lunar day of the dark half of Mágha, Samvat 216." by our sign matrix on the order that any of the data matrix of angles, Samvat 216."Dr. Buhler continues: "The value of the grant lies in its great age. None among the published plates go further back than to Dharasena II&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>p. 5, note on p. 19, and Mr. Fergusson's article, J.R.A.S. Vol. XII. N.S. pp. 271-276.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Contents
+</div>
+</div>
+</a>
+<a href="legends.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. LEGENDS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. LEGENDS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

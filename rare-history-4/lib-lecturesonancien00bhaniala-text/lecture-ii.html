@@ -1,0 +1,584 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-4/rare-history-4/lib-lecturesonancien00bhaniala-text/lecture-ii.html">
+<link rel="prev" href="list-of-abbreviations.html">
+<link rel="next" href="lecture-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3631ae3495"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Lecture II - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-lecture-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Lecture II
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lectures on Ancient Indian Numismatics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lectures-on-ancient-indian-numismatics.html" class="md-nav__link">
+<span class="md-ellipsis">
+Lectures on Ancient Indian Numismatics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+List of Abbreviations
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Lecture II
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Lecture II
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-ii" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Lecture II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Lecture III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Lecture IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Lecture V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-ii" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Lecture II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-lecture-ii">Chapter 1: Lecture II<a class="headerlink" href="#chapter-1-lecture-ii" title="Permanent link">&para;</a></h1>
+<h2 id="11-lecture-ii">1.1 Lecture II<a class="headerlink" href="#11-lecture-ii" title="Permanent link">&para;</a></h2>
+<p>and Edward Thomas, who, however, held the opposite view, and maintained the existence of an indigenous Indian coinage. But their arguments, forcible and cogent though they were, were left unheeded, and the tendency of assigning a later date and tracing almost everything Indian that is good or original to a foreign source, which is so natural to some European writers, re-asserted itself, probably with greater vigour.</p>
+<p>Thus James Kennedy holds that the punch-marked coins, or the Kārshāpaņas as they were known to the ancient Hindus, which form the most ancient money in India, were copied from Babylonian originals after the opening of maritime trade in the sixth century B.C.1 V. A. Smith's view is substantially the same. In his article on Numismatics, which he contributed to the Imperial Gazetteer, he says as follows : "The introduction into India of the use of coins, that is to say, metallic pieces of definite weight authenticated as currency by marks recognised as a guarantee of value, may be ascribed with much probability to the seventh century B.C., when foreign maritime trade seems to have begun. There is reason to believe that the necessities of commerce with foreign merchants were the immediate occasion<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">1</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">2</a></sup><sup id="fnref:p57-3"><a class="footnote-ref" href="#fn:p57-3">3</a></sup> In his Catalogue of Coins in the Indian Museum, Calcutta, he gives a later date to the earliest coinage of India, the earliest type of the Kārshāpanas being assigned by him to 500 or 600 B.C.1</p>
+<p>Such, in short, are the theories held by most of the European numismatists in regard to the origin and antiquity of the Indian coinage. The view that the knowledge of the stamped or die-struck coins the Hindus obtained from the Bactrian Greeks, which was originally started by James Prinsep, is no longer countenanced by numismatists of any repute. As early as 1853 when, Sir, then Mr., E. C. Bayley was Deputy Commissioner of the Kangra District in the Punjab, were discovered a number of silver coins "comprising specimens of Antimachus II, Philoxenes, Lysias, Antialkidas, and Menander, together with a few punch-marked pieces, the last being much worn, whilst all the Greek coins were comparatively fresh."2 Evidence of a more convincing nature has been furnished by a find of coins made in Sir John Marshall's excavations at Taxila during the cold season of the year 1912- 13. In the Bir Mound, the earliest of the three cities till then excavated by him there, he lighted upon a small hoard in the shape of one hundred and seventy-five punch-marked coins along with<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">4</a></sup> a gold coin of Diodotus struck in the name of Antiochus II of Syria.1 It will thus be seen that the hoard belongs to a period when Diodotus was still a Satrap of Antiochus and before he declared the independence of Bactria. As the punch-marked coins of this deposit are thus of a time when Bactria was still subordinate to the Seleukidan power, it is not possible to assert now that the Hindus learnt the art of coinage from their Bactrian Greek neighbours. Even numismatic considerations pointed to the same inevitable conclusion, as was contended long ago by Alexander Cunningham. "If the Hindus had derived their knowledge of coinage from the Greeks, the types, shape, and standard of all their money would have been Greek."2 The Bactrian Greek coins are round in form, conform to the Attic standard, and contain invariably a bust on the obverse and a Hellenic deity on the reverse. The earliest Hindu coins, on the other hand, are mostly square in form, correspond to any but the Attic standard, and, in point of type, have never shown any bust or any Hellenic divinity on any one of their sides. Besides, they are utterly without inscriptions which are invariably found on Bactrian Greek coins. In these circumstances, to say that the Hindus are indebted to the Bactrian Greeks for<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">5</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">6</a></sup> the art of stamping money is a mere gratuitous supposition unwarranted by any facts or rather opposed to all facts. It is no wonder, therefore, if the modern followers of Prinsep and Wilson have given up this assailable position, and are now taking their stand on the ground that the art of coin-making was adopted by the imitative Hindus, somewhat earlier, i.e., between 500 and 700 B.C., but doubtless from some foreigners, possibly the Babylonians. You may perhaps ask whether Cunningham and Thomas, who, representing the other view, have any successors at present just as Prinsep and Wilson have Kennedy and Smith, and I may therefore inform you that amongst the modern numismatists Prof. Rapson is the only one who holds that the most ancient coinage of India was developed independently of any foreign influence.1 In regard to their date, however, he says that its earliest specimens are probably as early as the beginning of the 4th century B.C. only.2</p>
+<p>I confess, I cannot possibly understand how Kennedy and Smith can bring themselves to regard the Kārshāpaņas, the earliest coinage of India, as a foreign importation. Both again go to the extent of saying that the Hindus adopted the art of coin-making just as they learnt the usefulness of alphabet-from foreign country. This is,<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">7</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">8</a></sup> indeed, a most astounding assertion. Of course, there was something to be said in favour of those who held that the Brāhmī, the oldest Indian alphabet, was derived from the Semitic script, as no doubt was contended by Weber and Bühler. We had both Brāhmī and Semitic alphabets before us for our scrutiny. We could very well see that there were many characters which bore close resemblance to each other, and were intended to denote the same sound. Again, it was almost conclusively shown that the Brāhmī like all Semitic alphabets, was originally written from right to left. Besides, the earliest Semitic script was definitely known to be earlier than the earliest form of the Brāhmī lipi. When, therefore, Bühler wrote on this subject, he was certainly right in maintaining that the Brahmī was derived from the Semitic script, though, as I showed you last year, we have now to abandon this theory in the light of the evidence furnished by certain pre-historic artifacts. But what are the grounds for saying that the Hindus adopted their metallic currency from foreign source, as is no doubt asserted by Kennedy and Smith? Have they found any coins outside India of a period prior to 600 or 700 B.C. and of a type closely corresponding to the Karshapanas? Is there any evidence at all to show that there was foreign coinage, of a date anterior to 600 or 700 B.C. the earliest date assigned by them to the Kārshāpaņas, which through identity or at any rate extreme similarity of type can rightly be called to be their prototype? I confess I am not aware of any such foreign coinage, and carefully as I have read the articles written by Kennedy and Smith on this subject, I do not find that they ever describe what sort of foreign coinage this was or even attempt to adduce any shred of evidence to show that such a coinage at all existed outside India. In these circumstances is it not absurd to asseverate that the Hindus learnt the use of coinage from foreigners? Does it not clearly indicate that such an ipse dixit has been prompted by nothing but the propensity of attributing everything useful or clever in Indian art to an extraneous origin? I emphatically and without any fear of contradiction maintain that the Kārshāpaņa coinage, which is the earliest metallic currency whose specimens are found in India, has not yet been definitely proved to be of foreign origin.</p>
+<p>To find out, however, whether there was any foreign influence on the earliest metallic currency of India, we must discuss the question : to what earliest period the art of coin-making in India is traceable. The question can be satisfactorily answered only by ransacking our literature, sacred and profane, Brahmanic and Buddhist, and finding out what classes of coins were prevalent at different periods before 400 B.C. which is the earliest date assigned by Prof. Rapson to the Kārshāpaņas.</p>
+<p>Now, if we take up Pāņini's Ashtādhyāyī which is useful not only for the study of Sanskrit grammar but also for constructing the social. religious and economic history of India, we find that in adhyāya V and pāda 1 he mentions certain affixes which have the sense of tena krītam, i.e. "purchased with this price" and tad=arhati, i.e. " which deserves that." You can at once perceive that here is a section which must throw some light on the economic condition of India in Pānini's time and the various media of exchange then prevalent. And, as a matter of fact, this natural expectation is more than fully realised through a study of these Sūtras. We are not, however, here concerned with a detailed specification of these media of exchange. Our present object is merely to ascertain whether there are any references to the use of coins in Panini's work, and if so, what kinds are mentioned. And somewhat startling as it may appear, we notice that Pānini refers to at least seven kinds of coins. Not only does he speak of the Kārshāpanas but also of Nishkas, Šatamānas and so forth. Pānini, as I have repeatedly told you, has to be assigned to the middle of the 6th. century B.C. at the latest. And if seven different types of metallic currency were prevalent in India about 550 B.C., the beginning of the art of coin-making in this country must be placed earlier than 700 B.C.</p>
+<p>But I can very well imagine some sense of doubt crossing your mind. I have no doubt said that Pānini flourished about 550 B.C. Prof. Goldstücker and Sir Ramkrishna Bhandarkar would place him even earlier. But as I have told you in my last lecture, this view is not shared by the European scholars in general. The argument about the antiquity of Indian coinage, which may be based upon the study of Pāņini's Sūtras as I have done just now, will, I am afraid, not carry conviction to them, as they drag Pāņini down to 350 B.C. We must, therefore, base our argument on that section of Indian literature, about the early date of which there is a general consensus of opinion among European scholars. And what other works can present themselves to our mind in this connection than the Jātakas or Buddha's Birth Stories which form an important part of Buddhist literature ? The Jātaka stories may not perhaps constitute the earliest class of this literature, but certain it is that they represent a social and political condition prior to the rise of Buddhism and belonging to the sixth or even seventh century B.C. This is the opinion not of Indian antiquarians but of European scholars, such as<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">9</a></sup><sup id="fnref:p64-2"><a class="footnote-ref" href="#fn:p64-2">10</a></sup> see what the Jātaka tales teach us on this point, i.e. whether they speak of any class or classes of coins which were current in India at the early period.</p>
+<p>Now, any one who carefully studies Pāņini's Sūtras and the Jātaka stories cannot but be impressed by the fact that both depict ancient India of practically the same period. It is not, therefore, surprising if we find the same classes of coins referred to in both. But Panini's Ashtādhyāyī, just because it consists of aphorisms, cannot be expected to throw much light on this subject beyond the mere mention of the denominations of coins. The case is, however, different in regard to the Buddhist Jātakas. they portray social and economic India of the 7th century B.C., it is here that we can clearly see what part, insignificant or important, stamped metallic currency played in the manifold transactions of the people at that early period. Let us, in the first place, see whether there was any gold currency in India at that time. Of course, as India was the land of gold in those days at least, we must naturally expect some sort of gold coinage to have been then prevalent. And we certainly find that our expectations are not unfounded. For we read of at least three classes of gold coinage in the Jātaka literature. And as gold is the most precious metal of which coins can be manufactured, it is only in connection with hoards of money, munificent gifts and so forth that we find gold coins mentioned. Thus the Kuhaka Jātaka1 gives us an amusing story of a scamp of an ascetic who goes to a village and lives in a hermitage built by a local Kutumbika or farmer. Taking the ascetic to be a model of goodness, the farmer brings his hundred nishkas of gold to the hermitage and there buries them, requesting him to keep watch over them. Confiding in the pious protestations of the hermit, the farmer goes off, but the former covertly removes the gold and buries it in the wayside. The very next day the ascetic takes leave of the farmer, but returns shortly after to return a straw from the farmer's roof which has stuck in his matted hair but which does not belong to him. This over-manifestation of moral sensitiveness arouses the suspicion of a shrewd trader who has halted on the outskirts of the village and who forthwith sees the farmer and warns him. Away they hasten in hot pursuit, catch the rascal, and kick and cuff him till he shows to them where he hid the gold. The trader, who is the Bodhisattva of this story, rebukes the ascetic, saying : "So a hundred<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">11</a></sup> Nishkas did not trouble your conscience so much as that straw." Here then a specific class of coins-gold coins-is mentioned, viz. Nishkas, for the valuation of a rich farmer's hoarding. Only two references to Nishkas may be given out of the many which I was able to trace in the Jātakas. Some of you are pretty well conversant with the Vessantara Jātaka, which, among other things, tells us how Vessantara, King of Sibi, who had retired to a forest, gives over his son and daughter completely to a Brāhmaņ called Jūjaka.1 Of course, the children are reluctant to go, and he comforts them by saying : "Son Jāli, if you wish to become free, you must pay the Brahman a thousand Nishkas. But your sister is very beautiful ; if any person of low birth should give the Brāhman so and so much to make her free, he would break her birthright. None but a king can give all things by the hundred ; therefore if your sister would be free, let her pay the Brāhman a hundred male and a hundred female slaves together with elephants, horses, bulls and Nishkas, all a hundred each." Thus did he price the children and comfort them, and taking water in his waterpot he poured it out, giving the Brahman this precious gift of his children. Here we have a father before us, putting a price upon his children; and<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">12</a></sup> price has to be the heaviest, and the coins to appraise it must necessarily be of the highest value. The Nishkas here specified must, therefore, represent the highest order of gold coins. We now turn to a third Jātaka, the Great Being of which story is a snake-king called Champeyya who allows himself to be caught by a snake-charmer for his good. By making the snake perform to the crowd of a frontier village the snaké-charmer earns as much as one thousand Kārshāpaņas in one single day.1 Desire of further gain impels him to go to the capital-town, Vārānasī. While the performance to the local king is going on, the wife of the snake-king suddenly makes her appearance and offers a handsome ransom, one of the numerous items of which is one hundred Nishkas.2 In this Jātaka we find two classes of coins specified, viz. the Kārshāpaņas and Nishkas. The first evidently are the silver and the second the gold money of the country of Kāśi.</p>
+<p>It is, however, a mistake to suppose that Nishkas were the only class of gold coins known to the Jātaka literature. Not unfrequently we meet with an expression in which the words hiranya and suvarna are associated together. Thus the Bhūridatta Jātaka gives us another tale of a snake-king tamed by a snake-charmer<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">13</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">14</a></sup> who amassed a fortune by making him assume various appearances and exhibit dancing powers. At the very first performance that he gave in a village, the people, we are told, were so pleased that they heaped on him hiranya, suvarna, vastra, alamkāra and the like.1 Of course, vastra and alamkāra mean 'garments' and 'ornaments' respectively. But what about hiranya and suvarna? For both signify 'gold,' and consequently one of these words becomes superfluous. On the other hand, suvarna denotes a specific kind of gold coins, which the other word. viz. hiranya, does not. It is true that Suvarna denotes a certain weight as well as a gold coin of this weight, and it is no doubt possible to suppose that in this particular Jātaka story, the word suvarna means merely gold bullion of this weight. But according to this supposition, suvarna, like the other word, viz. hiranya, would signify gold only, and thus there remains no distinction between the two. Are we not therefore compelled to infer that suvarna in this as in other places where it is associated with hiranya must stand not for 'gold' but a 'type of gold coins'? But this is not all. For in the<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">15</a></sup> Jātaka literature we read of gold coins of a still smaller denomination. I have been able to trace at least two references to a type of gold coins called Suvarna-Māshaka. Thus in the Udaya-Jātaka we are introduced to Udayabhadra and Udayabhadrā, who are brother and sister and yet become husband and wife. They are the king and queen of the Kāśi kingdom. Udayabhadra dies, and becomes Sakra in the Heaven of the Thirty-three (Tāvatimsa-bhavana). And he comes to the mortal world one day to tempt his former wife with riches, by, we are told, lavishing encomium on her beauty and holding before her a golden dish replete with Suvarna-Māshakas.1 Again, in the Samkhapāla- Jātaka we have a third instance of a snake-king being captured, this time, however, by a party of sixteen men. A rich landowner, who happens to pass that way, sees the Bodhisattva in great agony, and, struck with compassion, releases him by making handsome gifts to those lewd fellows amongst which prominent mention is made of the Suvarna-Māshakas.2 But what is a Suvarņa-Māshaka, you may naturally ask me here? I may have something to tell you about it in my next lectures, but here it will be sufficient to state that mbar{a}sha is a unit in the weight system of Indian coinage which differs in weight according as the coin is of gold, silver<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">16</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">17</a></sup> or copper. And while, as a rule, māsha denotes the weight, Māshaka denotes a coin of this weight. A Suvarna-Māshaka is, therefore, a gold coin which is equal to one māsha in weight according to the standard of gold coinage. And in the first of the two instances here quoted we have seen that Udayabhadra holds in front of his wife a plate filled with Suvarna-Māshakas, which, just because we are not told how many they were, cannot denote pieces of gold bullion but gold coins only,-such as were ready at hand and could be got hold of at any time for waving them round a person. As the plate is said to have been filled with Suvarna-Māshakas, it follows that they were all distinct pieces, so that each one of them could be called a Suvarna-Māshaka, and that each piece weighed one māsha. And are we to suppose that in this instance gold bullion was so adroitly chopped off, and just on the spur of the moment, that every bit weighed exactly one māsha and could thus be a separate piece by itself? This is simply absurd. We thus perceive that in ancient India of the sixth or perhaps of the seventh century B.C. no less than three types of gold coins were current. Of the lowest value was the Mashaka, of a higher denomination was the Suvarna, and of a still higher denomination, the Nishka.</p>
+<p>There was yet another class of coins which is frequently referred to in the Jataka stories. I mean the Kārshāpaņa about which most of you must have already heard. I do not wish to say much here about this type as the whole of my next lecture will be devoted to this subject. The Kārshāpana, as we read of it in the. Jātaka literature, was of three varieties according as it was of gold, silver and copper. Gold Kārshāpaņa, however, is seldom referred to, and the common types of Kārshāpaņa that we hear of are either silver or copper. How extensive and deep the circulation of this type of money was in all the strata of the society of the seventh century B. C. is clear even from a cursory study of the Jataka tales, but this we shall see in the next lecture.</p>
+<p>I am afraid we cannot stop here but must proceed further to find out whether there are any references to metallic currency in literature of a still earlier date than that of the Jātakas. You must have already guessed that it is the Vedic literature that I am here alluding to. No doubt, even here there is perceptible the tendency of some European scholars to drag down the various compositions of this literature to as late a period as possible. But even then it must be admitted that they have not been able to place them later than the age represented by the Jatakas. If we can, therefore, trace any mention of coined money in the Vedic literature, we can conclusively say that the use of this money was known to India long long prior to 600 or 700 B.C. Let us therefore see whether the works comprising this literature make mention of the metallic currency. Some of you probably know that Kātyāyana's Srauta-sūtra contains a reference to a coin called Satamana. It is curious that there is no mention of this class of coins anywhere in the Buddhist works, though the name occurs in a Pāņini's sbar{u}tra^1 and Kātyāvana's vārtika,2 showing clearly that Satamāna was known till the Maurya period. The Srautasūtra of Kātyāyana, in the chapter entitled the Rājasūya-nirūpaņam, refers to the Satamāna coin in three consecutive Sūtras.3 But this Srautasūtra probably is of the same period as the Jātakas, and it may consequently be argued that it does not take us anterior to the time we have reached on the strength of these Buddhist Birth Stories. We must, therefore, go to Vedic compositions which are prior in date to this Sūtra. The class of writings, which are of an immediately prior period to the Srauta-Sūtras are, of course, the Upanishads. The only coin name that we meet with in these works is Nishka which occurs thrice in the Chhāmdogya.4 But if we correctly interpret the passages of this Upanishad, the word nishka in them must be taken<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">18</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">19</a></sup><sup id="fnref:p73-3"><a class="footnote-ref" href="#fn:p73-3">20</a></sup> to signify "a necklace" and not "a coin," We know that even in classical Sanskrit literature this word had both these senses. And as in the Chhāmdogya Upanishad the term nishka has been used in the sense of a "necklace" only, it cannot serve our object. But if the Upanishads are not thus of any use to us, the Brahmanas which are predecessors to the Upanishads can be profitably brought into requisition in this connection. Of this class of composition the Satapatha-Brāhmaņa is perhaps the best known, to us, as both a well-edited text and a critical translation are available. We will therefore confine our main attention to this Brahmana. Now, in the Kanda dealing with the Rajasaya we have a section which treats of the Rathavimochaniya oblations. And in connection therewith we are told that behind the right hind-wheel of the cart-stand the king fastens two ROUND Satamānas, which he has afterwards to give to the Brāhman priests as his fee for this ceremony.1 Again, in another place the same Brahmana has the following : "Three Satamānas are the sacrificial fee for this (offering). He presents them to the Brahman ; for the Brahman neither performs (like the Adhvaryu), nor chants (like the Udgātri), nor recites (like the Hotri), and yet he is an object of respect therefore he presents to the Brahman three<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">21</a></sup> Satamānas."1 Of course, Sāyaņa in this and the preceding passage takes Satamana to denote 'a round plate,' but the case is not unlike that of Nāgojibhatta who, while commenting on the celebrated passage from the Mahābhāshya referred to in my last lecture, interprets Mauryas as idol-makers. But just as no scholar will now understand Mauryas to mean idol-manufacturers but take them to denote the Maurya princes only, no one can similarly explain the term Satamana in the way in which Sayana has done, but he must interpret it to denote the Satamana coin alone. Satamāna may, however, have been one hundred mānas or gunjā berries in weight as explained by Sāyaņa and accepted by Prof. Eggeling, but as it is spoken of as vritta or ROUND in shape in the first of the two instances just adduced, it must stand for coined money and not mere bullion weighing one hundred quñjās. I will quote two more passages from the Satapatha-Brahmana, because in them another class of coins have been mentioned side by side with Satamana. The first passage is: Suvarnam hiranyam bhavati rūpasy=ev=āvaruddhyai Satamānam bhavati satāyur=vai purushah.2 The second is : hiranyam dakshinā Suvarnam Satamānam tasy=oktam.3 It will be seen that<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">22</a></sup><sup id="fnref:p75-2"><a class="footnote-ref" href="#fn:p75-2">23</a></sup> here Suvarna is associated with Satamana, and both are called hiranya or gold. As Suvarna is thus distinguished from hiranya, Suvarna must, like Satamāna, denote a coin, and not simply 'gold' as has been wrongly understood by Prof. Eggeling in his translation of this Brahmana. Two passages of similar import are noticeable also in the Taittirīva-Brāhmana, which specify the reason why Satamana is given as a sacrificial fee. Here I shall cite one only, viz. Satamānam bhavati śatāyuh purushah śat-endriyah āyushy= ev=endrive pratitishthati.1 Nay, the very same passage is traceable in the Taittirīya-Samhitā,2 which, you are all aware, forms the Samhitā text of the Black Yajur-Veda. This means that the Satamana type of coin was known to the Aryan India not only in the Brāhmaņa but also in the Samhitā period.</p>
+<p>The fourteenth or concluding Kanda of the Satapatha-Brāhmaņa3 gives us a story about Janaka, King of Videha. He had celebrated a sacrifice in which he bestowed huge largesses upon the Brahmans of the Kuru-Panchala country. A curiosity sprung up in his mind as to who was the best-read of these Brahmans. He collected a thousand kine, and we are told<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">24</a></sup><sup id="fnref:p76-2"><a class="footnote-ref" href="#fn:p76-2">25</a></sup><sup id="fnref:p76-3"><a class="footnote-ref" href="#fn:p76-3">26</a></sup> that to every single horn of each cow were tied ten pbar{a}das, and it was proclaimed that they should be taken away by him alone who is best cognisant with brahman. The story further goes, as some of you here probably know, that Yājñavalkya alone had the indomitable courage of claiming them. But we are not concerned with that part of the story. What we are here concerned with is to know what those pādas were, ten of which were fastened to each horn of the cows. It has been suggested by Böhtlingk and Roth, and accepted by Prof. Rhys Davids 1 that the word pbar{a}da here denotes the fourth part of a certain gold weight but not a coin. Are we then to suppose that as the cows that were brought were one thousand in number, as each cow has two horns and as each horn carried ten Pādas, King Janaka ordered 20,000 pieces of gold to be hammered out, each again weighing just one-fourth of a certain weight,-all this just on the spur of the moment when the idea of testing the erudition of the Brāhmans occurred to him2? I am afraid this idea would be too ridiculous for any scholar to entertain seriously in his mind. On the other hand, Pāda is known to be the name of a coin and<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">27</a></sup><sup id="fnref:p77-2"><a class="footnote-ref" href="#fn:p77-2">28</a></sup> has been referred to in one of Pānini's sūtras1 and also in an inscription of the tenth century A.D.2. Of course, it must have denoted a coin which in value was one-fourth of that coin which was the standard money, just as the modern denomination pbar{a}vlbar{a} or pbar{a}vlbar{i} which is derived from the word pbar{a}da denotes four annas. i.e. exactly one-fourth of the standard coin, viz. the rupee. Only if pbar{a}da is taken to stand for a coin, it is easy to understand that Janaka could at any moment get hold of 20,000 such coins from his treasury for being tied to the horns of the cows.</p>
+<p>There is another class of coins referred to in the Brahmanas,-I mean Krishnala. Thus the Taittirīya-Brāhmaņa has the following passage: Krishnalam Krishnalam Vājasridbhyah prayachchhati,3 i.e. he gives a Krishnala to each racer. Krishnala, we know, denotes the well-known raktikā or gunjā berry, and what Krishņala here means is a coin, possibly of gold, weighing one guñjā berry. This receives confirmation from the fact that the Kathaka-Samhita makes mention of hiranya Krishnala,4 i.e. the gold coin Kishnala. Krishnala certainly continued to be known as a coin as late as the time of Manu.3 Thus in Chapter VIII, e.g., he ordains that a hired servant or workman, who, without being<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">29</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">30</a></sup><sup id="fnref:p78-3"><a class="footnote-ref" href="#fn:p78-3">31</a></sup><sup id="fnref:p78-4"><a class="footnote-ref" href="#fn:p78-4">32</a></sup><sup id="fnref:p78-5"><a class="footnote-ref" href="#fn:p78-5">33</a></sup> ill, out of pride fails to perform his work according to the agreement, shall be fined eight Krishnalas.</p>
+<p>It is well-known that the names of coins are also the names of metal weights. Thus not only are Nishka, Suvarna, etc., the names of particular classes of coins but they are also the names of the weights according to which metals are weighed. In most of the instances here adduced there can be no doubt that they are the names of coins, but in the case of a few of them some of you will, I am sure, think that the names specified may be the names of weights and not of coins. Thus in the instances of Nishkas from the Jatakas and of Krishnalas which I have cited above, it may possibly be contended that it is not very satisfactorily demonstrated that they are coins, and not the weights according to which metal bullion was weighed and passed for money. Up till the advent of the British administration the practice in Burma, e.g., was to carry lumps of metal as currency and chop off the required weight from the lump and tender the chip in exchange for the article wanted.1 And it is quite possible to imagine that in the instances just referred to, gold bullion equal to one Nishka or Krishnala in weight is what is meant, and not necessarily a coin of that<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">34</a></sup> denomination. It is, however, to be noted that in Burma there were only two denominations of weight. The smaller, according to which bullion was paid in Burma as money, was the Tickal which was almost invariably mentioned in computing money, the other and higher denomination being Viss which equalled one hundred Tickals but which was seldom used.1 What is again noteworthy is that Tickal and Viss were employed in weighing not only money but also goods. In India, on the other hand, there were at least six denominations in the Jataka and earlier periods, and they were used invariably to denote the weights of metal or money, but never of goods. It is again inconceivable that as six different denominations could be employed in one and the same country for paying money by weight. For, if money is to be paid by weight at all, one or two denominations are quite enough. The natural conclusion is that they all denoted not simply money weights but also denominations of coins. And even if we exclude Nishka and Krishnala, I have clearly shown that all the other names could be of coins only in the instances adduced above. And it is, therefore, most unnatural to suppose that Nishka and Krishnala alone denoted money weights, when Suvarna, Satamāna, Māshaka and Kārshāpaņa were all coins.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">35</a></sup> But what about Nishka in the Vedic period ? you are sure to interrogate me here. We see that in this period three types of gold coins were known, viz., Suvarņa, Satamāna and Krishnala. We hear about them also in the post-Vedic period, up to at least the decline and fall of the Gupta empire. But then in this later period we read about the Nishka coins also. Were they, however, known in the earlier or Vedic period, and, if so, how far earlier in this period can they be traced? This is the question that will now present itself to you. I may at once tell you that mention has been made of Nishkas both in the Brahmana and Samhitā sections of the Vedic literature. I suppose, some of you are acquainted with the story mentioned about Uddalaka Aruni in the Satapatha1 and Gopatha2 Brāhmaņas. Uddālaka Āruni, we are told, was driving about, as a chosen offering-priest, amongst the people of the northern country. By him a Nishka was offered to call out the timid to a disputation. Fear seized the Brahmans of the northern country, who elect Svaidāyana-Saunaka as their champion. And a fierce wrangling arose in which, however, Svaidāyana-Saunaka had the better of Uddālaka Āruņi, who gave up to him the Nishka, saying, "Thou art learned,<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">36</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">37</a></sup> Svaidāyana ; and, verily, gold is given unto him who knows gold."</p>
+<p>Let us now try to find out whether there are any references to Nishka in the pre-Brāhmaņa strata of the Vedic compositions. But here it is necessary to repeat the remark which I made sometime ago. Nishka, I then told you, is used in two senses. It signifies 'a coin' and also 'a necklace.' Many are the passages in which the word nishka is employed in the sense of 'a necklace,' but passages are not wanting in which the other signification of the word occurs. Thus in the Atharva-Veda, Nishka, denoting a coin, is found at least in one place. Thus we have a passage in this Veda,1 where Kaurama, the liberal King of the Rushamas, bestows upon a Rishi along with other things a hundred Nishkas, which can here mean Nishka coins only, and not necklaces, because it was customary to present one necklace only to a priest and because a hundred necklaces could not be intended for the personal ornamentation of a single individual, viz., the priest. Similarly, in the first Mandala of the Rig-Veda we have a hymn in which the poet-priest Kākshīvat praises the munificence of his patron, King Bhāvayavya, thus श्रतं राज्ञोनाधमानसत्र निष्काञ्छतमम्बान् प्रयतान्त्सय मादम् ।</p>
+<p>I. 126. 2.</p>
+<p>1 XX, 127, 3,</p>
+<p>"A hundred Nishkas from the king, beseeching, a hundred gift-steeds I at once accepted."</p>
+<p>In regard to this passage, the authors of the "Vedic Index" rightly say that "as early as the Rigveda traces are seen of the use of Nishkas as a sort of currency, for a singer celebrates the receipt of a hundred Nishkas and a hundred steeds : he could hardly require the Nishkas merely for purposes of personal adornment." In justice to Edward Thomas it must be said that it was he who first drew attention to this among other passages to prove the existence of metallic currency in the Rig-Vedic times.2 His other passages, however, were by no means reliable, because some were misinterpreted and others were made to prove far more than was logically warranted. It is for this reason that the single passage which I have just quoted but which was first pointed out by him does not seem to have arrested the attention of scholars.</p>
+<p>But here a question arises : what was the kind of metallic currency represented by the Nishkas in the Rig-Vedic times ? Were they coined money or unstamped bullion currency ? Let us see whether we can settle this point more precisely. Just a short while ago, I told you that as in classical, so in Vedic Sanskrit, the word nishka is used also in the sense of 'a</p>
+<p>1 I. 454-5.</p>
+<p>2 AIW., 34, necklace.' 'Vedic Sanskrit' must, of course, include the Rik-Samhitā. From this Samhitā I have already quoted a verse in which nishka occurs in the sense of at least 'metallic currency.' If any instance of the other sense from this source is required, it is supplied by Hymn 33 of Mandala II of the Rigveda. The line in question is अर्हन्विभर्षि सायकानि धन्वाई दिष्कं यजतं विखरूपम् ।</p>
+<p>Here the god Rudra, to whom this hymn is addressed, is described as wearing a nishka or golden chain or necklace. But be it noted that this nishka is called visva-rbar{u}pa. What can visvarbar{u}pa mean ? Does it signify 'omniform'? If so, what is meant by saying that Rudra's necklace was omniform? I am afraid this does not convey any good sense, and we must try to find out what could be the natural and proper sense of this term? Before, however, we can hope to arrive, at any rate, at a plausible solution, we must consider the question : how could the word nishka come to signify both 'a currency' and a 'necklace'? Was there in the nature of things anything common which could make any one of these senses yield the other. A little reflection will tell you that this is possible only if we suppose that Nishka means not simply 'a currency' but 'a coin,' and that Nishka denoted a necklace because it consisted of Nishkas-the coins. The practice of making necklaces out of coins is prevalent almost all over India, and. is by no means unknown, I am told, even in Bengal. In Mahārāshtra, I know, the poorer classes get a goldsmith to cast gold coins in imitation of certain Byzantine originals which they call putalyā, which are afterwards strung into a necklace which also is called putalyā. If such is the case to this day in Mahārāshţra, we can easily understand how 'a gold coin' and 'a necklace' can both be called nishka. The practice of fastening coins into a necklace can by no means be regarded as a feature of modern India only, but was actually in vogue in ancient times also. Thus the Jaina canonical work entitled the Kalpa-sūtra,1 which describing Śrī, the goddess of beauty, whom Triśālā, mother of Mahāvīra, saw in her dream, speaks of the former as bearing urattha-dīņāra-mālaya, i.e., a string of Dināras on her breast. Now, Dīnāra, as most of you are aware, is an Indian gold coin adopted from the Roman denarius, during the Kushana rule in the first century A.D. And here we are told that a mala or necklace was made of these gold coins and adorned the breast of the goddess Sri. The custom of stringing coins into a necklace is thus<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">38</a></sup> not of modern origin, but was prevalent in ancient India also. It is, therefore, perfectly reasonable to say that 'a necklace' was called nishka, because it was made of coins called nishkas. Nishka must, therefore, be taken in the sense of 'a coin' and not merely of 'a metallic currency.' If this natural explanation is not accepted, I ask, how are you going to interpret the word visva-rūpa occurring in the hymn referred to above, how can you explain satisfactorily the god Rudra's wearing a neklace that was visva-rūpa. A good sense of the term visva-roverline{u}pa it is possible to fix upon, only if we admit that nishka means a necklace, originally at any rate, consisting of Nishka coins. The rbar{u}pa in visva-rbar{u}pa can at once be recognised to be a word technical to the old Indian science of numismatics and denoting the symbol or figure on a coin which for that reason is styled rbar{u}pya. The term is met with in this technical sense not only in the early Brahmanical but also in the Buddhist literature. We shall come to know more about it in the fourth lecture of this series. But suffice it to repeat here that rūpa signifies a symbol or figure on a coin, and this enables us at once to perceive the significance of visva-roverline{u}pa. What the seer, or rather the composer of the hymn, means is that the necklace worn by the deity Rudra was composed of Nishka coins, and that just because these Nishka coins bore various rbar{u}pas or figures on them, the necklace was naturally visva-rūpa. The earliest of coins found in India are the punch-marked coins, and we know that no less than three hundred different devices or rupas have been marked on them. No wonder if the necklace of Rudra which was made of Nishka coins is described as viśva-rūpa, i.e., covered with manifold rūpas or figures.1 This seems to be the most natural and reasonable interpretation of the phrase visva-rūpa which qualifies the term nishka in the sense of 'necklace.' And this is additional evidence to show that Nishkas were coined money and not merely metallic currency. In fact, unstamped metallic currency also was not unknown in the Rig-Vedic period, and is distinguished from the Nishkas by a distinct phraseology. Thus Mandala VI contains a hymn, which is a panegyric by the Rishi Garga of the King Divodas, son of Śriñjaya.2 In this hymn there is one Rik which enumerates the gifts bestowed by this king on the poet-priest. And among these mention is made of dasa hiranya-pinda which the Rishi received. Now, what does hiranya-pinda mean here? As these hiranya-pindas have been specifically mentioned as ten, it appears that each hiranya-pinda conformed to a definite recognised value. And<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">39</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">40</a></sup> as the word pinda shows, it was bullion beaten into somewhat definite, i.e., probably roundish, shape. The hiranya-pindas, which the seer Garga received, appear, therefore, to be buttons of gold which passed as unstamped money in the Rig-Vedic period. Of course, there is nothing strange in both stamped and unstamped money circulating in one and the same period. Not many years ago, as you will recollect, the Dhābuās, which were unstamped copper coins, circulated freely in Bengal along with stamped coinage of various denominations. We need not, therefore, be surprised, if we find from the Rig-veda that both hiranya pindas and Nishkas, i.e., unstamped and stamped money, were current at one and the same time.</p>
+<p>Now, what is the upshot of the whole discussion? We find that not only Pāņini's Sūtras or Buddhist Birth Stories, but all sections of the Vedie literature, contain undoubted references to the different classes of coins. Thus the coins called Krishnalas, Suvarnas, Satamānas and Nishkas have been mentioned not only in the Brāhmana but also in the Samhitā portions of the Vedas. The conclusion is, therefore, irresistible that the art of coining was known to India when the Vedic Aryans composed their hymns. I am aware that different scholars have propound. ed different theories in regard to the duration of the Vedic period, especially in regard to its initial point. Thus according to some of them the Vedic period begins from 1200, according to some from 1500 and according to some again from 2000 B.C., all however agreeing that it terminates about 500 B.C. The 'Age of the Veda' was about eleven years ago subjected to a searching and exhaustive scrutiny by Prof. Winternitz, whose views have now-a-days to be accepted. "As the result of the investigations of the last ten years," says he, "it could be said that it is probable that in place of 500 B.C. will have to be substituted the date 800 B.C., and it is more probable that the initial date falls in the third rather than in the second millennium."1 Thus, according to Prof. Winternitz, the Vedic period in all probability extends from 2500 to 800 B.C. If this is so, coined money must be considered to be existing in India as early as the middle of the third millennium before Christ. Is it not therefore absurd to say, as Kennedy and Smith have done, that India did not know of any coined money before 400 or 700 B.C.? What is strange is that they have expressed this sweeping view even when they had E. Thomas' book before them and especially the passage from the Rigveda quoted above. This, I believe, has to be attributed to the tendency of some European<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">41</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">42</a></sup> or original as having been adopted from the foreigners and as being of a comparatively late date. This tendency, I am afraid, even a savant like Max Müller was not able to shake off from his mind. Last year while lecturing on the ancient alphabet of India J had occasion to show how far he had exhibited it. This year it is my misfortune to point out how far he has manifested it in regard to the subject we have been considering here to-night. Max Müller emphatically maintains that "the Hindus derived their knowledge of coined money from foreign nations." 1 But then what becomes of the word Nishka which occurs in the sense of a gold coin and which was certainly known to him, he being a pre-eminent Vedic scholar? This is what he says: "Nothing seems to be more likely than that it should be derived from Kanishka, the Sanskrit name of Kanerki, as we speak of a "Sovereign," the French of a "Louis." The First syllable Ka may be taken as the usual royal prefix, particularly as Fahian calls the same king Kanika and Nika. Yet nobody would draw from this the conclusion that the Veda was written after the time of Kanishka. If Nishka be really derived from Ka-Nishka, Kanishka must have been the name or title of more ancient kings, whose money became known in India." In other words, what Max Müller means is that<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">43</a></sup> there must have been foreign kings of the name or title of Kanishka before the Veda was written. And why this preposterous supposition? Because the word Nishka in the sense of 'a coin' occurs in the Rig-veda, and certainly the Hindus derived their knowledge of coined money from the foreign nations !! In justice to Prof. Max Müller it must be said that he does admit that "Nishka may have a very different etymology" to the one that he has proposed. But he makes this remark so incidentally and covertly as to make very little impression on the mind of the student who reads his view about the derivation of Nishka from Kanishka, and it leaves absolutely no doubt in the mind of an impartial and dispassionate scholar as to the kind of bias which has impelled Prof. Max Müller to his view. A far better judicial frame of mind has been displayed by E. Thomas, who traces the Sanskrit word nishka to the Semitic root miskal, 'to be weighed,' but he admits that the Arvans of India "do not appear to have imported or had any knowledge of the Hebrew shekel of 220 grains. So that the integrity of the Indian system of weights remains altogether unaffected."1</p>
+<p>I am aware that it is possible to suggest any number of etymological explanations for the word nishka, e.g., the authors of the Sabdakalpa-dr uma and the Vāchaspatya derive it from<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">44</a></sup> the root nis + kai, thus nischayena kāyati sobhata = iti. But such etymologies, I am afraid, are anything but convincing. For we know that names of coins are names of weights. No derivation of the word nishka can therefore be acceptable to us except that from a root which means "to weigh." E. Thomas' proposal connecting it with the Semitic root signifying "to be weighed" has thus apparently something in it to commend itself to us, especially as miscal is also the name of a weight in Persia. But this miscal is equal to 72 grains of barley corn only, whereas a Nishka weighs 960 such grains. Whether, therefore, it is permissible to equate Nishka with Miscal is very doubtful. And even if we trace the Sanskrit word to the Semitic root, we must bear in mind that such a proposal can at best go to show that the Aryan and Semitic languages influenced each other-a conclusion that is in no way surprising. This cannot, however, be taken as evidence to show that the art of coin-making was imported into India from the Semitic country, because outside India no metallic currency is known to exist prior to 800 B.C. Besides, no Semitic word of an early period is yet known, corresponding to nishka in sound and denoting a weight like it. Hence Edward Thomas is right in saying that "the integrity of the Indian system of weights remains altogether unaffected."</p>
+<p>But this is not all. The extreme antiquity of coinage is proved also from another source. The "punch-marked coins" which are the earliest of the coins hereupto discovered in India point precisely to the same conclusion. But this matter had better be reserved for the next lecture where I am treating of the Kārshāpaņas. to service of a country in the new of the transformer and a standard all the</p>
+<p>South and the states</p>
+<p>FER PARA IN A CAR AND A</p>
+<p>Mintak and a first and a first of</p>
+<p>Distantes March 1988 and 1981 manual selfer to a second second selfer the strain and the second and second as the second</p>
+<p>A STATE OF THE STATE OF STATE the mathematical and a second state of the state of the</p>
+<p>Investment of the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second s an will be state to the and washing to submit of the and present of the Supervised and the of the</p>
+<p>101.10 the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of t sound filled and the second subscription in the Matter dente Stampell' - astrony 110 - Alan.</p>
+<p>MARIO ILERSINI Author man to daily and the well all addressing the strange of the set of the breach when the the discourse of the same same second to be stand · Station and the state of the state of the state the self of the self of the self of the self of the ett sen states "entre her men an en ett</p>
+<p>Contant Carrier</p>
+<p>KARSHAPANA : ITS NATURE AND ANTIQUITY.</p>
+<p>In my last lecture I discussed the question of the antiquity of coinage in India. In connection with this discussion, I had to refer principally to certain classes of coins, such as the Nishka, Satamana, Suvarna and so forth. And as these are gold coins, you may well ask now whether none but gold coinage was known in India up to the fifth century B.C. This is the first question that must suggest itself to us here. Again, if there were current in India during this early period coins of metal or metals other than gold, can we expect them also to throw some light on the question of the antiquity of coinage in India which we considered in the last lecture? This is the second question that must also occur to us. You will naturally expect me to tackle them both here. This task I will therefore impose upon myself in this lecture.</p>
+<p>Now, the first question that I am called upon to answer, as you have just seen, is whether there were any coins known in this early period which were of metal other than gold. Even in my last lecture, if you remem-</p>
+<p><em>Scan pages 57–94 of the <a href="https://archive.org/details/lecturesonancien00bhaniala">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p57-1">
+<p>for the adoption by the Indian people of a metallic currency as well as of alphabetical writing."2&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>[Skt.] 1898, p. 279 &amp; ff.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-3">
+<p>[Skt.] II. 135.</p>
+<p>and the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second seco&#160;<a class="footnote-backref" href="#fnref:p57-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>[Skt.] 133.</p>
+<p>N Ohr., XIII (1873), 209; CAI., 54.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>ASI.-AR., 1912-13, pp. 41-2.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>NChr., XIII (1873), 212.&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>[Skt.] 1895, 869 &amp; ff.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>IC., 2.&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Bühler and Prof. Rhys Davids.1 Let us, therefore,&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-2">
+<p>Bühler (IS., III. 16 &amp; ff) refers the Pali Buddhist Canon "to the fifth and possibly to the sixth century B.C."; and as he says that the Jātaka stories are loans from "the old pre-Buddhistic national tradition of India" and that the state of civilisation described in them "is in various respects primitive," the life portrayed in them must be assigned to the seventh, at the latest the sixth, century B.C. For Rhys Davids' views, see Buddhist India, 207-8.&#160;<a class="footnote-backref" href="#fnref:p64-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>Jat. I, 375 &amp; ff. as the latter are of the royal blood, naturally this&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>Ibid., VI, 546. 28; 547. 6.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>Ibid., IV. 458, 6.&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>Ibid., 460. 28 ; 461. 7 &amp; 10.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Ibid., VI. 186. 3. The phrase hirañña-suvanna occurs also in Jat. VI. 69. 18, which is translated by 'gold and coin' by Cowell and Rouse (p. 38). The same phrase is met with in Kautilya's Arthasastra (p. 243) also but in its Sanskrit form, and is rendered by Mr. Shama Sastri as 'bar gold and coined gold' (p. 305). Compare also [Skt.] ... 1901, p. 879.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Jat., IV. 106. 1; 107. 17.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>Ibid., V. 164, 15.6.&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>V. 1. 27.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>On Panini's V. 1. 29. STATION CONTRACTOR&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-3">
+<p>XV. 181.3.</p>
+<p>· IV. 2. 1.3.&#160;<a class="footnote-backref" href="#fnref:p73-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>7 4 3 24 &amp; 26&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>V. 5. 5. 16.</p>
+<p>XII. 7. 2. 13.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-2">
+<p>XIII, 2, 3, 2,&#160;<a class="footnote-backref" href="#fnref:p75-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>I. 7. 6. 2; I. 2. 7. 7.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-2">
+<p>III. 2, 6, 3 ; II. 3, 11. 5.&#160;<a class="footnote-backref" href="#fnref:p76-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-3">
+<p>The same story is repeated in the Brihadāranyakopanishad, III. 1. 1 &amp; ff.&#160;<a class="footnote-backref" href="#fnref:p76-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>[Skt.] p. 3, n. 2.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-2">
+<p>Even if we suppose that to each horn of a cow was fastened gold weighing ten padas, we have to assume that Janaka on the spur of the moment had 2000 pieces of gold hammered out, each conforming to that weight-which also is absurd enough.&#160;<a class="footnote-backref" href="#fnref:p77-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>V. 1. 34.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>[Skt.] I, 173. 23 &amp; 178. 11.&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-3">
+<p>I. 3. 6. 7.&#160;<a class="footnote-backref" href="#fnref:p78-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-4">
+<p>XI; 4.&#160;<a class="footnote-backref" href="#fnref:p78-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-5">
+<p>VIII. 215 &amp; 330 ; 1X. 84 ; XI. 137.&#160;<a class="footnote-backref" href="#fnref:p78-5" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>IA., XXVI, 160.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>Ibid., 204-5.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>XI. 4. 1. 1 &amp; S.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>I. 3. 6.&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>P. 44; [Skt.] XXII. 233. An inscription at Śrikūrmam dated 1240 Saka speaks of a necklace consisting of seven gold Nishka coins themiselves [Skt.] V, 37).&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>This is exactly-the interpretation put upon the phrase by E. Thomas, who rightly also draws our attention to lakshan-ahatam Dināra-dvayam occurring in Northern Sanskrit Buddhist texts (NO,- [Skt.] 35-36).&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>VI. 47. 23.&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>scholars to regard everything Indian that is good&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>Geschichte der Indischen Litteratur, Pt. I, p. 258.&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>[Skt.] 331-2, and n. on 332,&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>NO.-AIW., 17.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="list-of-abbreviations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: List of Abbreviations">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+List of Abbreviations
+</div>
+</div>
+</a>
+<a href="lecture-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Lecture III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Lecture III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
